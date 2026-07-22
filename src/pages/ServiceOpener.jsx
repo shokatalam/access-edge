@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./ServicePages.css";
 import { IconTag, IconRemote, IconBattery, IconQuiet } from "../data/icons";
+import openerImg from "../assets/images/service/opener repair.jpg";
 
 const benefits = [
   {
@@ -26,26 +27,21 @@ const benefits = [
   },
 ];
 
-const steps = [
-  { num: 1, title: "Evaluate Your Needs", text: "We assess your door weight, ceiling height, and desired features to recommend the right opener type (chain-drive, belt-drive, or jackshaft)." },
-  { num: 2, title: "Remove Old Unit", text: "We safely disconnect and remove your existing opener, checking wiring and ceiling mounting for safety." },
-  { num: 3, title: "Install New Opener", text: "We mount the rail and motor unit, connect the drive mechanism, install safety sensors, and program remote controls and keypads." },
-  { num: 4, title: "Program Smart Features", text: "We connect your opener to Wi-Fi, set up the mobile app, pair with voice assistants, and show you how to use every feature." },
-];
-
-const signs = [
-  "The remote or keypad works only when standing close to the door",
-  "The opener makes grinding or buzzing sounds but the door does not move",
-  "The door reverses before touching the floor, or opens randomly on its own",
-  "The motor runs but the door stays put (worn gears or stripped sprocket)",
-  "Your opener is over 10–12 years old and lacks modern safety features",
+const openerServices = [
+  "Garage door opener repair",
+  "Garage door opener installation Atlanta",
+  "Garage door opener replacement",
+  "Automatic garage door opener repair",
+  "Remote and keypad programming",
+  "Sensor and motor repair",
 ];
 
 const faqs = [
-  { q: "What type of garage door opener is best for Atlanta homes?", a: "Belt-drive openers with DC motors are the most popular choice — they are quiet, reliable, and ideal for attached garages. Wi-Fi connectivity and battery backup are highly recommended for convenience and storm preparedness." },
-  { q: "Can I keep my existing remote controls with a new opener?", a: "In most cases, no. New openers use updated radio frequencies and rolling-code technology for security. However, we can program compatible external receivers if needed. Most new openers include two remotes and a wall console." },
-  { q: "How long does opener installation take?", a: "A standard opener installation takes approximately 2 to 3 hours, including removal of the old unit, mounting, wiring, programming, and safety testing." },
-  { q: "Do you offer smart garage door openers with Wi-Fi?", a: "Yes. We install Chamberlain MyQ and LiftMaster Wi-Fi openers that let you monitor and control your door from anywhere using your smartphone. You can also set schedules, receive activity alerts, and integrate with Amazon Key and Google Assistant." },
+  { q: "What types of garage door openers do you repair?", a: "We repair all types of garage door openers, including automatic and smart systems." },
+  { q: "Do you offer same-day opener repair in Atlanta?", a: "Yes, we provide same-day and emergency garage door opener repair in Atlanta for urgent issues." },
+  { q: "How long does opener installation take?", a: "Most garage door opener installations are completed within 2 to 4 hours." },
+  { q: "Can you replace old garage door openers?", a: "Yes, we provide complete garage door opener replacement services." },
+  { q: "Do you provide maintenance services?", a: "Yes, we offer maintenance and adjustment services to keep your opener working smoothly." },
 ];
 
 export default function ServiceOpener() {
@@ -57,7 +53,7 @@ export default function ServiceOpener() {
       <section
         className="page-hero sv-hero"
         style={{
-          backgroundImage: `linear-gradient(135deg,rgba(10,26,60,.75) 50%,rgba(10,26,60,.55)), url(/images/garage_image.png)`,
+          backgroundImage: `linear-gradient(135deg,rgba(10,26,60,.75) 50%,rgba(10,26,60,.55)), url(/images/hero-opener.webp)`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -71,9 +67,9 @@ export default function ServiceOpener() {
             <span className="sv-hero-badge-dot" />
             Atlanta's Opener Experts
           </div>
-          <h1>Garage Door Opener Repair & Installation in Atlanta, GA</h1>
+          <h1>Garage Door Opener Repair & Installation Atlanta, GA</h1>
           <p className="page-hero-sub">
-            Your garage door opener is the brain of your entry system. When it starts acting up — refusing to respond, reversing mid-cycle, or making strange electronic noises — it disrupts your entire day. At Access Edge Garage Door, we repair and install all major garage door opener brands across Atlanta and Metro Atlanta. Whether you need a quick fix or want to upgrade to a smart opener with Wi-Fi connectivity, we have you covered.
+            Get expert garage door opener repair in Atlanta, GA, and professional installation services for smooth, secure, and reliable operation. At Access Edge Garage Door, we provide fast and affordable solutions for residential and commercial properties. Whether your opener is not working, making noise, or completely unresponsive, our experienced technicians deliver efficient and long-lasting results.
           </p>
           <div className="sv-hero-stats">
             <div className="sv-hero-stat">
@@ -94,19 +90,47 @@ export default function ServiceOpener() {
         </div>
       </section>
 
-      {/* ════════ WHY CHOOSE ════════ */}
-      <section className="section why-choose sv-why-choose" data-reveal="fade-up">
+      {/* ════════ SERVICES OVERVIEW ════════ */}
+      <section className="section sv-services" data-reveal="fade-up" style={{ background: "var(--light)" }}>
         <div className="container">
           <div className="section-title">
-            <span className="eyebrow">Why Choose Us</span>
-            <h2>Why Choose Us for Opener Repair and Installation</h2>
+            <span className="eyebrow">Our Services</span>
+            <h2>Professional Garage Door Opener Services in Atlanta</h2>
           </div>
-          <div className="benefits-grid" data-reveal-stagger>
+          <div className="sv-services-card">
+            <div className="sv-services-grid">
+              <div className="sv-services-image">
+                <img src={openerImg} alt="Professional garage door opener repair and installation" loading="lazy" />
+              </div>
+              <div className="sv-services-content">
+                <p className="sv-services-intro">We specialize in garage door opener repair and installation services in Atlanta, ensuring your system operates safely and efficiently.</p>
+                <ul className="sv-services-list">
+                  {openerServices.map((s, i) => (
+                    <li key={i}>
+                      <span className="sv-svc-icon">{String(i + 1).padStart(2, "0")}</span>
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+                <p className="sv-services-footnote">We use high-quality parts and advanced tools to ensure reliable performance and long-term durability.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ════════ FEATURES ════════ */}
+      <section className="section sv-features" data-reveal="fade-up">
+        <div className="container">
+          <div className="section-title">
+            <span className="eyebrow">Features</span>
+            <h2>Features Include</h2>
+          </div>
+          <div className="sv-features-grid">
             {benefits.map((b, i) => (
-              <div key={i} className="benefit-card sv-benefit-card">
-                <div className="sv-benefit-icon-circle">
-                  <div className="benefit-icon">{b.icon}</div>
-                </div>
+              <div key={i} className="sv-feature-card">
+                <span className="sv-feature-num">{String(i + 1).padStart(2, "0")}</span>
+                <div className="sv-feature-icon">{b.icon}</div>
                 <h3>{b.title}</h3>
                 <p>{b.text}</p>
               </div>
@@ -115,60 +139,22 @@ export default function ServiceOpener() {
         </div>
       </section>
 
-      {/* ════════ PROCESS ════════ */}
-      <section className="section sv-process" data-reveal="fade-up" style={{ background: "var(--light)" }}>
-        <div className="container">
-          <div className="section-title">
-            <span className="eyebrow">Our Process</span>
-            <h2>Our Opener Installation Process</h2>
-          </div>
-          <div className="process-steps">
-            {steps.map((s) => (
-              <div key={s.num} className="step sv-step">
-                <div className="sv-step-num">{s.num}</div>
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ════════ OVERVIEW ════════ */}
+      {/* ════════ WHY CHOOSE ACCESS EDGE GARAGE DOOR ════════ */}
       <section className="section overview-section sv-overview" data-reveal="fade-up">
         <div className="container">
           <div className="section-title">
-            <span className="eyebrow">Overview</span>
-            <h2>Modern Openers for Modern Homes</h2>
+            <span className="eyebrow">Why Choose Access Edge Garage Door</span>
+            <h2>Your Opener Repair & Installation Experts</h2>
           </div>
           <div className="overview-content">
-            <p>Modern garage door openers have come a long way from the simple remote-controlled units of the past. Today's openers offer smartphone control, motion-detecting lights, battery backup, ultra-quiet belt-drive motors, and even built-in security cameras. But with more technology comes more potential for issues. Flickering sensors, worn gears, failed circuit boards, and signal interference can all cause your opener to malfunction. When your opener leaves you stranded — stuck outside in the rain or unable to leave for work — you need a technician who can diagnose and fix the problem fast.</p>
-            <p>At Access Edge Garage Door, we stay current with the latest opener technology so we can service older units and install cutting-edge replacements. Our technicians are factory-trained on Chamberlain, LiftMaster, and Genie systems, and we carry a wide selection of openers on our trucks for immediate installation. Whether you live in a new construction home in Johns Creek needing a Wi-Fi-enabled smart opener or an older Atlanta bungalow requiring a wall-mount jackshaft opener for low headroom, we match the right opener to your space and budget.</p>
+            <p>Access Edge Garage Door is a trusted garage door opener repair company in Atlanta, known for reliable and affordable services. Our skilled technicians handle both repair and installation projects using high-quality parts and proven techniques. With same-day service, transparent pricing, and excellent customer support, we ensure a hassle-free experience.</p>
+            <p>Get fast and affordable garage door opener repair and installation in Atlanta, GA, today. Call now or request your free estimate for same-day service.</p>
           </div>
-        </div>
-      </section>
-
-      {/* ════════ SIGNS ════════ */}
-      <section className="section sv-signs" data-reveal="fade-up" style={{ background: "var(--light)" }}>
-        <div className="container">
-          <div className="section-title">
-            <span className="eyebrow">Signs You Need Opener Service</span>
-            <h2>Signs You Need Opener Repair or Replacement</h2>
-            <p>If your opener is acting up, it may be time for service.</p>
-          </div>
-          <ul className="signs-list sv-signs-list">
-            {signs.map((s, i) => (
-              <li key={i}>
-                <span className="sv-sign-icon">⚠</span>
-                {s}
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 
       {/* ════════ FAQS ════════ */}
-      <section className="section sv-faq" data-reveal="fade-up">
+      <section className="section sv-faq" data-reveal="fade-up" style={{ background: "var(--light)" }}>
         <div className="container">
           <div className="section-title">
             <span className="eyebrow">FAQs</span>
@@ -205,9 +191,9 @@ export default function ServiceOpener() {
         <div className="sv-cta-orb sv-cta-orb--1" />
         <div className="sv-cta-orb sv-cta-orb--2" />
         <div className="container">
-          <h2>Upgrade Your Opener Today</h2>
-          <p>Upgrade your outdated or malfunctioning opener today. Call Access Edge Garage Door for expert opener repair and installation in Atlanta.</p>
-          <Link to="/contact" className="btn btn-orange">Schedule Opener Service →</Link>
+          <h2>Opener Issues? We'll Fix It</h2>
+          <p>Get fast and affordable garage door opener repair and installation in Atlanta, GA, today. Call now or request your free estimate for same-day service.</p>
+          <Link to="/contact" className="btn btn-orange">Get Your Free Quote →</Link>
         </div>
       </section>
     </div>

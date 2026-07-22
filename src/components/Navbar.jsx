@@ -2,6 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import { locations } from "../data/locations";
 import { IconDoor, IconWrench, IconSpring, IconRemote, IconWarning, IconLocation, IconChevronDown, IconArrowRight, IconPhone } from "../data/icons";
+import RequestQuoteModal from "./RequestQuoteModal";
 
 /* ── Service definitions ── */
 const services = [
@@ -38,6 +39,7 @@ export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const [mobileLocationsOpen, setMobileLocationsOpen] = useState(false);
+  const [quoteOpen, setQuoteOpen] = useState(false);
 
   /* Scroll detection for glassmorphism */
   useEffect(() => {
@@ -181,10 +183,10 @@ export default function Navbar() {
               <span className="phone-badge" aria-hidden="true">{icons.phone}</span>
               <span className="phone-number">470-666-4097</span>
             </a>
-            <Link to="/contact" className="btn-nav-cta">
+            <button className="btn-nav-cta" onClick={() => setQuoteOpen(true)}>
               <span className="cta-text">REQUEST A QUOTE</span>
               <span className="cta-arrow" aria-hidden="true">{icons.arrowRight}</span>
-            </Link>
+            </button>
           </div>
 
           {/* ── Mobile Hamburger ── */}
@@ -266,16 +268,19 @@ export default function Navbar() {
               <span className="phone-badge" aria-hidden="true">{icons.phone}</span>
               470-666-4097
             </a>
-            <Link to="/contact" className="btn-nav-cta mobile-cta" onClick={() => setMobileOpen(false)}>
+            <button className="btn-nav-cta mobile-cta" onClick={() => { setMobileOpen(false); setQuoteOpen(true); }}>
               <span className="cta-text">REQUEST A QUOTE</span>
               <span className="cta-arrow" aria-hidden="true">{icons.arrowRight}</span>
-            </Link>
+            </button>
           </div>
         </div>
       </div>
 
       {/* Overlay for mobile */}
       {mobileOpen && <div className="mobile-overlay" onClick={() => setMobileOpen(false)} />}
+
+      {/* Request a Quote modal */}
+      <RequestQuoteModal isOpen={quoteOpen} onClose={() => setQuoteOpen(false)} />
     </>
   );
 }

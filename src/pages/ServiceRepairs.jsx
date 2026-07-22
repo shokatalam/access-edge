@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./ServicePages.css";
 import { IconLightning, IconWrench, IconClipboard, IconShield } from "../data/icons";
+import repairsImg from "../assets/images/service/repair.jpg";
 
 const benefits = [
   {
@@ -26,26 +27,20 @@ const benefits = [
   },
 ];
 
-const steps = [
-  { num: 1, title: "Diagnose the Problem", text: "We inspect every component — springs, cables, rollers, tracks, hinges, opener — to identify the root cause." },
-  { num: 2, title: "Explain Your Options", text: "You get a clear breakdown of what is needed, how much it costs, and how long it will take." },
-  { num: 3, title: "Professional Repair", text: "Using premium-grade replacement parts, we complete the repair with precision and safety as our top priorities." },
-  { num: 4, title: "Safety & Functionality Test", text: "We run multiple open/close cycles, test the auto-reverse safety system, and ensure smooth, quiet operation before we leave." },
-];
-
-const signs = [
-  "The door will not open or close fully, reverses unexpectedly, or moves erratically",
-  "You hear grinding, scraping, or snapping sounds during operation",
-  "The door is sagging, crooked, or has visible gaps when closed",
-  "Your remote or wall switch works intermittently or not at all",
-  "The door feels heavy or difficult to lift manually",
+const repairServices = [
+  "Garage door spring repair",
+  "Garage door opener repair",
+  "Cable and roller replacement",
+  "Overhead door repair",
+  "Off-track garage door repair",
 ];
 
 const faqs = [
-  { q: "Can you repair my garage door the same day?", a: "In most cases, yes. We keep a full inventory of common replacement parts on our trucks and schedule same-day service for customers in Atlanta and the surrounding metro area. Call us before noon for the best chance of same-day repair." },
-  { q: "How long does a typical garage door repair take?", a: "Most repairs — including spring replacements, cable repairs, and opener troubleshooting — are completed within 1 to 3 hours. We work efficiently without cutting corners." },
-  { q: "Is it safe to use my garage door if it is making strange noises?", a: "We recommend stopping use immediately and calling a professional. Unusual noises often indicate worn springs, loose hardware, or failing rollers that can lead to sudden failure or injury." },
-  { q: "Do you charge for service calls or estimates?", a: "We provide free estimates for all repairs. There is no charge for the diagnostic visit — you only pay for the work you approve." },
+  { q: "What types of garage doors do you repair?", a: "We repair all types of residential and commercial garage doors, including insulated, overhead, roll-up, and custom systems." },
+  { q: "Do you offer same-day garage door repair in Atlanta?", a: "Yes, we provide same-day and emergency repair services for urgent garage door issues." },
+  { q: "How long does garage door repair take?", a: "Most repairs can be completed within a few hours, depending on the issue and required parts." },
+  { q: "Do you provide maintenance services?", a: "Yes, we offer routine maintenance services to keep your garage door working smoothly and prevent future problems." },
+  { q: "Are your repairs durable and long-lasting?", a: "Yes, we use high-quality parts and professional techniques to ensure reliable and long-lasting repair results." },
 ];
 
 export default function ServiceRepairs() {
@@ -57,7 +52,7 @@ export default function ServiceRepairs() {
       <section
         className="page-hero sv-hero"
         style={{
-          backgroundImage: `linear-gradient(135deg,rgba(10,26,60,.75) 50%,rgba(10,26,60,.55)), url(/images/garage_image.png)`,
+          backgroundImage: `linear-gradient(135deg,rgba(10,26,60,.75) 50%,rgba(10,26,60,.55)), url(/images/hero-repairs.webp)`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
@@ -71,9 +66,9 @@ export default function ServiceRepairs() {
             <span className="sv-hero-badge-dot" />
             Atlanta's Trusted Repair Experts
           </div>
-          <h1>Expert Garage Door Repairs in Atlanta — Fast, Reliable, Affordable</h1>
+          <h1>Garage Door Repair Atlanta GA for Fast & Reliable Service</h1>
           <p className="page-hero-sub">
-            When your garage door breaks down, it is more than an inconvenience — it is a security risk and a disruption to your daily routine. At Access Edge Garage Door, we provide fast, professional repair services across Atlanta and Metro Atlanta. From broken springs and snapped cables to off-track doors and malfunctioning openers, our technicians arrive equipped to diagnose and fix the problem on the spot.
+            Get expert garage door repair in Atlanta, GA, for residential and commercial properties. At Access Edge Garage Door, we provide rapid, affordable, and professional repair solutions to restore your garage door's safety and performance. Whether your door is stuck, noisy, or not working properly, our skilled specialists in garage door repair are ready to resolve the issue quickly and efficiently.
           </p>
           <div className="sv-hero-stats">
             <div className="sv-hero-stat">
@@ -94,19 +89,47 @@ export default function ServiceRepairs() {
         </div>
       </section>
 
-      {/* ════════ WHY CHOOSE ════════ */}
-      <section className="section why-choose sv-why-choose" data-reveal="fade-up">
+      {/* ════════ SERVICES OVERVIEW ════════ */}
+      <section className="section sv-services" data-reveal="fade-up" style={{ background: "var(--light)" }}>
         <div className="container">
           <div className="section-title">
-            <span className="eyebrow">Why Choose Us</span>
-            <h2>Why Choose Us for Garage Door Repairs</h2>
+            <span className="eyebrow">Our Services</span>
+            <h2>Professional Garage Door Repair Services in Atlanta</h2>
           </div>
-          <div className="benefits-grid" data-reveal-stagger>
+          <div className="sv-services-card">
+            <div className="sv-services-grid">
+              <div className="sv-services-image">
+                <img src={repairsImg} alt="Professional garage door repair services" loading="lazy" />
+              </div>
+              <div className="sv-services-content">
+                <p className="sv-services-intro">We offer comprehensive services for garage door repair in Atlanta, handling all types of issues with precision and care. From minor fixes to major repairs, our team ensures smooth and long-lasting results.</p>
+                <ul className="sv-services-list">
+                  {repairServices.map((s, i) => (
+                    <li key={i}>
+                      <span className="sv-svc-icon">{String(i + 1).padStart(2, "0")}</span>
+                      {s}
+                    </li>
+                  ))}
+                </ul>
+                <p className="sv-services-footnote">All repairs are completed using high-quality parts to ensure durability, safety, and reliable performance.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ════════ FEATURES ════════ */}
+      <section className="section sv-features" data-reveal="fade-up">
+        <div className="container">
+          <div className="section-title">
+            <span className="eyebrow">Features</span>
+            <h2>Features Include</h2>
+          </div>
+          <div className="sv-features-grid">
             {benefits.map((b, i) => (
-              <div key={i} className="benefit-card sv-benefit-card">
-                <div className="sv-benefit-icon-circle">
-                  <div className="benefit-icon">{b.icon}</div>
-                </div>
+              <div key={i} className="sv-feature-card">
+                <span className="sv-feature-num">{String(i + 1).padStart(2, "0")}</span>
+                <div className="sv-feature-icon">{b.icon}</div>
                 <h3>{b.title}</h3>
                 <p>{b.text}</p>
               </div>
@@ -115,60 +138,23 @@ export default function ServiceRepairs() {
         </div>
       </section>
 
-      {/* ════════ PROCESS ════════ */}
-      <section className="section sv-process" data-reveal="fade-up" style={{ background: "var(--light)" }}>
-        <div className="container">
-          <div className="section-title">
-            <span className="eyebrow">Our Process</span>
-            <h2>Our Garage Door Repair Process</h2>
-          </div>
-          <div className="process-steps">
-            {steps.map((s) => (
-              <div key={s.num} className="step sv-step">
-                <div className="sv-step-num">{s.num}</div>
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ════════ OVERVIEW ════════ */}
+      {/* ════════ WHY CHOOSE ACCESS EDGE GARAGE DOOR ════════ */}
       <section className="section overview-section sv-overview" data-reveal="fade-up">
         <div className="container">
           <div className="section-title">
-            <span className="eyebrow">Overview</span>
-            <h2>Professional Garage Door Repair You Can Trust</h2>
+            <span className="eyebrow">Why Choose Access Edge Garage Door</span>
+            <h2>Your Trusted Repair Partner</h2>
           </div>
           <div className="overview-content">
-            <p>Garage doors are complex mechanical systems that endure significant wear and tear. Between the tension in the springs, the constant movement of cables and rollers, and the strain on the opener motor, something is bound to need attention eventually. When that happens, attempting a do-it-yourself repair can be dangerous — garage door springs are under extreme tension and can cause serious injury if mishandled. That is where Access Edge Garage Door comes in.</p>
-            <p>We have been keeping Atlanta homes safe and functional with prompt, professional garage door repairs. Whether you live in a historic bungalow in Decatur, a modern home in Alpharetta, or a townhouse in Midtown, we bring the same level of expertise and care to every job. Our trucks are stocked with thousands of parts from leading manufacturers, which means fewer return visits and faster service for you. From minor adjustments to major component replacements, we get your door working like new — and we stand behind every repair with a warranty on parts and labor.</p>
+            <p>At Access Edge Garage Door, we specialize in repairing garage doors in Atlanta, providing fast and dependable solutions for all types of issues. From broken springs and opener problems to off-track doors, our skilled technicians ensure your garage door operates safely and efficiently.</p>
+            <p>Our focus is on delivering long-lasting repairs using high-quality components, helping you avoid future breakdowns and costly replacements.</p>
+            <p>Access Edge Garage Door is a trusted company for garage door repairs in Atlanta, known for reliable and affordable services. Our experienced technicians handle both residential and commercial repairs using high-quality parts and proven techniques. With same-day service, transparent pricing, and a commitment to customer satisfaction, we ensure a hassle-free experience every time.</p>
           </div>
-        </div>
-      </section>
-
-      {/* ════════ SIGNS ════════ */}
-      <section className="section sv-signs" data-reveal="fade-up" style={{ background: "var(--light)" }}>
-        <div className="container">
-          <div className="section-title">
-            <span className="eyebrow">Signs You Need Repairs</span>
-            <h2>Signs You Need Garage Door Repair</h2>
-            <p>If your garage door is showing any of these signs, it is time to call a professional.</p>
-          </div>
-          <ul className="signs-list sv-signs-list">
-            {signs.map((s, i) => (
-              <li key={i}>
-                <span className="sv-sign-icon">⚠</span>
-                {s}
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
 
       {/* ════════ FAQS ════════ */}
-      <section className="section sv-faq" data-reveal="fade-up">
+      <section className="section sv-faq" data-reveal="fade-up" style={{ background: "var(--light)" }}>
         <div className="container">
           <div className="section-title">
             <span className="eyebrow">FAQs</span>
@@ -205,9 +191,9 @@ export default function ServiceRepairs() {
         <div className="sv-cta-orb sv-cta-orb--1" />
         <div className="sv-cta-orb sv-cta-orb--2" />
         <div className="container">
-          <h2>Need a Repair? We Are Ready to Help</h2>
-          <p>Do not let a broken garage door disrupt your day. Call Access Edge Garage Door for fast, professional repair service in Atlanta.</p>
-          <Link to="/contact" className="btn btn-orange">Schedule Your Repair →</Link>
+          <h2>Need Fast Garage Door Repair?</h2>
+          <p>Get fast and affordable garage door repair in Atlanta, GA, today. Call now or request your free estimate for same-day service.</p>
+          <Link to="/contact" className="btn btn-orange">Get Your Free Quote →</Link>
         </div>
       </section>
     </div>

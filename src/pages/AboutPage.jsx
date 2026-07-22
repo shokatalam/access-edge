@@ -1,7 +1,14 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import "./AboutPage.css";
-import { IconAlarm, IconHammer, IconHandshake, IconNeighborhood, IconShield, IconStar, IconLightning, IconLock } from "../data/icons";
+import { IconAlarm, IconHammer, IconHandshake, IconNeighborhood, IconShield, IconStar, IconLightning, IconLock, IconCheckCircle } from "../data/icons";
+
+/* ── About Section Images ── */
+import aboutStoryImg from "../assets/images/garage_image.png";
+import aboutMissionImg from "../assets/images/service/installation.jpeg";
+import aboutStatsImg from "../assets/images/garage_door_image.png";
+import aboutValuesImg from "../assets/images/garage_vehicle.png";
+import aboutTrustImg from "../assets/images/access_edge.png";
 
 const values = [
   {
@@ -103,48 +110,80 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ════════ OUR STORY ════════ */}
+      {/* ════════ OUR STORY — Grid: Image + Content ════════ */}
       <section className="section ab-story" data-reveal="fade-up">
         <div className="container">
           <div className="section-title">
             <span className="eyebrow">Our Story</span>
             <h2>How We Became Atlanta's Trusted Garage Door Company</h2>
           </div>
-          <div className="ab-story-content">
-            <p>Access Edge Garage Door was founded with a straightforward mission: give Atlanta homeowners a garage door service they can actually trust. Too often, homeowners call a garage door company only to deal with hidden fees, rushed work, or technicians who do not show up when promised. We saw an opportunity to do things differently — and that is exactly what we have done.</p>
-            <p>Starting with a single truck and a commitment to honest pricing, we built Access Edge Garage Door one job at a time, one satisfied customer at a time. We focused on the neighborhoods we know — from the historic streets of Decatur to the sprawling suburbs of Marietta, Roswell, and Alpharetta. Every call we answered, every spring we replaced, every new door we installed reinforced our belief that quality work and clear communication matter more than anything.</p>
-            <p>Today, we serve homeowners across all of Metro Atlanta with a team of experienced technicians who share the same values: show up on time, do the job right, charge a fair price, and treat every home like it is our own. We have grown from that single truck to a fleet of fully stocked service vehicles, but the principles that got us here have never changed.</p>
+          <div className="ab-story-grid">
+            <div className="ab-story-image-wrap">
+              <div className="ab-story-image-frame">
+                <div className="ab-story-image-accent" />
+                <img
+                  src={aboutStoryImg}
+                  alt="Access Edge Garage Door team and service vehicle"
+                  onError={(e) => { e.target.style.display = "none"; e.target.parentNode.innerHTML = '<div class=\"ab-section-img-ph\">📖 Our Story</div>'; }}
+                />
+                <div className="ab-story-image-badge">
+                  <IconStar size={14} />
+                  <span>Since 2013</span>
+                </div>
+              </div>
+            </div>
+            <div className="ab-story-content">
+              <p>Access Edge Garage Door was founded with a straightforward mission: give Atlanta homeowners a garage door service they can actually trust. Too often, homeowners call a garage door company only to deal with hidden fees, rushed work, or technicians who do not show up when promised. We saw an opportunity to do things differently — and that is exactly what we have done.</p>
+              <p>Starting with a single truck and a commitment to honest pricing, we built Access Edge Garage Door one job at a time, one satisfied customer at a time. We focused on the neighborhoods we know — from the historic streets of Decatur to the sprawling suburbs of Marietta, Roswell, and Alpharetta. Every call we answered, every spring we replaced, every new door we installed reinforced our belief that quality work and clear communication matter more than anything.</p>
+              <p>Today, we serve homeowners across all of Metro Atlanta with a team of experienced technicians who share the same values: show up on time, do the job right, charge a fair price, and treat every home like it is our own. We have grown from that single truck to a fleet of fully stocked service vehicles, but the principles that got us here have never changed.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      {/* ════════ MISSION & VISION ════════ */}
-      <section className="section" data-reveal="fade-up" style={{ background: "var(--light)" }}>
+      {/* ════════ MISSION & VISION — Dual Cards + Image ════════ */}
+      <section className="section ab-mission" data-reveal="fade-up" style={{ background: "var(--light)" }}>
         <div className="container">
           <div className="section-title">
             <span className="eyebrow">Our Purpose</span>
             <h2>Mission & Vision</h2>
           </div>
           <div className="ab-mission-grid">
-            <div className="ab-mission-card ab-mission-card--mission">
-              <div className="ab-mission-icon">🎯</div>
-              <h3>Our Mission</h3>
-              <blockquote>
-                "To provide Atlanta homeowners and small business owners with professional garage door services that are safe, reliable, and transparent — delivered by skilled technicians who take pride in their work and treat every customer like a neighbor."
-              </blockquote>
+            <div className="ab-mission-cards">
+              <div className="ab-mission-card ab-mission-card--mission">
+                <div className="ab-mission-icon">🎯</div>
+                <h3>Our Mission</h3>
+                <blockquote>
+                  "To provide Atlanta homeowners and small business owners with professional garage door services that are safe, reliable, and transparent — delivered by skilled technicians who take pride in their work and treat every customer like a neighbor."
+                </blockquote>
+              </div>
+              <div className="ab-mission-card ab-mission-card--vision">
+                <div className="ab-mission-icon">🔭</div>
+                <h3>Our Vision</h3>
+                <blockquote>
+                  "To be the most trusted and respected garage door company in Metro Atlanta — known not just for our technical expertise, but for our unwavering commitment to honesty, quality, and community."
+                </blockquote>
+              </div>
             </div>
-            <div className="ab-mission-card ab-mission-card--vision">
-              <div className="ab-mission-icon">🔭</div>
-              <h3>Our Vision</h3>
-              <blockquote>
-                "To be the most trusted and respected garage door company in Metro Atlanta — known not just for our technical expertise, but for our unwavering commitment to honesty, quality, and community."
-              </blockquote>
+            <div className="ab-mission-image-wrap">
+              <div className="ab-mission-image-frame">
+                <div className="ab-mission-image-accent" />
+                <img
+                  src={aboutMissionImg}
+                  alt="Professional garage door installation by Access Edge"
+                  onError={(e) => { e.target.style.display = "none"; e.target.parentNode.innerHTML = '<div class=\"ab-section-img-ph\">🎯 Purpose</div>'; }}
+                />
+                <div className="ab-mission-image-badge">
+                  <IconCheckCircle size={14} />
+                  <span>Quality Guaranteed</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ════════ STATS COUNTER ════════ */}
+      {/* ════════ STATS COUNTER — Stats + Decorative Image ════════ */}
       <section className="section ab-stats" data-reveal="fade-up">
         <div className="ab-stats-orb ab-stats-orb--1" />
         <div className="ab-stats-orb ab-stats-orb--2" />
@@ -153,53 +192,85 @@ export default function AboutPage() {
             <span className="eyebrow" style={{ color: "rgba(255,255,255,.5)" }}>By the Numbers</span>
             <h2 style={{ color: "#fff" }}>Our Impact in Metro Atlanta</h2>
           </div>
-          <div className="ab-stats-grid">
-            <div className="ab-stat-item">
-              <div className="ab-stat-number">10<span>+</span></div>
-              <div className="ab-stat-label">Years in Business</div>
-              <div className="ab-stat-divider" />
+          <div className="ab-stats-grid-wrap">
+            <div className="ab-stats-grid">
+              <div className="ab-stat-item">
+                <div className="ab-stat-number">10<span>+</span></div>
+                <div className="ab-stat-label">Years in Business</div>
+                <div className="ab-stat-divider" />
+              </div>
+              <div className="ab-stat-item">
+                <div className="ab-stat-number">5000<span>+</span></div>
+                <div className="ab-stat-label">Homes Served</div>
+                <div className="ab-stat-divider" />
+              </div>
+              <div className="ab-stat-item">
+                <div className="ab-stat-number">800<span>+</span></div>
+                <div className="ab-stat-label">5-Star Reviews</div>
+                <div className="ab-stat-divider" />
+              </div>
+              <div className="ab-stat-item">
+                <div className="ab-stat-number">15<span>+</span></div>
+                <div className="ab-stat-label">Certified Techs</div>
+                <div className="ab-stat-divider" />
+              </div>
             </div>
-            <div className="ab-stat-item">
-              <div className="ab-stat-number">5000<span>+</span></div>
-              <div className="ab-stat-label">Homes Served</div>
-              <div className="ab-stat-divider" />
-            </div>
-            <div className="ab-stat-item">
-              <div className="ab-stat-number">800<span>+</span></div>
-              <div className="ab-stat-label">5-Star Reviews</div>
-              <div className="ab-stat-divider" />
-            </div>
-            <div className="ab-stat-item">
-              <div className="ab-stat-number">15<span>+</span></div>
-              <div className="ab-stat-label">Certified Techs</div>
-              <div className="ab-stat-divider" />
+            <div className="ab-stats-image-wrap">
+              <div className="ab-stats-image-frame">
+                <div className="ab-stats-image-accent" />
+                <img
+                  src={aboutStatsImg}
+                  alt="Beautiful garage door installation in Atlanta"
+                  onError={(e) => { e.target.style.display = "none"; e.target.parentNode.innerHTML = '<div class=\"ab-section-img-ph\">📊 Impact</div>'; }}
+                />
+                <div className="ab-stats-image-badge">
+                  <IconStar size={14} />
+                  <span>4.9★ Avg. Rating</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ════════ OUR VALUES ════════ */}
+      {/* ════════ OUR VALUES — Image + 2×2 Cards ════════ */}
       <section className="section ab-values" data-reveal="fade-up">
         <div className="container">
           <div className="section-title">
             <span className="eyebrow">Our Values</span>
             <h2>What We Stand For</h2>
           </div>
-          <div className="benefits-grid" data-reveal-stagger>
-            {values.map((v, i) => (
-              <div key={i} className="benefit-card ab-value-card">
-                <div className="ab-value-icon-circle">
-                  <div className="benefit-icon">{v.icon}</div>
+          <div className="ab-values-grid">
+            <div className="ab-values-image-wrap">
+              <div className="ab-values-image-frame">
+                <div className="ab-values-image-accent" />
+                <img
+                  src={aboutValuesImg}
+                  alt="Access Edge Garage Door service vehicle"
+                  onError={(e) => { e.target.style.display = "none"; e.target.parentNode.innerHTML = '<div class=\"ab-section-img-ph\">⭐ Our Values</div>'; }}
+                />
+                <div className="ab-values-image-badge">
+                  <IconStar size={14} />
+                  <span>Built on Trust</span>
                 </div>
-                <h3>{v.title}</h3>
-                <p>{v.text}</p>
               </div>
-            ))}
+            </div>
+            <div className="benefits-grid" data-reveal-stagger>
+              {values.map((v, i) => (
+                <div key={i} className="benefit-card ab-value-card">
+                  <div className="ab-value-icon-circle">
+                    <div className="benefit-icon">{v.icon}</div>
+                  </div>
+                  <h3>{v.title}</h3>
+                  <p>{v.text}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
 
-      {/* ════════ WHY TRUST US ════════ */}
+      {/* ════════ WHY TRUST US — Image + Checklist ════════ */}
       <section className="section ab-trust" data-reveal="fade-up">
         <div className="container">
           <div className="section-title">
@@ -207,15 +278,31 @@ export default function AboutPage() {
             <h2>Why Homeowners Trust Access Edge</h2>
           </div>
           <div className="ab-trust-grid">
-            {trustItems.map((t, i) => (
-              <div key={i} className="ab-trust-item">
-                <div className="ab-trust-icon">{t.icon}</div>
-                <div className="ab-trust-text">
-                  <strong>{t.title}</strong>
-                  <p>{t.text}</p>
+            <div className="ab-trust-image-wrap">
+              <div className="ab-trust-image-frame">
+                <div className="ab-trust-image-accent" />
+                <img
+                  src={aboutTrustImg}
+                  alt="Access Edge Garage Door logo and brand"
+                  onError={(e) => { e.target.style.display = "none"; e.target.parentNode.innerHTML = '<div class=\"ab-section-img-ph\">🛡️ Why Trust Us</div>'; }}
+                />
+                <div className="ab-trust-image-badge">
+                  <IconShield size={14} />
+                  <span>Licensed & Insured</span>
                 </div>
               </div>
-            ))}
+            </div>
+            <div className="ab-trust-items">
+              {trustItems.map((t, i) => (
+                <div key={i} className="ab-trust-item">
+                  <div className="ab-trust-icon">{t.icon}</div>
+                  <div className="ab-trust-text">
+                    <strong>{t.title}</strong>
+                    <p>{t.text}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

@@ -1,6 +1,10 @@
-import { IconCheckCircle, IconArrowRight, IconStar, IconClock, IconAward, IconChat } from "../data/icons";
+import { useState } from "react";
+import { IconCheckCircle, IconArrowRight, IconStar, IconClock, IconAward } from "../data/icons";
+import RequestQuoteModal from "./RequestQuoteModal";
 
 export default function Hero({ heroImage }) {
+  const [quoteOpen, setQuoteOpen] = useState(false);
+
   return (
     <header className="hero">
       {/* ── Layered Background ── */}
@@ -68,10 +72,10 @@ export default function Hero({ heroImage }) {
             <a href="tel:4706664097" className="btn-hero btn-hero--primary btn-hero--glow">
               <span className="btn-hero-label">📞 CALL NOW</span>
             </a>
-            <a href="#quote" className="btn-hero btn-hero--secondary">
+            <button className="btn-hero btn-hero--secondary btn-hero--pulse" onClick={() => setQuoteOpen(true)}>
               <span className="btn-hero-label">GET FREE ESTIMATE</span>
               <IconArrowRight size={16} className="btn-hero-arrow" />
-            </a>
+            </button>
           </div>
         </div>
 
@@ -129,65 +133,8 @@ export default function Hero({ heroImage }) {
         </div>
       </div>
 
-      {/* ════ Full-Width Inline Message Card ════ */}
-      <div className="hero-form-wrapper">
-        <div className="container">
-          <div className="hero-form-card">
-            <div className="hero-form-header">
-              <IconChat size={20} className="hero-form-header-icon" />
-              <span className="hero-form-header-text">Send us a Message</span>
-              <span className="hero-form-badge">Free Estimate</span>
-            </div>
-            <form className="hero-form" onSubmit={(e) => e.preventDefault()}>
-              <div className="hero-form-row">
-                <input
-                  type="text"
-                  className="hero-form-input"
-                  placeholder="Your Name"
-                  required
-                />
-                <input
-                  type="email"
-                  className="hero-form-input"
-                  placeholder="Email Address"
-                  required
-                />
-                <input
-                  type="tel"
-                  className="hero-form-input"
-                  placeholder="Phone Number"
-                  required
-                />
-                <select className="hero-form-input hero-form-select" required defaultValue="">
-                  <option value="" disabled>Service Needed</option>
-                  <option value="repair">Repair</option>
-                  <option value="installation">Installation</option>
-                  <option value="emergency">Emergency</option>
-                  <option value="maintenance">Maintenance</option>
-                </select>
-              </div>
-              <div className="hero-form-row hero-form-row--message">
-                <textarea
-                  className="hero-form-input hero-form-textarea"
-                  placeholder="Tell us about your garage door issue..."
-                  rows={3}
-                  required
-                />
-              </div>
-              <div className="hero-form-footer">
-                <button type="submit" className="hero-form-btn">
-                  Send Message
-                  <IconArrowRight size={16} />
-                </button>
-                <span className="hero-form-trust">
-                  <IconCheckCircle size={16} />
-                  We respond within 10 minutes, even after hours
-                </span>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
+      {/* Request a Quote modal */}
+      <RequestQuoteModal isOpen={quoteOpen} onClose={() => setQuoteOpen(false)} />
     </header>
   );
 }

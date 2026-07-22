@@ -1242,3 +1242,620 @@
   
   .loc-card { padding: 24px 20px; }
 }
+
+/* ==========================================
+   EXPERT INSTALLATION SECTION — Image + Content
+   ========================================== */
+.loc-expert-section {
+  padding: 90px 0;
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+}
+.loc-expert-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(245,148,31,.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.loc-expert-section .section-header h2 { color: #fff; }
+.loc-expert-subtitle {
+  font-size: 15px;
+  color: var(--orange);
+  font-weight: 600;
+  margin-top: 8px;
+}
+.loc-expert-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Image side */
+.loc-expert-image-wrap {
+  position: relative;
+}
+.loc-expert-image-frame {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,.3);
+}
+.loc-expert-image-accent {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 3px solid var(--orange);
+  border-radius: 12px;
+  top: -10px;
+  left: -10px;
+  z-index: 1;
+  opacity: .4;
+}
+.loc-expert-image-frame img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+  transition: transform .6s ease;
+}
+.loc-expert-image-frame:hover img {
+  transform: scale(1.05);
+}
+.loc-expert-image-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245,148,31,.92);
+  backdrop-filter: blur(8px);
+  padding: 10px 18px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(245,148,31,.3);
+}
+.loc-expert-image-badge svg { flex-shrink: 0; }
+
+/* Content side */
+.loc-expert-content {
+  text-align: left;
+}
+.loc-expert-text {
+  font-size: 15px;
+  color: rgba(255,255,255,.7);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+.loc-expert-benefits {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.loc-expert-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: rgba(255,255,255,.85);
+  padding: 11px 16px;
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 10px;
+  transition: background .3s ease, transform .3s ease;
+}
+.loc-expert-benefits li:hover {
+  background: rgba(255,255,255,.08);
+  transform: translateY(-2px);
+}
+.loc-expert-benefits li svg { color: var(--orange); flex-shrink: 0; }
+.loc-expert-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ==========================================
+   DESIGN OPTIONS SECTION — Content + Image
+   ========================================== */
+.loc-design-section {
+  padding: 90px 0;
+  background: var(--light);
+}
+.loc-design-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.loc-design-content p {
+  font-size: 15px;
+  color: var(--gray);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+.loc-design-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.loc-design-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--navy);
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.loc-design-item:hover {
+  transform: translateX(6px);
+  box-shadow: 0 4px 16px rgba(10,26,60,.06);
+  border-color: rgba(245,148,31,.2);
+}
+.loc-design-item-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(245,148,31,.1);
+  color: var(--orange);
+  flex-shrink: 0;
+}
+
+/* Design Image */
+.loc-design-image-wrap {
+  position: relative;
+}
+.loc-design-image-frame {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 16px 48px rgba(10,26,60,.1);
+}
+.loc-design-image-accent {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 3px solid var(--orange);
+  border-radius: 12px;
+  bottom: -10px;
+  right: -10px;
+  z-index: 1;
+  opacity: .4;
+}
+.loc-design-image-frame img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  transition: transform .6s ease;
+}
+.loc-design-image-frame:hover img {
+  transform: scale(1.05);
+}
+.loc-design-image-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(10,26,60,.88);
+  backdrop-filter: blur(8px);
+  padding: 10px 20px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--orange);
+  border: 1px solid rgba(245,148,31,.2);
+  box-shadow: 0 4px 16px rgba(0,0,0,.15);
+}
+
+/* ==========================================
+   WHY REPLACE SECTION — Image + Content
+   ========================================== */
+.loc-why-replace-section {
+  padding: 90px 0;
+  background: #fff;
+}
+.loc-why-replace-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Image side */
+.loc-why-replace-image-wrap {
+  position: relative;
+}
+.loc-why-replace-image-frame {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,.1);
+}
+.loc-why-replace-image-accent {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 3px solid var(--orange);
+  border-radius: 12px;
+  top: -10px;
+  right: -10px;
+  z-index: 1;
+  opacity: .4;
+}
+.loc-why-replace-image-frame img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+  transition: transform .6s ease;
+}
+.loc-why-replace-image-frame:hover img {
+  transform: scale(1.05);
+}
+.loc-why-replace-image-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: rgba(245,148,31,.92);
+  backdrop-filter: blur(8px);
+  padding: 10px 20px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(245,148,31,.3);
+}
+
+/* Content side */
+.loc-why-replace-content p {
+  font-size: 15px;
+  color: var(--gray);
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+.loc-why-replace-reasons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.loc-why-replace-reason {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 20px;
+  background: var(--light);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--navy);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.loc-why-replace-reason:hover {
+  transform: translateX(6px);
+  box-shadow: 0 4px 16px rgba(10,26,60,.06);
+}
+.loc-why-replace-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--orange), #e07d0e);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   INSTALLATION PROCESS SECTION — Content + Image
+   ========================================== */
+.loc-install-process-section {
+  padding: 90px 0;
+  background: var(--light);
+}
+.loc-install-process-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Right side (content + steps) */
+.loc-install-process-right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.loc-install-process-content p {
+  font-size: 15px;
+  color: var(--gray);
+  line-height: 1.8;
+}
+.loc-install-process-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.loc-install-process-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px 22px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.loc-install-process-step:hover {
+  transform: translateX(6px);
+  box-shadow: 0 8px 24px rgba(10,26,60,.06);
+  border-color: rgba(245,148,31,.2);
+}
+.loc-install-step-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--orange);
+  font-size: 14px;
+  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.loc-install-step-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--navy);
+  line-height: 1.5;
+}
+
+/* Image side */
+.loc-install-process-image-wrap {
+  position: relative;
+}
+.loc-install-process-image-frame {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(10,26,60,.1);
+}
+.loc-install-process-image-accent {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 3px solid var(--orange);
+  border-radius: 12px;
+  bottom: -10px;
+  left: -10px;
+  z-index: 1;
+  opacity: .4;
+}
+.loc-install-process-image-frame img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+  transition: transform .6s ease;
+}
+.loc-install-process-image-frame:hover img {
+  transform: scale(1.05);
+}
+.loc-install-process-image-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245,148,31,.92);
+  backdrop-filter: blur(8px);
+  padding: 10px 18px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(245,148,31,.3);
+}
+
+/* ==========================================
+   LOCAL BENEFITS SECTION — Content + Image
+   ========================================== */
+.loc-local-benefits-section {
+  padding: 90px 0;
+  background: var(--navy);
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+}
+.loc-local-benefits-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 70% 30%, rgba(245,148,31,.06) 0%, transparent 60%);
+  pointer-events: none;
+}
+.loc-local-benefits-section .section-header h2 { color: #fff; }
+.loc-local-benefits-section .section-header p { color: rgba(255,255,255,.6); }
+.loc-local-benefits-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 50px;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Left side (content + benefits) */
+.loc-local-benefits-left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.loc-local-benefits-content p {
+  font-size: 15px;
+  color: rgba(255,255,255,.7);
+  line-height: 1.8;
+}
+.loc-local-benefits-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.loc-local-benefit-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255,255,255,.9);
+  transition: background .3s ease, transform .3s ease;
+}
+.loc-local-benefit-card:hover {
+  background: rgba(255,255,255,.09);
+  transform: translateY(-2px);
+}
+.loc-local-benefit-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(245,148,31,.15);
+  color: var(--orange);
+  flex-shrink: 0;
+}
+
+/* Right side (image) */
+.loc-local-benefits-image-wrap {
+  position: relative;
+}
+.loc-local-benefits-image-frame {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,.3);
+}
+.loc-local-benefits-image-accent {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border: 3px solid var(--orange);
+  border-radius: 12px;
+  top: -10px;
+  left: -10px;
+  z-index: 1;
+  opacity: .4;
+}
+.loc-local-benefits-image-frame img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+  transition: transform .6s ease;
+}
+.loc-local-benefits-image-frame:hover img {
+  transform: scale(1.05);
+}
+.loc-local-benefits-image-badge {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245,148,31,.92);
+  backdrop-filter: blur(8px);
+  padding: 10px 18px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(245,148,31,.3);
+}
+
+/* ==========================================
+   RESPONSIVE — New Sections
+   ========================================== */
+@media (max-width: 1024px) {
+  .loc-expert-grid { grid-template-columns: 1fr; gap: 36px; }
+  .loc-expert-image-frame img { height: 320px; }
+  .loc-design-grid { grid-template-columns: 1fr; gap: 36px; }
+  .loc-design-image-frame img { height: 320px; }
+  .loc-why-replace-grid { grid-template-columns: 1fr; gap: 36px; }
+  .loc-why-replace-image-frame img { height: 320px; }
+  .loc-install-process-grid { grid-template-columns: 1fr; gap: 36px; }
+  .loc-install-process-image-frame img { height: 320px; }
+  .loc-local-benefits-grid { grid-template-columns: 1fr; gap: 36px; }
+  .loc-local-benefits-image-frame img { height: 320px; }
+}
+
+@media (max-width: 900px) {
+  .loc-expert-grid { grid-template-columns: 1fr; gap: 32px; }
+  .loc-expert-image-frame img { height: 280px; }
+  .loc-expert-benefits { grid-template-columns: 1fr; }
+  .loc-design-grid { grid-template-columns: 1fr; gap: 32px; }
+  .loc-design-image-frame img { height: 280px; }
+  .loc-why-replace-grid { grid-template-columns: 1fr; gap: 32px; }
+  .loc-why-replace-image-frame img { height: 280px; }
+  .loc-install-process-grid { grid-template-columns: 1fr; gap: 32px; }
+  .loc-install-process-image-frame img { height: 280px; }
+  .loc-local-benefits-grid { grid-template-columns: 1fr; gap: 32px; }
+  .loc-local-benefits-image-frame img { height: 280px; }
+  .loc-local-benefits-list { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+  .loc-expert-section { padding: 60px 0; }
+  .loc-expert-image-frame img { height: 220px; }
+  .loc-expert-image-accent { display: none; }
+  .loc-design-section { padding: 60px 0; }
+  .loc-design-image-frame img { height: 220px; }
+  .loc-design-image-accent { display: none; }
+  .loc-why-replace-section { padding: 60px 0; }
+  .loc-why-replace-image-frame img { height: 220px; }
+  .loc-why-replace-image-accent { display: none; }
+  .loc-install-process-section { padding: 60px 0; }
+  .loc-install-process-image-frame img { height: 220px; }
+  .loc-install-process-image-accent { display: none; }
+  .loc-local-benefits-section { padding: 60px 0; }
+  .loc-local-benefits-image-frame img { height: 220px; }
+  .loc-local-benefits-image-accent { display: none; }
+  .loc-local-benefits-list { grid-template-columns: 1fr; }
+}

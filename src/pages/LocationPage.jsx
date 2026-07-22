@@ -26,6 +26,20 @@ import "./LocationPage.css";
 import beforeImg from "../assets/images/before_garage_door.png";
 import afterImg from "../assets/images/garage_door_image.png";
 
+/* ── Location Hero Images ── */
+import locHero1 from "../assets/images/location/location1.png";
+import locHero2 from "../assets/images/location/location 2.png";
+import locHero3 from "../assets/images/location/location 3.png";
+
+const heroLocationImages = [locHero1, locHero2, locHero3];
+
+/* ── Section Images ── */
+import expertImg from "../assets/images/garage_image.png";
+import designImg from "../assets/images/service/installation.jpeg";
+import whyReplaceImg from "../assets/images/service/repair.jpg";
+import installProcessImg from "../assets/images/garage_vehicle.png";
+import localBenefitsImg from "../assets/images/garage_door_image.png";
+
 /* ── Services list ── */
 const servicesList = [
   { name: "New Garage Door Installation", path: "/services/installation", icon: <IconDoor size={24} /> },
@@ -140,6 +154,12 @@ function FaqItem({ q, a, isOpen, onClick }) {
   );
 }
 
+/* ── Image fallback helper ── */
+function imgFallback(e, label) {
+  e.target.style.display = "none";
+  e.target.parentNode.innerHTML = `<div class="loc-section-img-ph">${label}</div>`;
+}
+
 /* ── Component ── */
 export default function LocationPage() {
   const { id } = useParams();
@@ -156,6 +176,11 @@ export default function LocationPage() {
 
   /* Scroll reveal refs */
   const aboutRef = useScrollReveal();
+  const expertRef = useScrollReveal();
+  const designRef = useScrollReveal();
+  const whyReplaceRef = useScrollReveal();
+  const installProcessRef = useScrollReveal();
+  const localBenefitsRef = useScrollReveal();
   const benefitsRef = useScrollReveal();
   const servicesRef = useScrollReveal();
   const processRef = useScrollReveal();
@@ -178,7 +203,8 @@ export default function LocationPage() {
     );
   }
 
-  const heroIndex = (locations.findIndex((l) => l.id === id) % 3) + 1;
+  const heroIndex = (locations.findIndex((l) => l.id === id) % 3);
+  const heroImage = heroLocationImages[heroIndex];
 
   /* Nearby locations */
   const currentIdx = locations.findIndex((l) => l.id === id);
@@ -200,7 +226,7 @@ export default function LocationPage() {
       <section className="loc-detail-hero">
         <div className="loc-detail-hero-bg">
           <img
-            src={`/images/hero-location-${heroIndex}.webp`}
+            src={heroImage}
             alt={loc.fullName}
           />
         </div>
@@ -249,11 +275,7 @@ export default function LocationPage() {
                   <img
                     src={afterImg}
                     alt={`Garage door installation in ${loc.fullName}`}
-                    onError={(e) => {
-                      e.target.style.display = "none";
-                      e.target.parentNode.innerHTML =
-                        '<div class="loc-about-image-ph">🏠 Garage Door Installation</div>';
-                    }}
+                    onError={(e) => imgFallback(e, "🏠 Garage Door Installation")}
                   />
                 </div>
               </div>
@@ -272,6 +294,210 @@ export default function LocationPage() {
               <Link to="/about" className="btn btn--secondary">
                 Learn More About Us <IconArrowRight size={16} />
               </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ════════════ EXPERT INSTALLATION ════════════ */}
+      <section className="loc-expert-section" ref={expertRef}>
+        <div className="container">
+          <div className="section-header">
+            <span className="eyebrow">Professional Installation</span>
+            <h2>{loc.expertInstallation?.title}</h2>
+            {loc.expertInstallation?.subtitle && (
+              <p className="loc-expert-subtitle">{loc.expertInstallation.subtitle}</p>
+            )}
+          </div>
+          <div className="loc-expert-grid">
+            <div className="loc-expert-image-wrap">
+              <div className="loc-expert-image-frame">
+                <div className="loc-expert-image-accent" />
+                <img
+                  src={expertImg}
+                  alt="Expert garage door installation"
+                  onError={(e) => imgFallback(e, "🔧 Expert Installation")}
+                />
+                <div className="loc-expert-image-badge">
+                  <IconCheckCircle size={18} />
+                  <span>Premium Service</span>
+                </div>
+              </div>
+            </div>
+            <div className="loc-expert-content">
+              <p className="loc-expert-text">{loc.expertInstallation?.content}</p>
+              {loc.expertInstallation?.benefits && loc.expertInstallation.benefits.length > 0 && (
+                <ul className="loc-expert-benefits">
+                  {loc.expertInstallation.benefits.map((b, i) => (
+                    <li key={i}><IconCheckCircle size={16} /> {b}</li>
+                  ))}
+                </ul>
+              )}
+              <div className="loc-expert-actions">
+                <a href="tel:4706664097" className="btn btn--primary">
+                  <IconPhone size={16} /> {loc.expertInstallation?.cta || "CALL NOW FOR IMMEDIATE SERVICE"}
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ════════════ DESIGN OPTIONS ════════════ */}
+      <section className="loc-design-section" ref={designRef}>
+        <div className="container">
+          <div className="section-header">
+            <span className="eyebrow" style={{ color: "var(--orange)" }}>Design Options</span>
+            <h2>{loc.designOptions?.title}</h2>
+          </div>
+          <div className="loc-design-grid">
+            <div className="loc-design-content">
+              <p>{loc.designOptions?.content}</p>
+              {loc.designOptions?.items && loc.designOptions.items.length > 0 && (
+                <div className="loc-design-items">
+                  {loc.designOptions.items.map((item, i) => (
+                    <div key={i} className="loc-design-item">
+                      <span className="loc-design-item-icon"><IconCheckCircle size={18} /></span>
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+            <div className="loc-design-image-wrap">
+              <div className="loc-design-image-frame">
+                <div className="loc-design-image-accent" />
+                <img
+                  src={designImg}
+                  alt="Garage door styles and design options"
+                  onError={(e) => imgFallback(e, "🎨 Design Options")}
+                />
+                <div className="loc-design-image-badge">
+                  <span>Modern & Classic Styles</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ════════════ WHY REPLACE ════════════ */}
+      <section className="loc-why-replace-section" ref={whyReplaceRef}>
+        <div className="container">
+          <div className="section-header">
+            <span className="eyebrow">Why Replace</span>
+            <h2>{loc.whyReplace?.title}</h2>
+          </div>
+          <div className="loc-why-replace-grid">
+            <div className="loc-why-replace-image-wrap">
+              <div className="loc-why-replace-image-frame">
+                <div className="loc-why-replace-image-accent" />
+                <img
+                  src={whyReplaceImg}
+                  alt="Old garage door needing replacement"
+                  onError={(e) => imgFallback(e, "🔨 Why Replace")}
+                />
+                <div className="loc-why-replace-image-badge">
+                  <span>Upgrade Today</span>
+                </div>
+              </div>
+            </div>
+            <div className="loc-why-replace-content">
+              <p>{loc.whyReplace?.content}</p>
+              {loc.whyReplace?.reasons && loc.whyReplace.reasons.length > 0 && (
+                <div className="loc-why-replace-reasons">
+                  {loc.whyReplace.reasons.map((reason, i) => (
+                    <div key={i} className="loc-why-replace-reason">
+                      <span className="loc-why-replace-num">{String(i + 1).padStart(2, "0")}</span>
+                      <span>{reason}</span>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ════════════ INSTALLATION PROCESS ════════════ */}
+      <section className="loc-install-process-section" ref={installProcessRef}>
+        <div className="container">
+          <div className="section-header">
+            <span className="eyebrow" style={{ color: "var(--orange)" }}>Installation Process</span>
+            <h2>{loc.installationProcess?.title}</h2>
+          </div>
+          <div className="loc-install-process-grid">
+            <div className="loc-install-process-image-wrap">
+              <div className="loc-install-process-image-frame">
+                <div className="loc-install-process-image-accent" />
+                <img
+                  src={installProcessImg}
+                  alt="Garage door installation process"
+                  onError={(e) => imgFallback(e, "🚗 Installation Process")}
+                />
+                <div className="loc-install-process-image-badge">
+                  <IconCheckCircle size={16} />
+                  <span>Step-by-Step</span>
+                </div>
+              </div>
+            </div>
+            <div className="loc-install-process-right">
+              <div className="loc-install-process-content">
+                <p>{loc.installationProcess?.content}</p>
+              </div>
+              {loc.installationProcess?.steps && loc.installationProcess.steps.length > 0 && (
+                <div className="loc-install-process-steps">
+                  {loc.installationProcess.steps.map((step, i) => (
+                    <div key={i} className="loc-install-process-step">
+                      <div className="loc-install-step-num">{i + 1}</div>
+                      <div className="loc-install-step-text">{step}</div>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ════════════ LOCAL BENEFITS ════════════ */}
+      <section className="loc-local-benefits-section" ref={localBenefitsRef}>
+        <div className="container">
+          <div className="section-header">
+            <span className="eyebrow">Local Benefits</span>
+            <h2>{loc.localBenefits?.title}</h2>
+          </div>
+          <div className="loc-local-benefits-grid">
+            <div className="loc-local-benefits-left">
+              <div className="loc-local-benefits-content">
+                <p>{loc.localBenefits?.content}</p>
+              </div>
+              {loc.localBenefits?.benefits && loc.localBenefits.benefits.length > 0 && (
+                <div className="loc-local-benefits-list">
+                  {loc.localBenefits.benefits.map((b, i) => (
+                    <div key={i} className="loc-local-benefit-card">
+                      <div className="loc-local-benefit-icon">
+                        <IconCheckCircle size={20} />
+                      </div>
+                      <span>{b}</span>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+            <div className="loc-local-benefits-image-wrap">
+              <div className="loc-local-benefits-image-frame">
+                <div className="loc-local-benefits-image-accent" />
+                <img
+                  src={localBenefitsImg}
+                  alt="Local garage door service benefits"
+                  onError={(e) => imgFallback(e, "🏡 Local Benefits")}
+                />
+                <div className="loc-local-benefits-image-badge">
+                  <IconLocation size={16} />
+                  <span>Your Local Team</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>

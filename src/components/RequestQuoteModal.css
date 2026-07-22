@@ -1,0 +1,461 @@
+/* ═══════════════════════════════════════════════
+   Request Quote Modal — Premium Multi-Step
+   ═══════════════════════════════════════════════ */
+
+/* ── Overlay ── */
+.rqm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(10, 26, 60, 0.55);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s ease, visibility 0.35s ease;
+}
+.rqm-overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ── Modal ── */
+.rqm-modal {
+  position: relative;
+  width: 100%;
+  max-width: 580px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 24px 80px rgba(10, 26, 60, 0.2), 0 4px 16px rgba(0, 0, 0, 0.06);
+  padding: 40px 36px 36px;
+  transform: scale(0.92) translateY(20px);
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+  opacity: 0;
+}
+.rqm-overlay.open .rqm-modal {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+}
+
+/* Scrollbar styling */
+.rqm-modal::-webkit-scrollbar { width: 6px; }
+.rqm-modal::-webkit-scrollbar-track { background: transparent; }
+.rqm-modal::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+
+/* ── Close Button ── */
+.rqm-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+  background: var(--light);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gray);
+  transition: background 0.25s ease, color 0.25s ease, transform 0.25s ease;
+}
+.rqm-close:hover {
+  background: #fee2e2;
+  color: #dc2626;
+  transform: rotate(90deg);
+}
+.rqm-close svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ── Step Indicator ── */
+.rqm-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 32px;
+  padding: 0 10px;
+}
+.rqm-step-dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: 700;
+  color: #b0b8c8;
+  background: var(--light);
+  border: 2px solid var(--border);
+  transition: all 0.4s ease;
+  flex-shrink: 0;
+  position: relative;
+}
+.rqm-step-dot.active {
+  color: #fff;
+  background: var(--orange);
+  border-color: var(--orange);
+  box-shadow: 0 4px 12px rgba(245, 148, 31, 0.3);
+}
+.rqm-step-dot.done {
+  color: #fff;
+  background: #16a34a;
+  border-color: #16a34a;
+}
+.rqm-step-line {
+  flex: 1;
+  height: 2px;
+  background: var(--border);
+  transition: background 0.4s ease;
+  min-width: 30px;
+}
+.rqm-step-line.done {
+  background: #16a34a;
+}
+
+/* ── Step Labels ── */
+.rqm-step-labels {
+  display: flex;
+  justify-content: space-between;
+  margin: -20px 6px 24px;
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--gray);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ── Step Content ── */
+.rqm-step {
+  animation: rqmFadeIn 0.4s ease;
+}
+@keyframes rqmFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.rqm-heading {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy);
+  text-align: center;
+  margin-bottom: 8px;
+}
+.rqm-sub {
+  font-size: 15px;
+  color: var(--gray);
+  text-align: center;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* ── Step 1: Option Cards ── */
+.rqm-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.rqm-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  padding: 28px 20px 24px;
+  border-radius: 16px;
+  border: 2px solid var(--border);
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.rqm-option:hover {
+  border-color: rgba(245, 148, 31, 0.3);
+  box-shadow: 0 4px 20px rgba(245, 148, 31, 0.08);
+  transform: translateY(-2px);
+}
+.rqm-option.selected {
+  border-color: var(--orange);
+  background: linear-gradient(135deg, rgba(245, 148, 31, 0.06), rgba(245, 148, 31, 0.02));
+  box-shadow: 0 4px 20px rgba(245, 148, 31, 0.12);
+}
+.rqm-option-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, rgba(245, 148, 31, 0.12), rgba(245, 148, 31, 0.04));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--orange);
+  transition: transform 0.3s ease;
+}
+.rqm-option.selected .rqm-option-icon {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+  color: #fff;
+}
+.rqm-option-icon svg {
+  width: 26px;
+  height: 26px;
+}
+.rqm-option-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--navy);
+}
+.rqm-option-desc {
+  font-size: 13px;
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+/* ── Call Us display ── */
+.rqm-call-display {
+  text-align: center;
+  padding: 24px 0 8px;
+  animation: rqmFadeIn 0.35s ease;
+}
+.rqm-call-number {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--navy);
+  letter-spacing: -0.5px;
+  margin-bottom: 6px;
+}
+.rqm-call-hint {
+  font-size: 14px;
+  color: var(--gray);
+  margin-bottom: 20px;
+}
+.rqm-call-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 36px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.rqm-call-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(245, 148, 31, 0.3);
+}
+
+/* ── Buttons ── */
+.rqm-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 24px;
+}
+.rqm-btn {
+  padding: 13px 32px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.rqm-btn-primary {
+  background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+  color: #fff;
+}
+.rqm-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(245, 148, 31, 0.3);
+}
+.rqm-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+.rqm-btn-secondary {
+  background: var(--light);
+  color: var(--navy);
+}
+.rqm-btn-secondary:hover {
+  background: #e8ecf3;
+  transform: translateY(-2px);
+}
+.rqm-btn-success {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  color: #fff;
+}
+.rqm-btn-success:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(22, 163, 74, 0.3);
+}
+
+/* ── Step 2: Form ── */
+.rqm-form {
+  display: grid;
+  gap: 18px;
+}
+.rqm-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.rqm-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+}
+.rqm-field label .rqm-required {
+  color: #dc2626;
+  margin-left: 2px;
+}
+.rqm-field input,
+.rqm-field select,
+.rqm-field textarea {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border);
+  font-size: 15px;
+  font-family: inherit;
+  color: var(--navy);
+  background: #fff;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  outline: none;
+}
+.rqm-field input:focus,
+.rqm-field select:focus,
+.rqm-field textarea:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(245, 148, 31, 0.12);
+}
+.rqm-field input.error,
+.rqm-field select.error,
+.rqm-field textarea.error {
+  border-color: #dc2626;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.1);
+}
+.rqm-field textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+.rqm-error-msg {
+  font-size: 12px;
+  color: #dc2626;
+  display: none;
+}
+.rqm-field input.error ~ .rqm-error-msg,
+.rqm-field select.error ~ .rqm-error-msg,
+.rqm-field textarea.error ~ .rqm-error-msg {
+  display: block;
+}
+
+/* ── Loading spinner ── */
+.rqm-spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2.5px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: rqmSpin 0.7s linear infinite;
+}
+@keyframes rqmSpin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Step 3: Success ── */
+.rqm-success {
+  text-align: center;
+  padding: 16px 0 8px;
+  animation: rqmFadeIn 0.5s ease;
+}
+.rqm-success-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  color: #fff;
+  animation: rqmSuccessPop 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+@keyframes rqmSuccessPop {
+  0%   { transform: scale(0); opacity: 0; }
+  60%  { transform: scale(1.15); }
+  100% { transform: scale(1); opacity: 1; }
+}
+.rqm-success-icon svg {
+  width: 36px;
+  height: 36px;
+}
+.rqm-success h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+.rqm-success p {
+  font-size: 15px;
+  color: var(--gray);
+  line-height: 1.7;
+  max-width: 380px;
+  margin: 0 auto 6px;
+}
+.rqm-ticket {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 20px;
+  background: var(--light);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--gray);
+  font-weight: 500;
+}
+.rqm-ticket strong {
+  color: var(--navy);
+  font-weight: 700;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .rqm-modal {
+    padding: 28px 20px 24px;
+    border-radius: 16px;
+  }
+  .rqm-options {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .rqm-heading {
+    font-size: 19px;
+  }
+  .rqm-call-number {
+    font-size: 22px;
+  }
+  .rqm-actions {
+    flex-direction: column;
+  }
+  .rqm-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
