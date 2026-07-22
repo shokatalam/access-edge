@@ -1,5 +1,4 @@
-import Hero from "../components/Hero";
-import heroTeamImage from "../assets/images/heroimage.jpeg";
+import HeroSlider from "../components/HeroSlider";
 import HowItWorks from "../components/HowItWorks";
 import Services from "../components/Services";
 import About from "../components/About";
@@ -15,7 +14,7 @@ import ctaBgImage from "../assets/images/garage_door_image.png";
 export default function HomePage() {
   return (
     <>
-      <Hero heroImage={heroTeamImage} />
+      <HeroSlider />
       <HowItWorks />
       <Services />
       <About />
