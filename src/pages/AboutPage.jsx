@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./AboutPage.css";
 import { IconAlarm, IconHammer, IconHandshake, IconNeighborhood, IconShield, IconStar, IconLightning, IconLock, IconCheckCircle } from "../data/icons";
+import GoogleReviews from "../components/GoogleReviews";
 
 /* ── About Section Images ── */
 import aboutStoryImg from "../assets/images/garage_image.png";
@@ -306,6 +307,12 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      {/* ════════ GOOGLE REVIEWS ════════ */}
+      <GoogleReviews
+        title="Real Reviews from Real Customers"
+        subtitle="See why Atlanta homeowners trust Access Edge Garage Door."
+      />
 
       {/* ════════ FAQS ════════ */}
       <section className="section ab-faq" data-reveal="fade-up">

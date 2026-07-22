@@ -2152,8 +2152,8 @@ ul{list-style:none;}
    ========================================== */
 
 .reviews {
-  background: var(--navy);
-  color: #fff;
+  background: #fff;
+  color: var(--text-dark);
   padding: 90px 0;
 }
 .reviews-grid {

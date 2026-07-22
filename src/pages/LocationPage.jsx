@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef } from "react";
 import { useParams, Link } from "react-router-dom";
 import { locations } from "../data/locations";
+import GoogleReviews from "../components/GoogleReviews";
 import {
   IconArrowRight,
   IconPhone,
@@ -47,31 +48,6 @@ const servicesList = [
   { name: "Spring Replacement", path: "/services/spring-replacement", icon: <IconSpring size={24} /> },
   { name: "Opener Repair & Installation", path: "/services/opener", icon: <IconRefresh size={24} /> },
   { name: "Emergency Service", path: "/services/emergency", icon: <IconAlarm size={24} /> },
-];
-
-/* ── Testimonials ── */
-const testimonials = [
-  {
-    text: "They installed a beautiful new door for us and the whole process was smooth from quote to cleanup. Highly recommend!",
-    author: "Michael T.",
-    area: " satisfied homeowner",
-    avatar: "MT",
-    stars: 5,
-  },
-  {
-    text: "Professional, on time, and the door looks fantastic. Our neighbors already asked who did the installation.",
-    author: "Sarah K.",
-    area: " happy customer",
-    avatar: "SK",
-    stars: 5,
-  },
-  {
-    text: "Great communication and fair pricing. The team took the time to explain everything and the installation was flawless.",
-    author: "David R.",
-    area: " verified buyer",
-    avatar: "DR",
-    stars: 5,
-  },
 ];
 
 /* ── Process steps ── */
@@ -648,40 +624,6 @@ export default function LocationPage() {
         </div>
       </section>
 
-      {/* ════════════ TESTIMONIALS ════════════ */}
-      <section className="loc-testimonials-section">
-        <div className="container">
-          <div className="section-header">
-            <span className="eyebrow" style={{ color: "var(--orange)" }}>
-              Testimonials
-            </span>
-            <h2>What Our Customers Say</h2>
-            <p>
-              Hear from homeowners we've served across the Atlanta area.
-            </p>
-          </div>
-          <div className="loc-testimonials-grid">
-            {testimonials.map((t, i) => (
-              <div key={i} className="loc-testimonial-card">
-                <div className="loc-testimonial-stars">
-                  {"★".repeat(t.stars)}
-                </div>
-                <p className="loc-testimonial-text">"{t.text}"</p>
-                <div className="loc-testimonial-author">
-                  <div className="loc-testimonial-avatar">{t.avatar}</div>
-                  <div>
-                    <div>{t.author}</div>
-                    <div style={{ fontSize: 11, color: "rgba(255,255,255,.4)" }}>
-                      {t.area}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ════════════ FAQ ════════════ */}
       <section className="loc-faq-section" ref={faqRef}>
         <div className="container">
@@ -703,6 +645,12 @@ export default function LocationPage() {
           </div>
         </div>
       </section>
+
+      {/* ════════════ GOOGLE REVIEWS ════════════ */}
+      <GoogleReviews
+        title={`What Customers Say About Garage Door Service in ${loc.name}`}
+        subtitle={`Real reviews from homeowners in ${loc.name} and across Atlanta.`}
+      />
 
       {/* ════════════ NEARBY LOCATIONS ════════════ */}
       {nearby.length > 0 && (
