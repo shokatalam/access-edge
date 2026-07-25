@@ -21,17 +21,17 @@ export default function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<HomePage />} />
-          <Route path="/services/installation" element={<ServiceInstallation />} />
-          <Route path="/services/repairs" element={<ServiceRepairs />} />
-          <Route path="/services/spring-replacement" element={<ServiceSpring />} />
-          <Route path="/services/opener" element={<ServiceOpener />} />
-          <Route path="/services/emergency" element={<ServiceEmergency />} />
-          <Route path="/about" element={<AboutPage />} />
+          <Route path="/new-garage-door-installation" element={<ServiceInstallation />} />
+          <Route path="/garage-door-repairs" element={<ServiceRepairs />} />
+          <Route path="/spring-replacement" element={<ServiceSpring />} />
+          <Route path="/opener-repair-and-installation" element={<ServiceOpener />} />
+          <Route path="/emergency-service" element={<ServiceEmergency />} />
+          <Route path="/about-us" element={<AboutPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogDetail />} />
           <Route path="/locations" element={<LocationsIndex />} />
-          <Route path="/locations/:id" element={<LocationPage />} />
+          <Route path="/locations/new-garage-door-installation-:id" element={<LocationPage />} />
         </Routes>
       </Layout>
     </BrowserRouter>

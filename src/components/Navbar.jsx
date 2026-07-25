@@ -6,11 +6,11 @@ import RequestQuoteModal from "./RequestQuoteModal";
 
 /* ── Service definitions ── */
 const services = [
-  { path: "/services/installation", label: "New Garage Door Installation", icon: "door" },
-  { path: "/services/repairs", label: "Garage Door Repairs", icon: "wrench" },
-  { path: "/services/spring-replacement", label: "Spring Replacement", icon: "spring" },
-  { path: "/services/opener", label: "Opener Repair & Installation", icon: "remote" },
-  { path: "/services/emergency", label: "Emergency Service", icon: "emergency" },
+  { path: "/new-garage-door-installation", label: "New Garage Door Installation", icon: "door" },
+  { path: "/garage-door-repairs", label: "Garage Door Repairs", icon: "wrench" },
+  { path: "/spring-replacement", label: "Spring Replacement", icon: "spring" },
+  { path: "/opener-repair-and-installation", label: "Opener Repair & Installation", icon: "remote" },
+  { path: "/emergency-service", label: "Emergency Service", icon: "emergency" },
 ];
 
 /* ── Flat design icons ── */
@@ -64,7 +64,7 @@ export default function Navbar() {
   /* ── Helpers ── */
   const isActive = (p) => pathname === p;
   const isServiceActive = () => services.some((s) => pathname.startsWith(s.path));
-  const isLocationActive = () => locations.some((l) => pathname.startsWith(`/locations/${l.id}`));
+  const isLocationActive = () => locations.some((l) => pathname.startsWith(`/locations/new-garage-door-installation-${l.id}`));
   const navLinkClass = (p) => `nav-link${isActive(p) ? " active" : ""}`;
 
   return (
@@ -148,8 +148,8 @@ export default function Navbar() {
                       {col.map((loc) => (
                         <Link
                           key={loc.id}
-                          to={`/locations/${loc.id}`}
-                          className={`dropdown-item${pathname === `/locations/${loc.id}` ? " active" : ""}`}
+                          to={`/locations/new-garage-door-installation-${loc.id}`}
+                          className={`dropdown-item${pathname === `/locations/new-garage-door-installation-${loc.id}` ? " active" : ""}`}
                           role="menuitem"
                         >
                           <span className="dropdown-item-icon dropdown-item-icon--pin">{icons.location}</span>
@@ -163,9 +163,9 @@ export default function Navbar() {
               </div>
             </div>
 
-            <Link to="/about" className={navLinkClass("/about")} role="menuitem">
+            <Link to="/about-us" className={navLinkClass("/about-us")} role="menuitem">
               ABOUT US
-              {isActive("/about") && <span className="nav-indicator" />}
+              {isActive("/about-us") && <span className="nav-indicator" />}
             </Link>
             <Link to="/blog" className={navLinkClass("/blog")} role="menuitem">
               BLOG
@@ -250,7 +250,7 @@ export default function Navbar() {
             </button>
             <div className={`mobile-accordion-body${mobileLocationsOpen ? " open" : ""}`}>
               {locations.map((loc) => (
-                <Link key={loc.id} to={`/locations/${loc.id}`} className={`mobile-sub-link${pathname === `/locations/${loc.id}` ? " active" : ""}`} onClick={() => setMobileOpen(false)}>
+                <Link key={loc.id} to={`/locations/new-garage-door-installation-${loc.id}`} className={`mobile-sub-link${pathname === `/locations/new-garage-door-installation-${loc.id}` ? " active" : ""}`} onClick={() => setMobileOpen(false)}>
                   <span className="mobile-sub-icon">{icons.location}</span>
                   {loc.name}
                 </Link>
@@ -258,7 +258,7 @@ export default function Navbar() {
             </div>
           </div>
 
-          <Link to="/about" className="mobile-link" onClick={() => setMobileOpen(false)}>About Us</Link>
+          <Link to="/about-us" className="mobile-link" onClick={() => setMobileOpen(false)}>About Us</Link>
           <Link to="/blog" className="mobile-link" onClick={() => setMobileOpen(false)}>Blog</Link>
           <Link to="/contact" className="mobile-link" onClick={() => setMobileOpen(false)}>Contact Us</Link>
 

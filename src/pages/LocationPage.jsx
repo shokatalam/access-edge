@@ -43,11 +43,11 @@ import localBenefitsImg from "../assets/images/garage_door_image.png";
 
 /* ── Services list ── */
 const servicesList = [
-  { name: "New Garage Door Installation", path: "/services/installation", icon: <IconDoor size={24} /> },
-  { name: "Garage Door Repairs", path: "/services/repairs", icon: <IconWrench size={24} /> },
-  { name: "Spring Replacement", path: "/services/spring-replacement", icon: <IconSpring size={24} /> },
-  { name: "Opener Repair & Installation", path: "/services/opener", icon: <IconRefresh size={24} /> },
-  { name: "Emergency Service", path: "/services/emergency", icon: <IconAlarm size={24} /> },
+  { name: "New Garage Door Installation", path: "/new-garage-door-installation", icon: <IconDoor size={24} /> },
+  { name: "Garage Door Repairs", path: "/garage-door-repairs", icon: <IconWrench size={24} /> },
+  { name: "Spring Replacement", path: "/spring-replacement", icon: <IconSpring size={24} /> },
+  { name: "Opener Repair & Installation", path: "/opener-repair-and-installation", icon: <IconRefresh size={24} /> },
+  { name: "Emergency Service", path: "/emergency-service", icon: <IconAlarm size={24} /> },
 ];
 
 /* ── Process steps ── */
@@ -267,7 +267,7 @@ export default function LocationPage() {
               <span className="eyebrow">About {loc.name}</span>
               <h2>Serving the {loc.name} Community with Excellence</h2>
               <p>{loc.intro}</p>
-              <Link to="/about" className="btn btn--secondary">
+              <Link to="/about-us" className="btn btn--secondary">
                 Learn More About Us <IconArrowRight size={16} />
               </Link>
             </div>
@@ -666,7 +666,7 @@ export default function LocationPage() {
             <div className="loc-nearby-grid">
               {nearby.map((n) => (
                 <Link
-                  to={`/locations/${n.id}`}
+                  to={`/locations/new-garage-door-installation-${n.id}`}
                   key={n.id}
                   className="loc-nearby-card"
                 >

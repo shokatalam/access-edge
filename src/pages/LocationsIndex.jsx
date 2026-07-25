@@ -124,7 +124,7 @@ export default function LocationsIndex() {
             <div className="loc-index-grid">
               {filtered.map((loc) => (
                 <Link
-                  to={`/locations/${loc.id}`}
+                  to={`/locations/new-garage-door-installation-${loc.id}`}
                   key={loc.id}
                   className="loc-card"
                 >
