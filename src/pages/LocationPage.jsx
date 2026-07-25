@@ -138,8 +138,10 @@ function imgFallback(e, label) {
 
 /* ── Component ── */
 export default function LocationPage() {
-  const { id } = useParams();
-  const loc = locations.find((l) => l.id === id);
+  const { slug } = useParams();
+  // Extract the actual location ID from URLs like "new-garage-door-installation-mcafee"
+  const locId = slug?.replace(/^new-garage-door-installation-/, "");
+  const loc = locations.find((l) => l.id === locId);
 
   /* FAQ state */
   const [openFaq, setOpenFaq] = useState(null);
@@ -179,11 +181,11 @@ export default function LocationPage() {
     );
   }
 
-  const heroIndex = (locations.findIndex((l) => l.id === id) % 3);
+  const heroIndex = (locations.findIndex((l) => l.id === locId) % 3);
   const heroImage = heroLocationImages[heroIndex];
 
   /* Nearby locations */
-  const currentIdx = locations.findIndex((l) => l.id === id);
+  const currentIdx = locations.findIndex((l) => l.id === locId);
   const nearby = [];
   if (currentIdx > 0) nearby.push(locations[currentIdx - 1]);
   if (currentIdx < locations.length - 1) nearby.push(locations[currentIdx + 1]);

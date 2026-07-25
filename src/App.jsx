@@ -31,7 +31,7 @@ export default function App() {
           <Route path="/blog" element={<BlogPage />} />
           <Route path="/blog/:slug" element={<BlogDetail />} />
           <Route path="/locations" element={<LocationsIndex />} />
-          <Route path="/locations/new-garage-door-installation-:id" element={<LocationPage />} />
+          <Route path="/locations/:slug" element={<LocationPage />} />
         </Routes>
       </Layout>
     </BrowserRouter>
