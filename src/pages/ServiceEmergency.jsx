@@ -7,23 +7,23 @@ import emergencyImg from "../assets/images/service/emergency service.png";
 const benefits = [
   {
     icon: <IconClock size={24} />,
-    title: "24/7 Emergency Service",
-    text: "We provide 24/7 garage door repair in Atlanta for urgent situations, ensuring you have access to professional help anytime, day or night.",
+    title: "Professional Installation",
+    text: "Professional Installation",
   },
   {
     icon: <IconTruck size={24} />,
-    title: "Rapid Response",
-    text: "We aim to respond as quickly as possible and often provide same-day service across Metro Atlanta to resolve your emergency without delay.",
+    title: "Secure & Durable",
+    text: "Secure & Durable",
   },
   {
     icon: <IconWrench size={24} />,
-    title: "Skilled Technicians",
-    text: "Our skilled technicians handle both residential and commercial emergency situations using high-quality parts and proven techniques.",
+    title: "Residential & Commercial Projects",
+    text: "Residential & Commercial Projects",
   },
   {
     icon: <IconShield size={24} />,
-    title: "Transparent Pricing",
-    text: "Emergency garage door repair typically costs between $150 and $400 depending on the issue. We offer affordable pricing with fast, reliable service.",
+    title: "Complete Door Solutions",
+    text: "Complete Door Solutions",
   },
 ];
 
@@ -64,7 +64,7 @@ export default function ServiceEmergency() {
         <div className="container">
           <div className="sv-hero-badge">
             <span className="sv-hero-badge-dot" />
-            24/7 Emergency Response
+            Emergency Service
           </div>
           <h1>Emergency Garage Door Repair Atlanta GA</h1>
           <p className="page-hero-sub">
@@ -103,6 +103,7 @@ export default function ServiceEmergency() {
               </div>
               <div className="sv-services-content">
                 <p className="sv-services-intro">Garage door problems can happen anytime. That's why we offer same-day garage door repair in Atlanta and emergency services to handle urgent issues quickly and safely.</p>
+                <p style={{ fontWeight: 600, marginTop: 16, marginBottom: 8 }}>Our emergency services include:</p>
                 <ul className="sv-services-list">
                   {emergencyServices.map((s, i) => (
                     <li key={i}>
@@ -112,6 +113,7 @@ export default function ServiceEmergency() {
                   ))}
                 </ul>
                 <p className="sv-services-footnote">We focus on providing rapid garage door repair in Atlanta to restore your door's safety and performance without delay.</p>
+                <p className="sv-services-footnote" style={{ marginTop: 16 }}>In addition to installation, we offer repair, replacement, and customization services. Whether you need a modern entrance door, a heavy-duty industrial gate, or a stylish interior door, we deliver solutions that combine functionality with design — all backed by dependable after-sales support and maintenance.</p>
               </div>
             </div>
           </div>
@@ -123,7 +125,7 @@ export default function ServiceEmergency() {
         <div className="container">
           <div className="section-title">
             <span className="eyebrow">Features</span>
-            <h2>Why Choose Access Edge Garage Door</h2>
+            <h2>Features Include</h2>
           </div>
           <div className="sv-features-grid">
             {benefits.map((b, i) => (
@@ -134,6 +136,27 @@ export default function ServiceEmergency() {
                 <p>{b.text}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ════════ ALL SERVICES LINKS ════════ */}
+      <section className="section sv-all-services" data-reveal="fade-up" style={{ background: "var(--light)" }}>
+        <div className="container">
+          <div className="section-title">
+            <span className="eyebrow">All Services</span>
+            <h2>Our Complete Range of Services</h2>
+          </div>
+          <div className="sv-all-services-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem", maxWidth: "800px", margin: "0 auto" }}>
+            <Link to="/garage-door-repairs" className="btn btn--primary" style={{ textAlign: "center" }}>Garage Door Repairs</Link>
+            <Link to="/spring-replacement" className="btn btn--primary" style={{ textAlign: "center" }}>Spring Replacement</Link>
+            <Link to="/opener-repair-and-installation" className="btn btn--primary" style={{ textAlign: "center" }}>Opener Repair and Installation</Link>
+            <Link to="/new-garage-door-installation" className="btn btn--primary" style={{ textAlign: "center" }}>New Garage Door Installation</Link>
+          </div>
+          <p style={{ textAlign: "center", marginTop: "1.5rem", color: "var(--orange)", fontWeight: 600, fontSize: "0.8rem", letterSpacing: "1px", textTransform: "uppercase" }}>Reliable garage door opener installation</p>
+          <div style={{ textAlign: "center", marginTop: "1rem" }}>
+            <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Call us Now:</p>
+            <a href="tel:4706664097" style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--orange)", textDecoration: "none" }}>4706664097</a>
           </div>
         </div>
       </section>

@@ -1,5 +1,6 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { IconPhone, IconMail, IconCheck, IconArrowRight, IconCheckCircle } from "../data/icons";
+import emailjs from "@emailjs/browser";
 import "./RequestQuoteModal.css";
 
 /* ── Inline Close (X) icon ── */
@@ -12,31 +13,41 @@ const IconX = ({ size = 18 }) => (
 
 /* ── Service options for dropdown ── */
 const SERVICE_OPTIONS = [
-  "New Garage Door Installation",
-  "Garage Door Repairs",
-  "Spring Replacement",
-  "Opener Repair & Installation",
-  "Emergency Service",
+  "Repair",
+  "New Installation",
+  "Emergency",
   "Other",
 ];
 
 /* ── Validation helpers ── */
 const validEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+const validPhone = (v) => /^[\d\s\-\(\)\+]{7,15}$/.test(v.trim());
 
 export default function RequestQuoteModal({ isOpen, onClose }) {
+  /* ── EmailJS config from environment variables ── */
+  const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+  const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+  const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
   /* ── State ── */
   const [step, setStep] = useState(1);
   const [selectedOption, setSelectedOption] = useState(null); // 'call' | 'form' | null
   const [formData, setFormData] = useState({
-    name: "",
-    email: "",
+    firstName: "",
+    lastName: "",
     phone: "",
-    service: "",
+    email: "",
+    propertyType: "Property Type",
+    serviceType: "Service Type",
+    preferredDate: "",
+    preferredTime: "",
     message: "",
   });
   const [errors, setErrors] = useState({});
-  const [loading, setLoading] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitStatus, setSubmitStatus] = useState(null); // null | "success" | "error"
   const [ticketNumber, setTicketNumber] = useState("");
+  const formRef = useRef(null);
 
   /* ── Reset state on open/close ── */
   useEffect(() => {
@@ -45,10 +56,21 @@ export default function RequestQuoteModal({ isOpen, onClose }) {
       const t = setTimeout(() => {
         setStep(1);
         setSelectedOption(null);
-        setFormData({ name: "", email: "", phone: "", service: "", message: "" });
-        setErrors({});
-        setLoading(false);
-        setTicketNumber("");
+          setFormData({
+            firstName: "",
+            lastName: "",
+            phone: "",
+            email: "",
+            propertyType: "Property Type",
+            serviceType: "Service Type",
+            preferredDate: "",
+            preferredTime: "",
+            message: "",
+          });
+          setErrors({});
+          setIsSubmitting(false);
+          setSubmitStatus(null);
+          setTicketNumber("");
       }, 350);
       return () => clearTimeout(t);
     }
@@ -96,28 +118,61 @@ export default function RequestQuoteModal({ isOpen, onClose }) {
   /* ── Form validation ── */
   const validate = () => {
     const errs = {};
-    if (!formData.name.trim()) errs.name = "Name is required";
+    if (!formData.firstName.trim()) errs.firstName = "First name is required";
+    if (!formData.lastName.trim()) errs.lastName = "Last name is required";
+    if (!formData.phone.trim()) errs.phone = "Phone number is required";
+    else if (!validPhone(formData.phone)) errs.phone = "Enter a valid phone number";
     if (!formData.email.trim()) errs.email = "Email is required";
     else if (!validEmail(formData.email.trim())) errs.email = "Enter a valid email address";
-    if (!formData.service) errs.service = "Please select a service";
+    if (formData.propertyType === "Property Type") errs.propertyType = "Select your property type";
+    if (formData.serviceType === "Service Type") errs.serviceType = "Select a service type";
     setErrors(errs);
     return Object.keys(errs).length === 0;
   };
 
-  /* ── Form submission (Step 2 → Step 3) ── */
-  const handleSubmit = (e) => {
+  /* ── Form submission via EmailJS ── */
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!validate()) return;
 
-    setLoading(true);
+    setIsSubmitting(true);
+    setSubmitStatus(null);
 
-    /* Simulate API call */
-    setTimeout(() => {
-      const ticket = `AEQ-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).substring(2, 6).toUpperCase()}`;
-      setTicketNumber(ticket);
-      setLoading(false);
-      setStep(3);
-    }, 1800);
+    try {
+      const result = await emailjs.sendForm(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        formRef.current,
+        EMAILJS_PUBLIC_KEY
+      );
+
+      if (result.text === "OK") {
+        setSubmitStatus("success");
+        const ticket = `AEQ-${Date.now().toString(36).toUpperCase()}-${Math.random().toString(36).substring(2, 6).toUpperCase()}`;
+        setTicketNumber(ticket);
+        setStep(3);
+        // Clear form fields
+        setFormData({
+          firstName: "",
+          lastName: "",
+          phone: "",
+          email: "",
+          propertyType: "Property Type",
+          serviceType: "Service Type",
+          preferredDate: "",
+          preferredTime: "",
+          message: "",
+        });
+        setErrors({});
+      } else {
+        setSubmitStatus("error");
+      }
+    } catch (err) {
+      console.error("EmailJS error:", err);
+      setSubmitStatus("error");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   /* ── Handle field changes ── */
@@ -216,20 +271,54 @@ export default function RequestQuoteModal({ isOpen, onClose }) {
       <h2 className="rqm-heading">Tell Us About Your Project</h2>
       <p className="rqm-sub">Fill in the details and we'll get back to you shortly</p>
 
-      <form className="rqm-form" onSubmit={handleSubmit} noValidate>
-        {/* Name */}
+      {/* Error message */}
+      {submitStatus === "error" && (
+        <div style={{
+          background: "#f8d7da",
+          color: "#721c24",
+          padding: "12px 16px",
+          borderRadius: "8px",
+          marginBottom: "16px",
+          fontWeight: 600,
+          textAlign: "center",
+          fontSize: "14px",
+          border: "1px solid #f5c6cb"
+        }}>
+          ❌ Something went wrong. Please try again or call us at 470-666-4097.
+        </div>
+      )}
+
+      <form className="rqm-form" ref={formRef} onSubmit={handleSubmit} noValidate>
+        {/* First Name */}
         <div className="rqm-field">
           <label>
-            Full Name <span className="rqm-required">*</span>
+            First Name <span className="rqm-required">*</span>
           </label>
           <input
             type="text"
-            placeholder="e.g. John Doe"
-            value={formData.name}
-            onChange={(e) => handleChange("name", e.target.value)}
-            className={errors.name ? "error" : ""}
+            name="firstName"
+            placeholder="e.g. John"
+            value={formData.firstName}
+            onChange={(e) => handleChange("firstName", e.target.value)}
+            className={errors.firstName ? "error" : ""}
           />
-          <span className="rqm-error-msg">{errors.name}</span>
+          <span className="rqm-error-msg">{errors.firstName}</span>
+        </div>
+
+        {/* Last Name */}
+        <div className="rqm-field">
+          <label>
+            Last Name <span className="rqm-required">*</span>
+          </label>
+          <input
+            type="text"
+            name="lastName"
+            placeholder="e.g. Doe"
+            value={formData.lastName}
+            onChange={(e) => handleChange("lastName", e.target.value)}
+            className={errors.lastName ? "error" : ""}
+          />
+          <span className="rqm-error-msg">{errors.lastName}</span>
         </div>
 
         {/* Email */}
@@ -239,6 +328,7 @@ export default function RequestQuoteModal({ isOpen, onClose }) {
           </label>
           <input
             type="email"
+            name="email"
             placeholder="e.g. john@example.com"
             value={formData.email}
             onChange={(e) => handleChange("email", e.target.value)}
@@ -247,39 +337,86 @@ export default function RequestQuoteModal({ isOpen, onClose }) {
           <span className="rqm-error-msg">{errors.email}</span>
         </div>
 
-        {/* Phone (optional) */}
+        {/* Phone */}
         <div className="rqm-field">
-          <label>Phone Number <span style={{ color: "var(--gray)", fontWeight: 400 }}>(optional)</span></label>
+          <label>
+            Phone Number <span className="rqm-required">*</span>
+          </label>
           <input
             type="tel"
+            name="phone"
             placeholder="e.g. (470) 666-4097"
             value={formData.phone}
             onChange={(e) => handleChange("phone", e.target.value)}
+            className={errors.phone ? "error" : ""}
           />
+          <span className="rqm-error-msg">{errors.phone}</span>
         </div>
 
-        {/* Service */}
+        {/* Property Type */}
+        <div className="rqm-field">
+          <label>
+            Property Type <span className="rqm-required">*</span>
+          </label>
+          <select
+            name="propertyType"
+            value={formData.propertyType}
+            onChange={(e) => handleChange("propertyType", e.target.value)}
+            className={errors.propertyType ? "error" : ""}
+          >
+            <option>Property Type</option>
+            <option>Residential</option>
+            <option>Commercial</option>
+          </select>
+          <span className="rqm-error-msg">{errors.propertyType}</span>
+        </div>
+
+        {/* Service Type */}
         <div className="rqm-field">
           <label>
             Service Needed <span className="rqm-required">*</span>
           </label>
           <select
-            value={formData.service}
-            onChange={(e) => handleChange("service", e.target.value)}
-            className={errors.service ? "error" : ""}
+            name="serviceType"
+            value={formData.serviceType}
+            onChange={(e) => handleChange("serviceType", e.target.value)}
+            className={errors.serviceType ? "error" : ""}
           >
-            <option value="">— Select a service —</option>
+            <option>Service Type</option>
             {SERVICE_OPTIONS.map((opt) => (
               <option key={opt} value={opt}>{opt}</option>
             ))}
           </select>
-          <span className="rqm-error-msg">{errors.service}</span>
+          <span className="rqm-error-msg">{errors.serviceType}</span>
+        </div>
+
+        {/* Preferred Date */}
+        <div className="rqm-field">
+          <label>Preferred Date</label>
+          <input
+            type="date"
+            name="preferredDate"
+            value={formData.preferredDate}
+            onChange={(e) => handleChange("preferredDate", e.target.value)}
+          />
+        </div>
+
+        {/* Preferred Time */}
+        <div className="rqm-field">
+          <label>Preferred Time</label>
+          <input
+            type="time"
+            name="preferredTime"
+            value={formData.preferredTime}
+            onChange={(e) => handleChange("preferredTime", e.target.value)}
+          />
         </div>
 
         {/* Message */}
         <div className="rqm-field">
           <label>Message <span style={{ color: "var(--gray)", fontWeight: 400 }}>(optional)</span></label>
           <textarea
+            name="message"
             placeholder="Tell us more about your garage door needs…"
             value={formData.message}
             onChange={(e) => handleChange("message", e.target.value)}
@@ -299,9 +436,9 @@ export default function RequestQuoteModal({ isOpen, onClose }) {
           <button
             type="submit"
             className="rqm-btn rqm-btn-primary"
-            disabled={loading}
+            disabled={isSubmitting}
           >
-            {loading ? (
+            {isSubmitting ? (
               <>
                 <span className="rqm-spinner" />
                 Sending…

@@ -17,7 +17,7 @@ export default function CtaBanner({ ctaImage }) {
         From sudden breakdowns to ongoing issues, we provide fast and reliable garage door repair
         across Atlanta and nearby cities, often the same day.
       </p>
-      <a href="tel:4706664097" className="btn btn-orange">📞 CALL 470-666-4097 NOW FOR IMMEDIATE SERVICE</a>
+      <a href="tel:4706664097" className="btn btn-orange">📞 Call Now for Immediate Service</a>
     </section>
   );
 }

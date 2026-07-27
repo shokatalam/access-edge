@@ -1,5 +1,6 @@
-import React from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
+import emailjs from "@emailjs/browser";
 import "./ContactPage.css";
 
 const cities = [
@@ -17,6 +18,124 @@ const processSteps = [
 ];
 
 export default function ContactPage() {
+  // ── EmailJS config from environment variables ──
+  const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+  const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+  const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+  // ── Form state ──
+  const [formData, setFormData] = useState({
+    firstName: "",
+    lastName: "",
+    phone: "",
+    email: "",
+    propertyType: "Property Type",
+    serviceType: "Service Type",
+    preferredDate: "",
+    preferredTime: "",
+    message: "",
+  });
+
+  // ── UI state ──
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  // Restore persisted status from sessionStorage (survives page refresh)
+  const [submitStatus, setSubmitStatus] = useState(() => {
+    return sessionStorage.getItem("contact_submit_status") || null;
+  }); // null | "success" | "error"
+  const [errors, setErrors] = useState({});
+  const formRef = useRef(null);
+
+  // ── Sync submitStatus to sessionStorage ──
+  useEffect(() => {
+    if (submitStatus) {
+      sessionStorage.setItem("contact_submit_status", submitStatus);
+    } else {
+      sessionStorage.removeItem("contact_submit_status");
+    }
+  }, [submitStatus]);
+
+  // ── Handle input changes ──
+  const handleChange = (e) => {
+    const { name, value } = e.target;
+    setFormData((prev) => ({ ...prev, [name]: value }));
+    // Clear field error on change
+    if (errors[name]) {
+      setErrors((prev) => ({ ...prev, [name]: "" }));
+    }
+    // Reset status when user edits
+    if (submitStatus) setSubmitStatus(null);
+  };
+
+  // ── Validate form ──
+  const validate = () => {
+    const newErrors = {};
+
+    if (!formData.firstName.trim()) newErrors.firstName = "First name is required";
+    if (!formData.lastName.trim()) newErrors.lastName = "Last name is required";
+    if (!formData.phone.trim()) newErrors.phone = "Phone number is required";
+    else if (!/^[\d\s\-\(\)\+]{7,15}$/.test(formData.phone.trim()))
+      newErrors.phone = "Enter a valid phone number";
+
+    if (!formData.email.trim()) newErrors.email = "Email is required";
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim()))
+      newErrors.email = "Enter a valid email address";
+
+    if (formData.propertyType === "Property Type") newErrors.propertyType = "Select your property type";
+    if (formData.serviceType === "Service Type") newErrors.serviceType = "Select a service type";
+
+    setErrors(newErrors);
+    return Object.keys(newErrors).length === 0;
+  };
+
+  // ── Handle form submit via EmailJS ──
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (!validate()) return;
+
+    setIsSubmitting(true);
+    setSubmitStatus(null);
+
+    try {
+      // Send form data via EmailJS
+      const result = await emailjs.sendForm(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        formRef.current,
+        EMAILJS_PUBLIC_KEY
+      );
+
+      if (result.text === "OK") {
+        setSubmitStatus("success");
+        // Clear form fields
+        setFormData({
+          firstName: "",
+          lastName: "",
+          phone: "",
+          email: "",
+          propertyType: "Property Type",
+          serviceType: "Service Type",
+          preferredDate: "",
+          preferredTime: "",
+          message: "",
+        });
+        setErrors({});
+      } else {
+        setSubmitStatus("error");
+      }
+    } catch (err) {
+      console.error("EmailJS error:", err);
+      setSubmitStatus("error");
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
+  // ── Reset form to submit again ──
+  const handleResetForm = () => {
+    sessionStorage.removeItem("contact_submit_status");
+    setSubmitStatus(null);
+  };
+
   return (
     <div className="service-page">
       {/* ════════ HERO ════════ */}
@@ -35,59 +154,37 @@ export default function ContactPage() {
         <div className="container">
           <div className="cp-hero-badge">
             <span className="cp-hero-badge-dot" />
-            Available 24/7 for Emergencies
+            Home / Contact
           </div>
-          <h1>Contact Access Edge Garage Door — We Are Here to Help</h1>
+          <h1>Contact Us</h1>
           <p className="page-hero-sub">
-            Whether you need a quick repair, a new garage door installation, or emergency service, the Access Edge team is ready to assist. Reach out today, and we will have a technician on the way.
+            Looking to contact a reliable garage door company in Atlanta? At Access Edge Garage Door, you can easily get garage door service in Atlanta with fast and professional support. Whether you need to call garage door experts in Atlanta for urgent repairs or want help from a local garage door company, our team is always ready to assist. We provide garage door service near you in Atlanta, ensuring quick response times and dependable solutions. Reach our garage door specialists in Atlanta today for expert service and a hassle-free experience.
           </p>
-          <div className="cp-hero-stats">
-            <div className="cp-hero-stat">
-              <span className="cp-hero-stat-num">470-666-4097</span>
-              <span className="cp-hero-stat-label">Call or Text</span>
-            </div>
-            <div className="cp-hero-stat-divider" />
-            <div className="cp-hero-stat">
-              <span className="cp-hero-stat-num">24/7</span>
-              <span className="cp-hero-stat-label">Emergency Service</span>
-            </div>
-            <div className="cp-hero-stat-divider" />
-            <div className="cp-hero-stat">
-              <span className="cp-hero-stat-num">Free</span>
-              <span className="cp-hero-stat-label">Estimates</span>
-            </div>
-          </div>
         </div>
       </section>
 
-      {/* ════════ CONTACT CARDS ════════ */}
+      {/* ════════ OUR INFORMATION ════════ */}
       <section className="section" data-reveal="fade-up">
         <div className="container">
           <div className="section-title">
-            <span className="eyebrow">Contact Details</span>
-            <h2>How to Reach Us</h2>
+            <span className="eyebrow">OUR INFORMATION</span>
+            <h2>Reach Out to Us for any Inquiries or Support</h2>
           </div>
           <div className="cp-cards" data-reveal-stagger>
             <div className="cp-card">
+              <div className="cp-card-icon">📍</div>
+              <h3>Our Location</h3>
+              <p>Atlanta, Metro Atlanta</p>
+            </div>
+            <div className="cp-card">
               <div className="cp-card-icon">📞</div>
-              <h3>Phone</h3>
-              <a href="tel:4706664097" className="cp-card-link">470-666-4097</a>
+              <h3>Phone Number</h3>
+              <a href="tel:4706664097" className="cp-card-link">4706664097</a>
             </div>
             <div className="cp-card">
               <div className="cp-card-icon">📧</div>
-              <h3>Email</h3>
+              <h3>Email us at</h3>
               <a href="mailto:accessedgellc@gmail.com" className="cp-card-link">accessedgellc@gmail.com</a>
-            </div>
-            <div className="cp-card">
-              <div className="cp-card-icon">📍</div>
-              <h3>Service Area</h3>
-              <p>Atlanta, GA &<br />All of Metro Atlanta</p>
-            </div>
-            <div className="cp-card">
-              <div className="cp-card-icon">🕐</div>
-              <h3>Hours</h3>
-              <p>Mon–Sat, 9:00 AM – 7:00 PM</p>
-              <p className="cp-card-emergency">24/7 Emergency Service</p>
             </div>
           </div>
         </div>
@@ -121,54 +218,182 @@ export default function ContactPage() {
             <p>When you reach out to Access Edge Garage Door, you are contacting a local, licensed, and insured team that has earned the trust of hundreds of Atlanta homeowners. We respond fast, communicate clearly, and never surprise you with hidden fees.</p>
           </div>
           <div className="cp-form-wrap">
-            <form onSubmit={e => e.preventDefault()}>
-              <div className="cp-form-row">
-                <div className="cp-form-group">
-                  <input type="text" placeholder="First Name" required />
+            {/* Success message */}
+            {submitStatus === "success" && (
+              <div className="cp-form-success" style={{
+                background: "#d4edda",
+                color: "#155724",
+                padding: "24px 20px",
+                borderRadius: "12px",
+                marginBottom: "20px",
+                fontWeight: 600,
+                textAlign: "center",
+                border: "1px solid #c3e6cb"
+              }}>
+                <div style={{ fontSize: "18px", marginBottom: "8px" }}>
+                  ✅ Your request has been submitted successfully!
                 </div>
-                <div className="cp-form-group">
-                  <input type="text" placeholder="Last Name" required />
+                <div style={{ fontSize: "14px", fontWeight: 400, marginBottom: "16px", color: "#155724" }}>
+                  We will contact you shortly.
                 </div>
+                <button
+                  type="button"
+                  onClick={handleResetForm}
+                  style={{
+                    background: "#155724",
+                    color: "#fff",
+                    border: "none",
+                    padding: "10px 24px",
+                    borderRadius: "8px",
+                    fontSize: "14px",
+                    fontWeight: 600,
+                    cursor: "pointer",
+                  }}
+                >
+                  Submit Another Request →
+                </button>
               </div>
-              <div className="cp-form-row">
-                <div className="cp-form-group">
-                  <input type="tel" placeholder="Phone" required />
-                </div>
-                <div className="cp-form-group">
-                  <input type="email" placeholder="Email" required />
-                </div>
+            )}
+
+            {/* Error message */}
+            {submitStatus === "error" && (
+              <div className="cp-form-error" style={{
+                background: "#f8d7da",
+                color: "#721c24",
+                padding: "16px 20px",
+                borderRadius: "12px",
+                marginBottom: "20px",
+                fontWeight: 600,
+                textAlign: "center",
+                border: "1px solid #f5c6cb"
+              }}>
+                ❌ Something went wrong. Please try again or call us at 470-666-4097.
               </div>
-              <div className="cp-form-row">
-                <div className="cp-form-group">
-                  <select>
-                    <option>Property Type</option>
-                    <option>Residential</option>
-                    <option>Commercial</option>
-                  </select>
+            )}
+
+            {/* Only show the form when there is no success status */}
+            {submitStatus !== "success" && (
+              <form ref={formRef} onSubmit={handleSubmit} noValidate>
+                <div className="cp-form-row">
+                  <div className="cp-form-group">
+                    <input
+                      type="text"
+                      name="firstName"
+                      placeholder="First Name"
+                      value={formData.firstName}
+                      onChange={handleChange}
+                      required
+                      style={errors.firstName ? { borderColor: "#dc3545" } : {}}
+                    />
+                    {errors.firstName && <span className="cp-form-error-text" style={{ color: "#dc3545", fontSize: "12px", marginTop: "4px", display: "block" }}>{errors.firstName}</span>}
+                  </div>
+                  <div className="cp-form-group">
+                    <input
+                      type="text"
+                      name="lastName"
+                      placeholder="Last Name"
+                      value={formData.lastName}
+                      onChange={handleChange}
+                      required
+                      style={errors.lastName ? { borderColor: "#dc3545" } : {}}
+                    />
+                    {errors.lastName && <span className="cp-form-error-text" style={{ color: "#dc3545", fontSize: "12px", marginTop: "4px", display: "block" }}>{errors.lastName}</span>}
+                  </div>
                 </div>
-                <div className="cp-form-group">
-                  <select>
-                    <option>Service Type</option>
-                    <option>Repair</option>
-                    <option>New Installation</option>
-                    <option>Emergency</option>
-                    <option>Other</option>
-                  </select>
+                <div className="cp-form-row">
+                  <div className="cp-form-group">
+                    <input
+                      type="tel"
+                      name="phone"
+                      placeholder="Phone"
+                      value={formData.phone}
+                      onChange={handleChange}
+                      required
+                      style={errors.phone ? { borderColor: "#dc3545" } : {}}
+                    />
+                    {errors.phone && <span className="cp-form-error-text" style={{ color: "#dc3545", fontSize: "12px", marginTop: "4px", display: "block" }}>{errors.phone}</span>}
+                  </div>
+                  <div className="cp-form-group">
+                    <input
+                      type="email"
+                      name="email"
+                      placeholder="Email"
+                      value={formData.email}
+                      onChange={handleChange}
+                      required
+                      style={errors.email ? { borderColor: "#dc3545" } : {}}
+                    />
+                    {errors.email && <span className="cp-form-error-text" style={{ color: "#dc3545", fontSize: "12px", marginTop: "4px", display: "block" }}>{errors.email}</span>}
+                  </div>
                 </div>
-              </div>
-              <div className="cp-form-row">
-                <div className="cp-form-group">
-                  <input type="date" placeholder="Preferred Date" />
+                <div className="cp-form-row">
+                  <div className="cp-form-group">
+                    <select
+                      name="propertyType"
+                      value={formData.propertyType}
+                      onChange={handleChange}
+                      style={errors.propertyType ? { borderColor: "#dc3545" } : {}}
+                    >
+                      <option>Property Type</option>
+                      <option>Residential</option>
+                      <option>Commercial</option>
+                    </select>
+                    {errors.propertyType && <span className="cp-form-error-text" style={{ color: "#dc3545", fontSize: "12px", marginTop: "4px", display: "block" }}>{errors.propertyType}</span>}
+                  </div>
+                  <div className="cp-form-group">
+                    <select
+                      name="serviceType"
+                      value={formData.serviceType}
+                      onChange={handleChange}
+                      style={errors.serviceType ? { borderColor: "#dc3545" } : {}}
+                    >
+                      <option>Service Type</option>
+                      <option>Repair</option>
+                      <option>New Installation</option>
+                      <option>Emergency</option>
+                      <option>Other</option>
+                    </select>
+                    {errors.serviceType && <span className="cp-form-error-text" style={{ color: "#dc3545", fontSize: "12px", marginTop: "4px", display: "block" }}>{errors.serviceType}</span>}
+                  </div>
                 </div>
-                <div className="cp-form-group">
-                  <input type="time" placeholder="Preferred Time" />
+                <div className="cp-form-row">
+                  <div className="cp-form-group">
+                    <input
+                      type="date"
+                      name="preferredDate"
+                      placeholder="Preferred Date"
+                      value={formData.preferredDate}
+                      onChange={handleChange}
+                    />
+                  </div>
+                  <div className="cp-form-group">
+                    <input
+                      type="time"
+                      name="preferredTime"
+                      placeholder="Preferred Time"
+                      value={formData.preferredTime}
+                      onChange={handleChange}
+                    />
+                  </div>
                 </div>
-              </div>
-              <div className="cp-form-group" style={{ marginBottom: 14 }}>
-                <textarea placeholder="Tell us about your garage door issue (optional)" />
-              </div>
-              <button type="submit" className="cp-form-submit">Submit Request →</button>
-            </form>
+                <div className="cp-form-group" style={{ marginBottom: 14 }}>
+                  <textarea
+                    name="message"
+                    placeholder="Tell us about your garage door issue (optional)"
+                    value={formData.message}
+                    onChange={handleChange}
+                  />
+                </div>
+                <button
+                  type="submit"
+                  className="cp-form-submit"
+                  disabled={isSubmitting}
+                  style={isSubmitting ? { opacity: 0.7, cursor: "not-allowed" } : {}}
+                >
+                  {isSubmitting ? "⏳ Sending..." : "Submit Request →"}
+                </button>
+              </form>
+            )}
           </div>
         </div>
       </section>

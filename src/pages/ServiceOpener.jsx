@@ -7,23 +7,23 @@ import openerImg from "../assets/images/service/opener repair.jpg";
 const benefits = [
   {
     icon: <IconTag size={24} />,
-    title: "All Major Brands Serviced",
-    text: "We work on Chamberlain, LiftMaster, Genie, Craftsman, Sommer, and more, with genuine replacement parts in stock.",
+    title: "Professional Installation",
+    text: "Professional Installation",
   },
   {
     icon: <IconRemote size={24} />,
-    title: "Smart Opener Experts",
-    text: "Upgrade to a Wi-Fi-enabled opener with smartphone control, voice assistant compatibility, and real-time alerts — we install and set up everything.",
+    title: "Secure & Durable",
+    text: "Secure & Durable",
   },
   {
     icon: <IconBattery size={24} />,
-    title: "Battery Backup Included",
-    text: "Our recommended openers include built-in battery backup, so you can still open and close your door during power outages common in Atlanta storms.",
+    title: "Residential & Commercial Projects",
+    text: "Residential & Commercial Projects",
   },
   {
     icon: <IconQuiet size={24} />,
-    title: "Quiet, Vibration-Free Operation",
-    text: "We install belt-drive and DC motor openers that run whisper-quiet — perfect for homes with bedrooms above or adjacent to the garage.",
+    title: "Complete Door Solutions",
+    text: "Complete Door Solutions",
   },
 ];
 
@@ -65,7 +65,7 @@ export default function ServiceOpener() {
         <div className="container">
           <div className="sv-hero-badge">
             <span className="sv-hero-badge-dot" />
-            Atlanta's Opener Experts
+            Opener Repair and Installation
           </div>
           <h1>Garage Door Opener Repair & Installation Atlanta, GA</h1>
           <p className="page-hero-sub">
@@ -104,6 +104,7 @@ export default function ServiceOpener() {
               </div>
               <div className="sv-services-content">
                 <p className="sv-services-intro">We specialize in garage door opener repair and installation services in Atlanta, ensuring your system operates safely and efficiently.</p>
+                <p style={{ fontWeight: 600, marginTop: 16, marginBottom: 8 }}>Our services include:</p>
                 <ul className="sv-services-list">
                   {openerServices.map((s, i) => (
                     <li key={i}>
@@ -113,6 +114,7 @@ export default function ServiceOpener() {
                   ))}
                 </ul>
                 <p className="sv-services-footnote">We use high-quality parts and advanced tools to ensure reliable performance and long-term durability.</p>
+                <p className="sv-services-footnote" style={{ marginTop: 16 }}>In addition to installation, we offer repair, replacement, and customization services. Whether you need a modern entrance door, a heavy-duty industrial gate, or a stylish interior door, we deliver solutions that combine functionality with design — all backed by dependable after-sales support and maintenance.</p>
               </div>
             </div>
           </div>
@@ -135,6 +137,27 @@ export default function ServiceOpener() {
                 <p>{b.text}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ════════ ALL SERVICES LINKS ════════ */}
+      <section className="section sv-all-services" data-reveal="fade-up" style={{ background: "var(--light)" }}>
+        <div className="container">
+          <div className="section-title">
+            <span className="eyebrow">All Services</span>
+            <h2>Our Complete Range of Services</h2>
+          </div>
+          <div className="sv-all-services-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem", maxWidth: "800px", margin: "0 auto" }}>
+            <Link to="/garage-door-repairs" className="btn btn--primary" style={{ textAlign: "center" }}>Garage Door Repairs</Link>
+            <Link to="/spring-replacement" className="btn btn--primary" style={{ textAlign: "center" }}>Spring Replacement</Link>
+            <Link to="/new-garage-door-installation" className="btn btn--primary" style={{ textAlign: "center" }}>New Garage Door Installation</Link>
+            <Link to="/emergency-service" className="btn btn--primary" style={{ textAlign: "center" }}>Emergency Service</Link>
+          </div>
+          <p style={{ textAlign: "center", marginTop: "1.5rem", color: "var(--orange)", fontWeight: 600, fontSize: "0.8rem", letterSpacing: "1px", textTransform: "uppercase" }}>Reliable garage door opener installation</p>
+          <div style={{ textAlign: "center", marginTop: "1rem" }}>
+            <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Call us Now:</p>
+            <a href="tel:4706664097" style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--orange)", textDecoration: "none" }}>4706664097</a>
           </div>
         </div>
       </section>

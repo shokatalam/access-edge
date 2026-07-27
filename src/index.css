@@ -85,6 +85,30 @@ ul{list-style:none;}
   transform: scale(1.05);
   box-shadow: 0 6px 20px rgba(10,26,60,.35);
 }
+.logo-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 4px;
+}
+.about-tag {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--orange) 0%, var(--gold) 100%);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  border-radius: 100px;
+}
 .logo-text {
   display: flex;
   flex-direction: column;
@@ -2074,6 +2098,15 @@ ul{list-style:none;}
   color: #fff;
 }
 
+.service-card-subtitle {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 6px;
+  display: block;
+}
 .service-card h3 {
   font-size: 17px;
   color: var(--navy);
@@ -2241,6 +2274,15 @@ ul{list-style:none;}
 }
 .feature-card-icon svg { width: 24px; height: 24px; }
 
+.feature-card-subtitle {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 4px;
+  display: block;
+}
 .feature-card h4 {
   font-size: 15px;
   color: var(--navy);

@@ -4,19 +4,19 @@ import { IconArrowRight, IconShieldCheck } from "../data/icons";
 const faqs = [
   {
     q: "How quickly can you repair a garage door in Atlanta?",
-    a: "In most cases we offer same-day service across the Atlanta metro area, and we prioritize emergency calls to get to you as fast as possible.",
+    a: "We offer rapid response times across Atlanta and surrounding areas. Often, we provide same-day garage door repair depending on your location and service availability.",
   },
   {
     q: "Do you offer 24/7 emergency services for garage doors in Atlanta?",
-    a: "Yes, our team is available around the clock for urgent garage door issues, including nights, weekends, and holidays.",
+    a: "Yes, we provide 24/7 emergency repair services for garage doors in Atlanta, GA, to help with urgent issues such as broken springs, damaged openers, or doors that won't open or close.",
   },
   {
     q: "Do you serve areas outside of Atlanta?",
-    a: "Yes, we proudly serve Marietta, Smyrna, Kennesaw, Roswell, Alpharetta, Sandy Springs, Dunwoody, Decatur, Norcross, Lawrenceville, Duluth, and many more surrounding communities.",
+    a: "Yes, we serve multiple cities across the greater Atlanta area including Marietta, Smyrna, Roswell, Alpharetta, Sandy Springs, and surrounding locations. If you're nearby, there's a strong chance we can assist you.",
   },
   {
     q: "Are your garage door technicians licensed and experienced?",
-    a: "Absolutely. All of our technicians are licensed, insured, and experienced in handling every type of garage door repair and installation.",
+    a: "Yes, our team consists of experienced and licensed garage door technicians in Atlanta, ensuring safe, reliable, and high-quality service every time.",
   },
 ];
 

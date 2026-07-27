@@ -3,11 +3,13 @@ import { IconClock, IconLayers, IconShield, IconDollar, IconCheck } from "../dat
 const leftFeatures = [
   {
     icon: <IconClock size={24} />,
+    subtitle: "Garage door repair and installation experts",
     title: "24/7 Emergency Garage Door Repairs",
     text: "24/7 garage door repairs for safety and reliability.",
   },
   {
     icon: <IconLayers size={24} />,
+    subtitle: "Durable garage door installation",
     title: "Customized Garage Door Solutions",
     text: "Personalized solutions ensuring secure, smooth garage doors.",
   },
@@ -16,20 +18,23 @@ const leftFeatures = [
 const rightFeatures = [
   {
     icon: <IconShield size={24} />,
+    subtitle: "Reliable garage door opener installation",
     title: "Experts You Can Trust Forever",
     text: "Trusted experts delivering lasting garage door quality.",
   },
   {
     icon: <IconDollar size={24} />,
+    subtitle: "Reliable garage door opener installation",
     title: "Affordable Pricing, Exceptional Value",
     text: "Quality garage door services at affordable prices.",
   },
 ];
 
-function FeatureCard({ icon, title, text }) {
+function FeatureCard({ icon, subtitle, title, text }) {
   return (
     <div className="feature-card">
       <div className="feature-card-icon">{icon}</div>
+      <span className="feature-card-subtitle">{subtitle}</span>
       <h4>{title}</h4>
       <p>{text}</p>
     </div>

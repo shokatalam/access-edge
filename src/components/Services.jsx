@@ -1,44 +1,48 @@
-import { IconGarage, IconWrench, IconLayers, IconRemote, IconBell } from "../data/icons";
+import { IconGarage, IconWrench, IconLayers, IconRemote, IconBell, IconArrowRight } from "../data/icons";
 
 const services = [
   {
     icon: <IconGarage size={24} />,
+    subtitle: "Garage door repair and installation experts",
     title: "New Garage Door Installation",
     text: "High-quality garage door installation ensuring safety, durability, and smooth long-term performance.",
     featured: false,
   },
   {
     icon: <IconWrench size={24} />,
+    subtitle: "Garage door repair technician",
     title: "Garage Door Repairs",
     text: "Expert repair services for all garage door issues, restoring safe and reliable operation quickly.",
     featured: false,
   },
   {
     icon: <IconLayers size={24} />,
+    subtitle: "Durable garage door installation",
     title: "Spring Replacement",
     text: "Safe and precise spring replacement to restore balance, performance, and durability.",
     featured: false,
   },
   {
     icon: <IconRemote size={24} />,
+    subtitle: "Garage door repair and installation experts",
     title: "Opener Repair and Installation",
     text: "Reliable opener repair and installation services for smooth and secure garage door operation.",
     featured: false,
   },
   {
     icon: <IconBell size={24} />,
+    subtitle: "Reliable garage door opener installation",
     title: "24/7 Emergency Garage Door Service",
     text: "Fast emergency garage door repair in Atlanta, GA, for urgent issues, available day and night.",
     featured: true,
   },
 ];
 
-import { IconArrowRight } from "../data/icons";
-
-function ServiceCard({ icon, title, text, featured }) {
+function ServiceCard({ icon, subtitle, title, text, featured }) {
   return (
     <div className={`service-card${featured ? " service-card--featured" : ""}`}>
       <div className="service-card-icon">{icon}</div>
+      <span className="service-card-subtitle">{subtitle}</span>
       <h3>{title}</h3>
       <p>{text}</p>
       <a href="#" className="service-card-learn">

@@ -1,4 +1,4 @@
-import footerLogo from "../assets/images/access_edge.png";
+import footerLogo from "../assets/images/logo.png";
 import { IconMail, IconMapPin, IconPhone } from "../data/icons";
 
 export default function Footer() {

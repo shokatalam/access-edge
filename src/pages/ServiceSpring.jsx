@@ -7,23 +7,23 @@ import springImg from "../assets/images/service/spring.jpeg";
 const benefits = [
   {
     icon: <IconWrench size={24} />,
-    title: "Expert Knowledge of Torsion & Extension Springs",
-    text: "We assess your door's weight and size to install the correct spring type with the right tension every time.",
+    title: "Professional Installation",
+    text: "Professional Installation",
   },
   {
     icon: <IconShield size={24} />,
-    title: "Safety-First Approach",
-    text: "Springs are under lethal tension. Our technicians are trained in advanced safety protocols and use industry-spec tools to prevent accidents.",
+    title: "Secure & Durable",
+    text: "Secure & Durable",
   },
   {
     icon: <IconStar size={24} />,
-    title: "High-Quality, Long-Lasting Springs",
-    text: "We use premium-grade oil-tempered springs rated for 20,000+ cycles, so your replacement lasts years longer than budget alternatives.",
+    title: "Residential & Commercial Projects",
+    text: "Residential & Commercial Projects",
   },
   {
     icon: <IconLightning size={24} />,
-    title: "Fast Turnaround, Same-Day Service",
-    text: "Most spring replacements are completed within 1–2 hours, and we carry a full range of springs on our trucks.",
+    title: "Complete Door Solutions",
+    text: "Complete Door Solutions",
   },
 ];
 
@@ -63,7 +63,7 @@ export default function ServiceSpring() {
         <div className="container">
           <div className="sv-hero-badge">
             <span className="sv-hero-badge-dot" />
-            Atlanta's Spring Replacement Specialists
+            Spring Replacement
           </div>
           <h1>Garage Door Spring Replacement Atlanta GA: Fast & Reliable Service</h1>
           <p className="page-hero-sub">
@@ -102,6 +102,7 @@ export default function ServiceSpring() {
               </div>
               <div className="sv-services-content">
                 <p className="sv-services-intro">We specialize in garage door spring service in Atlanta, offering complete solutions for all types of spring issues. Broken or damaged springs can affect your garage door's performance and safety, which is why we provide precise and secure replacement services.</p>
+                <p style={{ fontWeight: 600, marginTop: 16, marginBottom: 8 }}>Our services include:</p>
                 <ul className="sv-services-list">
                   {springServices.map((s, i) => (
                     <li key={i}>
@@ -111,6 +112,7 @@ export default function ServiceSpring() {
                   ))}
                 </ul>
                 <p className="sv-services-footnote">We use high-quality components to ensure durability, smooth operation, and long-term performance.</p>
+                <p className="sv-services-footnote" style={{ marginTop: 16 }}>In addition to installation, we offer repair, replacement, and customization services. Whether you need a modern entrance door, a heavy-duty industrial gate, or a stylish interior door, we deliver solutions that combine functionality with design — all backed by dependable after-sales support and maintenance.</p>
               </div>
             </div>
           </div>

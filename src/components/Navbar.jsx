@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import { locations } from "../data/locations";
 import { IconDoor, IconWrench, IconSpring, IconRemote, IconWarning, IconLocation, IconChevronDown, IconArrowRight, IconPhone } from "../data/icons";
 import RequestQuoteModal from "./RequestQuoteModal";
+import logoSrc from "../assets/images/logo.png";
 
 /* ── Service definitions ── */
 const services = [
@@ -77,9 +78,7 @@ export default function Navbar() {
         <div className="container">
           {/* ── Logo ── */}
           <Link to="/" className="logo" onClick={() => setMobileOpen(false)} aria-label="Access Edge Garage Door — Home">
-            <div className="logo-icon-box" aria-hidden="true">
-              <IconDoor size={22} />
-            </div>
+            <img src={logoSrc} alt="Access Edge Garage Door" className="logo-img" />
             <div className="logo-text">
               <span className="logo-brand">ACCESS EDGE</span>
               <span className="logo-sub">GARAGE DOOR</span>

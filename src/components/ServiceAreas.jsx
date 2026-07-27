@@ -2,9 +2,9 @@ import areasDoorImage from "../assets/images/garage_door_image.png";
 import { IconLocation } from "../data/icons";
 
 const areas = [
-  "ATLANTA", "MARIETTA", "SMYRNA", "KENNESAW", "ROSWELL",
-  "ALPHARETTA", "SANDY SPRINGS", "DUNWOODY", "DECATUR", "NORCROSS",
-  "LAWRENCEVILLE", "DULUTH", "JOHNS CREEK", "PEACHTREE CITY", "FAYETTEVILLE",
+  "Atlanta", "Marietta", "Smyrna", "Kennesaw", "Roswell",
+  "Alpharetta", "Sandy Springs", "Dunwoody", "Decatur", "Norcross",
+  "Lawrenceville", "Duluth", "Johns Creek", "Peachtree City", "Fayetteville",
   "Stockbridge", "Lilburn", "Ellenwood", "Stone Mountain", "Tucker",
 ];
 
@@ -49,7 +49,7 @@ export default function ServiceAreas() {
           Our services include garage door repair, spring replacement, opener repair and
           installation, new garage door installation, and emergency garage door services. Every
           job is completed using high-quality parts and industry-standard techniques to ensure
-          lasting performance and safety.
+          long-lasting performance and safety.
           <br /><br />
           As a locally operated business, we understand the needs of homeowners in the Atlanta
           metro area and focus on delivering dependable service, transparent pricing, and

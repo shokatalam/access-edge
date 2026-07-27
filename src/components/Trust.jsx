@@ -14,12 +14,12 @@ export default function Trust() {
         </div>
 
         <div className="trust-content">
-          <span className="eyebrow">WHY HOMEOWNERS TRUST OUR GARAGE DOOR SERVICES</span>
+          <span className="eyebrow">Why Homeowners Trust Our Garage Door Services</span>
           <h2>Why Homeowners Trust Us</h2>
           <p>
             Homeowners trust us because we deliver expert installation and repair services with
             fast and reliable response times. We use high-quality, durable materials to ensure
-            lasting results, and we maintain honest pricing with a strong focus on customer
+            long-lasting results, and we maintain honest pricing with a strong focus on customer
             satisfaction and service excellence.
           </p>
           <div className="icon-chip-list">
@@ -39,7 +39,7 @@ export default function Trust() {
               <span className="icon-chip-icon">
                 <IconCheckCircle size={16} />
               </span>
-              High-quality, durable materials
+              High-quality durable materials
             </span>
             <span className="icon-chip">
               <span className="icon-chip-icon">

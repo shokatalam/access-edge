@@ -5,8 +5,8 @@ export const locations = [
     fullName: "McAfee, Atlanta",
     title: "New Garage Door Installation McAfee Atlanta | Access Edge",
     description: "New garage door installation in McAfee, Atlanta. Expert service for McAfee-area homes. Free quotes, same-day service. Call 470-666-4097.",
-    hero: "McAfee is one of Atlanta's well-established neighborhoods, and its homes deserve garage doors that match their character and quality. At Access Edge Garage Door, we help McAfee residents choose and install the perfect new door — from classic steel raised-panel designs to modern insulated models. We serve the entire McAfee area with the same prompt, professional service we bring to every Atlanta community.",
-    intro: "A new garage door does more than improve the look of your home — it adds security, convenience, energy efficiency, and long-term value. If your current door is damaged, outdated, noisy, or no longer operating safely, professional New Garage Door Installation in McAfee from Access Edge Garage is a smart investment. With the right door, you can enhance curb appeal while improving everyday functionality for your family. Our garage door installation services at Access Edge Garage are designed to make the process simple from start to finish. We help homeowners choose the right style, material, insulation level, and opener compatibility based on their needs and budget. Whether you want a modern glass garage door, a classic raised-panel design, or a durable insulated steel option, expert installation ensures reliable performance and a clean, finished appearance. From measuring and removal to installation and final testing, every step matters. With professional service in McAfee from the Access Edge Garage team, your new garage door will be installed safely and correctly, built to last.",
+    hero: "New Garage Door Installation in McAfee",
+    intro: "A new garage door does more than improve the look of your home-it adds security, convenience, energy efficiency, and long-term value. If your current door is damaged, outdated, noisy, or no longer operating safely, professional New Garage Door Installation in McAfee from Accessedge Garage is a smart investment. With the right door, you can enhance curb appeal while improving everyday functionality for your family. Our garage door installation services at Accessedge Garage are designed to make the process simple from start to finish. We help homeowners choose the right style, material, insulation level, and opener compatibility based on their needs and budget. Whether you want a modern glass garage door, a classic raised-panel design, or a durable insulated steel option, expert installation ensures reliable performance and a clean, finished appearance. From measuring and removal to installation and final testing, every step matters. With professional service in McAfee from the Accessedge Garage team, your new garage door will be installed safely and correctly, built to last.",
     expertInstallation: {
       title: "Expert Garage Door Installation for Your Home",
       subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
@@ -22,7 +22,7 @@ export const locations = [
     },
     designOptions: {
       title: "Garage Door Styles, Materials, and Design Options",
-      content: "Your garage door is one of the largest visible features of your home, so the right design can make a major difference. Access Edge Garage offers New Garage Door Installation options in a wide range of styles to complement traditional, modern, farmhouse, and contemporary homes throughout McAfee. Popular garage door materials include steel, aluminum, wood, composite, and glass. Steel doors are durable and low-maintenance, while wood offers a warm, classic appearance. Insulated doors are ideal for attached garages or homeowners who use the garage as a workspace, gym, or storage area. No matter which material you choose, Access Edge Garage ensures a high-quality installation that enhances both the function and beauty of your property.",
+      content: "Your garage door is one of the largest visible features of your home, so the right design can make a major difference. Accessedge Garage offers New Garage Door Installation options in a wide range of styles to complement traditional, modern, farmhouse, and contemporary homes throughout McAfee. Popular garage door materials include steel, aluminum, wood, composite, and glass. Steel doors are durable and low-maintenance, while wood offers a warm, classic appearance. Insulated doors are ideal for attached garages or homeowners who use the garage as a workspace, gym, or storage area. No matter which material you choose, Accessedge Garage ensures a high-quality installation that enhances both the function and beauty of your property.",
       items: [
         "Raised-panel or carriage-house doors",
         "Contemporary flush-panel styles",
@@ -55,7 +55,7 @@ export const locations = [
     },
     localBenefits: {
       title: "Benefits of Choosing Local Installation in McAfee",
-      content: "Working with a local team for New Garage Door Installation in McAfee gives you the advantage of responsive service and knowledge of local home styles, weather conditions, and common garage door needs. A properly selected door from Access Edge Garage should not only look great but also stand up to daily use and local climate conditions. Local service also makes communication easier. From the first quote to final inspection, you can expect clear guidance, dependable scheduling, and personalized recommendations.",
+      content: "Working with a local team for New Garage Door Installation in McAfee gives you the advantage of responsive service and knowledge of local home styles, weather conditions, and common garage door needs. A properly selected door from Accessedge Garage should not only look great but also stand up to daily use and local climate conditions. Local service also makes communication easier. From the first quote to final inspection, you can expect clear guidance, dependable scheduling, and personalized recommendations. Many of our customers also discover the many benefits of automatic garage doors, which add significant ease and security to their daily routine. Whether you are replacing a damaged door or upgrading your home's exterior, the professionals at Accessedge Garage can help you make a confident choice.",
       benefits: [
         "Faster scheduling and service availability",
         "Local product and design recommendations",
@@ -99,63 +99,66 @@ export const locations = [
     fullName: "the Shoal Creek Area, Atlanta",
     title: "New Garage Door Installation Shoal Creek Atlanta | Access Edge",
     description: "New garage door installation serving the Shoal Creek area of Atlanta. Expert service, quality brands, free quotes. Call 470-666-4097.",
-    hero: "Homes in the Shoal Creek area of Atlanta reflect the charm and diversity of the broader DeKalb County community. When it is time for a new garage door, homeowners here turn to Access Edge Garage Door for professional guidance and quality installation. We bring the same attention to detail and honest pricing that has earned us trust across Atlanta.",
-    intro: "Upgrading your garage door is one of the most impactful home improvements you can make. Homes in the Shoal Creek area, situated near the South River in southeast DeKalb County, feature a mix of established residential neighborhoods and newer developments. Whether your current door is showing its age or you are building equity ahead of a future sale, a new garage door from Access Edge adds measurable value. We work with Shoal Creek homeowners to select doors that suit the local architectural styles, from ranch homes to Craftsman-inspired designs. Our team handles every aspect of the installation, including removal of the old door, track and spring setup, and final adjustments for smooth, quiet operation.",
+    hero: "New Garage Door Installation in the Shoal Creek Area",
+    intro: "A new garage door is one of the most valuable upgrades you can make to your home's curb appeal, security, and everyday convenience. If your current door is outdated, damaged, noisy, or no longer operating safely, a professional New Garage Door Installation in the Shoal Creek Area from Accessedge Garage can give your property a fresh look while improving function and long-term reliability. Homeowners in the Shoal Creek Area choose new garage doors for many reasons, from replacing worn panels to upgrading insulation, adding modern safety features, or matching a recent exterior renovation. With the right door, hardware, opener, and the Accessedge Garage installation team, you can enjoy smoother operation, better protection, and a style that complements your home beautifully. Whether you want a classic raised-panel garage door, a modern glass design, a carriage-house look, or an energy-efficient insulated option, expert installation from Accessedge Garage ensures your new system is properly fitted, balanced, and built to last.",
     expertInstallation: {
       title: "Upgrade Your Home with a New Garage Door",
-      subtitle: "Transform Your Home's Look and Function",
-      cta: "CALL NOW FOR EXPERT SERVICE",
-      content: "A new garage door transforms the look and function of your home. Our team ensures every installation is done right — from proper track alignment and spring tensioning to weatherstripping and safety sensor calibration. We use only heavy-duty hardware and premium components rated for long-term performance, giving you peace of mind that your investment is protected.",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "A professionally installed garage door can instantly improve the appearance and value of your home. Since the garage door is often one of the largest visible features on a property, choosing the right style from Accessedge Garage makes a major difference in overall curb appeal. New Garage Door Installation also improves daily convenience and safety. Older doors may have worn springs, damaged tracks, weak panels, or outdated openers that create unnecessary risks. To better maintain your investment, it helps to understand how garage doors work, as knowing the basics of the springs and tracks can help you spot potential issues early. By choosing Accessedge Garage, you ensure every component is balanced and tuned for long-term, reliable performance.",
       benefits: [
-        "Expert installation with precision and care",
-        "Heavy-duty hardware and premium materials",
-        "Thorough testing of all safety features",
-        "Clean removal of old door and debris",
-        "Full walkthrough and maintenance guidance"
+        "Improved home security",
+        "Better curb appeal",
+        "Quieter operation",
+        "Increased energy efficiency",
+        "Enhanced property value",
+        "Modern safety features"
       ]
     },
     designOptions: {
       title: "Garage Door Styles and Materials to Fit Your Home",
-      content: "Your garage door is one of the first things people notice about your home. We offer a wide selection of styles and materials to match any architectural preference. From classic raised-panel steel doors to modern flush-panel designs, our inventory includes options from leading manufacturers like Clopay, Amarr, and Wayne Dalton.",
+      content: "Every home has a different look, and your garage door should complement your property's architecture. During a New Garage Door Installation from Accessedge Garage, you can choose from a wide range of styles, colors, materials, windows, and finishes to create the right appearance. Popular garage door materials include steel, aluminum, wood, composite, and fiberglass. Steel doors are durable and low-maintenance, while wood doors offer a warm, custom appearance. Aluminum and glass doors are excellent for modern homes, and insulated composite doors provide strength with improved energy performance. No matter your choice, Accessedge Garage ensures your new system is fitted precisely for lasting curb appeal and functionality.",
       items: [
-        "Classic raised-panel steel doors",
-        "Carriage-house style with decorative hardware",
-        "Modern flush-panel and contemporary designs",
-        "Insulated and non-insulated options",
-        "Custom colors and window configurations"
+        "Traditional raised-panel doors",
+        "Carriage-house garage doors",
+        "Contemporary glass garage doors",
+        "Flush-panel modern designs",
+        "Insulated garage doors"
       ]
     },
     whyReplace: {
       title: "Professional Garage Door Installation Process",
-      content: "Our streamlined installation process ensures your new door is installed safely, efficiently, and to the highest standards. We begin with a thorough consultation and measurement, then handle every step from old door removal to final adjustments and testing.",
+      content: "Proper installation is essential for safe, smooth, and long-lasting garage door performance. A new garage door is heavy and depends on precise alignment, balanced spring tension, secure hardware, and properly installed tracks. The installation process typically begins with measuring your garage opening and reviewing your preferred style, insulation level, and opener compatibility. Once the right door is selected, the old door is removed, the new panels and tracks are installed, and the spring system is carefully adjusted.",
       reasons: [
-        "Free on-site consultation and accurate measurements",
-        "Professional removal of your existing door",
-        "Precision installation of tracks, springs, and hardware",
-        "Complete safety testing and calibration",
-        "Thorough cleanup and post-installation walkthrough"
+        "Removal of the old garage door",
+        "Installation of new panels and tracks",
+        "Spring and cable setup",
+        "Opener connection or replacement",
+        "Safety sensor testing",
+        "Final balance and operation check"
       ]
     },
     installationProcess: {
       title: "Energy Efficiency, Insulation, and Security Benefits",
-      content: "Modern garage doors offer significant improvements in energy efficiency, insulation, and home security. An insulated garage door helps maintain consistent temperatures in your garage and adjacent rooms, reducing your energy bills. Advanced security features like auto-reverse sensors, rolling code technology, and smart home integration provide peace of mind.",
+      content: "A new garage door can do more than improve your home's appearance. It can also help regulate garage temperatures, reduce outside noise, and provide better protection for your property. This is especially important if your garage is attached to your home or used as a workspace, storage area, laundry room, or entry point. Insulated garage doors are designed with layers of durable material and interior insulation that help improve thermal performance. They can make your garage more comfortable and may reduce strain on nearby living areas. Security is another major advantage. Modern garage doors feature stronger materials, upgraded locking options, safer openers, and improved resistance to forced entry.",
       steps: [
-        "Improved energy efficiency with insulated panels",
-        "Better temperature regulation for attached garages",
-        "Enhanced security with modern safety features",
-        "Quieter operation with premium hardware",
-        "Smart home compatibility with modern openers"
+        "Better temperature control",
+        "Reduced street noise",
+        "Stronger door construction",
+        "Improved home security",
+        "Greater comfort for attached garages"
       ]
     },
     localBenefits: {
       title: "Choosing the Right Garage Door Installation Team",
-      content: "Selecting the right team for your garage door installation is essential for long-term satisfaction. We bring years of experience serving DeKalb County homeowners, with a focus on transparent pricing, clear communication, and quality workmanship. Every installation is backed by comprehensive warranties on both parts and labor.",
+      content: "Selecting the right installer is just as important as choosing the door itself. A skilled garage door professional ensures your new system is installed correctly, operates safely, and meets manufacturer requirements. Look for a team that understands local homes in the Shoal Creek Area, offers clear recommendations, and explains your options without pressure. A reliable installer should provide accurate measurements, upfront pricing, quality products, and careful workmanship from start to finish.",
       benefits: [
-        "Transparent pricing with no hidden fees",
-        "Clear communication throughout the project",
-        "Experienced technicians familiar with local homes",
-        "Comprehensive warranties on parts and labor",
-        "Responsive follow-up service when needed"
+        "Experience with residential garage doors",
+        "Knowledge of different materials and styles",
+        "Transparent estimates",
+        "Warranty options",
+        "Safe removal of old equipment",
+        "Proper testing after installation"
       ]
     },
     bullets: [
@@ -166,24 +169,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "What garage door styles are most popular in the Shoal Creek area?",
-        a: "Steel carriage-house style doors are very popular here because they offer the look of classic wood with minimal maintenance. Insulated steel raised-panel doors are also a top choice for their durability and energy savings."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, homeowners in the Shoal Creek Area invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Do you offer financing for new garage door installations?",
-        a: "Yes, we can discuss flexible payment options during your free consultation. We want every homeowner to have access to a quality garage door that fits their budget."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "Can you match the color of my new door to my home's exterior?",
-        a: "Absolutely. Our door manufacturers offer hundreds of color options and custom color-matching services to ensure your new door complements your home perfectly."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does a typical installation take?",
-        a: "Most installations are completed in 4 to 6 hours. We work efficiently to minimize disruption to your daily routine."
+        q: "Do I need a new garage door opener with my new door?",
+        a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both."
       },
       {
-        q: "What warranty do you offer on new installations?",
-        a: "Warranties vary by manufacturer but typically range from 10 years to lifetime on panels and hardware. Our workmanship is fully guaranteed."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -193,63 +196,67 @@ export const locations = [
     fullName: "the Rainbow Drive Area, Atlanta",
     title: "New Garage Door Installation Rainbow Drive Atlanta | Access Edge",
     description: "New garage door installation for Rainbow Drive area homes in Atlanta. Expert service, premium brands, fair pricing. Call 470-666-4097.",
-    hero: "The Rainbow Drive area is a vibrant part of the Atlanta community, and its homes deserve garage doors that look great and perform even better. Access Edge Garage Door provides professional installation services to Rainbow Drive area homeowners, offering a wide selection of door styles, materials, and insulation options.",
-    intro: "Situated near the intersection of I-285 and Moreland Avenue, the Rainbow Drive area is home to a mix of well-maintained mid-century homes and newer construction. Homeowners here take pride in their properties, and a new garage door is one of the most visible and valuable upgrades you can make. Access Edge Garage Door serves the Rainbow Drive area with the same commitment to quality and transparency that has made us a trusted name across Atlanta. We help you navigate the options — from steel and wood composite to aluminum and glass — and install your chosen door with precision. Our technicians treat your property with respect, ensuring thorough cleanup and a seamless final result.",
+    hero: "Professional New Garage Door Installation in Rainbow Drive Area",
+    intro: "A new garage door can completely transform the look, security, and functionality of your home. If you are planning a New Garage Door Installation in the Rainbow Drive Area, choosing the right team makes all the difference. From selecting the ideal style to ensuring safe, precise installation, a professionally installed garage door from Accessedge Garage gives you long-lasting value and dependable performance. Homeowners in the Rainbow Drive Area often replace their garage doors to improve curb appeal, increase energy efficiency, reduce maintenance, or upgrade outdated systems. Whether you want a modern steel door, a classic carriage-style design, or an insulated garage door built for comfort and durability, the right installation from Accessedge Garage can enhance both your home's appearance and everyday convenience. Our New Garage Door Installation services at Accessedge Garage are designed to make the process simple from start to finish. We help you compare materials, colors, window options, insulation levels, and opener compatibility so you can feel confident in your investment.",
     expertInstallation: {
-      title: "Expert Garage Door Installation for Rainbow Drive Homes",
-      subtitle: "Quality Craftsmanship for Every Installation",
-      cta: "CALL NOW FOR A FREE QUOTE",
-      content: "Proper installation is the key to a garage door's long-term performance and safety. Our technicians are trained and experienced with all major door types and opener systems. We take the time to ensure your new door is perfectly balanced, properly aligned, and operating smoothly before we consider the job complete.",
+      title: "Custom Garage Door Options for Every Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Every home has a unique style, and your garage door should complement it. With professional New Garage Door Installation in the Rainbow Drive Area from Accessedge Garage, you can choose from a wide range of designs that match your home's exterior while improving functionality. One of the most important design and practical decisions you'll face is deciding between single vs double garage doors, as the layout can significantly impact both the architectural balance of your home and how you use your space daily. No matter which configuration you choose, Accessedge Garage ensures your new system is installed with precision and care.",
       benefits: [
-        "Factory-trained installation technicians",
-        "Precision alignment and calibration",
-        "Comprehensive safety testing",
-        "Clean, respectful workmanship",
-        "Post-installation support and guidance"
+        "Traditional raised-panel garage doors",
+        "Modern flush-panel designs",
+        "Carriage house garage doors",
+        "Insulated steel garage doors",
+        "Wood-look and custom finish doors",
+        "Garage doors with decorative windows"
       ]
     },
     designOptions: {
-      title: "Garage Door Design Options for Every Home",
-      content: "Your garage door should reflect your personal style while complementing your home's architecture. We offer an extensive selection of design options, from traditional to contemporary, ensuring you find the perfect match for your Rainbow Drive home.",
+      title: "Professional Installation for Safety and Reliability",
+      content: "Garage door installation is not a simple DIY project. Garage doors are heavy, complex systems that rely on springs, tracks, rollers, cables, and openers working together safely. A professional installation ensures your door is properly balanced, securely mounted, and ready for reliable daily use. During your New Garage Door Installation, trained technicians carefully measure the opening, remove the old door if needed, install the new system, and test every moving part. Proper setup helps prevent future issues such as uneven movement, noisy operation, premature wear, or opener strain. Professional installation also protects your warranty and helps extend the life of your garage door system. When installed correctly by Accessedge Garage, your new door should operate smoothly, close securely, and provide dependable performance for years.",
       items: [
-        "Traditional raised-panel designs",
-        "Carriage-house and barn-style doors",
-        "Contemporary flush-panel with clean lines",
-        "Glass and aluminum modern options",
-        "Custom colors and finish choices"
+        "Accurate measurement of garage opening",
+        "Removal of old garage door",
+        "Installation of tracks, panels, springs, and hardware",
+        "Testing of safety features and door balance",
+        "Cleanup after installation"
       ]
     },
     whyReplace: {
-      title: "Signs It's Time for a New Garage Door",
-      content: "If your garage door is showing signs of wear, it may be time for a replacement. Common indicators include difficulty opening or closing, excessive noise during operation, visible damage to panels, and drafts or air leaks around the edges.",
+      title: "Improve Curb Appeal and Home Value",
+      content: "A new garage door is one of the most effective exterior upgrades you can make. Because garage doors often take up a large portion of the front of a home, replacing an old or damaged door can make your entire property look newer, cleaner, and more attractive. For homeowners in the Rainbow Drive Area, a new garage door installation can offer benefits such as better first impressions, increased resale appeal, improved exterior design, enhanced home security, reduced repair needs, and better energy efficiency with insulated options. Even a simple upgrade from an outdated door to a modern, well-fitted model can create a noticeable difference. Whether you plan to stay in your home for years or are preparing to sell, a new garage door is a smart investment.",
       reasons: [
-        "Door is difficult to operate manually",
-        "Excessive noise during opening and closing",
-        "Visible rust, dents, or warped panels",
-        "High energy bills from poor insulation",
-        "Outdated safety features"
+        "Better first impressions",
+        "Increased resale appeal",
+        "Improved exterior design",
+        "Enhanced home security",
+        "Reduced repair needs",
+        "Better energy efficiency with insulated options"
       ]
     },
     installationProcess: {
-      title: "Our Professional Installation Process",
-      content: "From the initial consultation to the final walkthrough, our installation process is designed to be seamless and stress-free. We handle every detail so you can enjoy your new garage door with confidence.",
+      title: "Insulated and Energy-Efficient Garage Doors",
+      content: "Insulated garage doors are a popular choice for homeowners who want better comfort, quieter operation, and improved energy performance. If your garage is attached to your home, used as a workspace, or located below a living area, insulation can make a meaningful difference. An insulated garage door can help reduce heat transfer, keep the garage more comfortable, lower outdoor noise, strengthen the door structure, and improve overall durability. When planning your New Garage Door Installation in the Rainbow Drive Area, we can help you compare insulation ratings, panel construction, and materials. Steel insulated garage doors are especially popular because they combine strength, efficiency, and low maintenance. Choosing the right insulation level depends on your home layout, budget, and how you use your garage.",
       steps: [
-        "Comprehensive on-site consultation and measurement",
-        "Expert guidance on door selection and features",
-        "Safe removal and disposal of your old door",
-        "Precision installation of all components",
-        "Final testing, adjustments, and cleanup"
+        "Reduce heat transfer",
+        "Keep the garage more comfortable",
+        "Lower outdoor noise",
+        "Strengthen the door structure",
+        "Improve overall durability"
       ]
     },
     localBenefits: {
-      title: "Why Rainbow Drive Homeowners Choose Us",
-      content: "We have built a strong reputation in the Rainbow Drive area through consistent quality, honest pricing, and exceptional customer service. Our local knowledge and experience ensure your installation is handled efficiently and professionally.",
+      title: "Complete Garage Door Installation Process",
+      content: "Our installation process is designed to be clear, organized, and stress-free. We begin by evaluating your current garage door opening, discussing your style preferences, and helping you choose a door that fits your needs and budget. The typical process includes measuring your garage opening, reviewing material and design options, removing the old garage door, installing tracks, panels, springs, and hardware, connecting or adjusting the garage door opener, testing safety features and door balance, and cleaning the work area after installation. A proper New Garage Door Installation ensures everything works together smoothly. Before the job is complete, your installer will check the operation, answer questions, and provide basic maintenance tips so you know how to care for your new garage door.",
       benefits: [
-        "Proven track record in the Rainbow Drive area",
-        "Honest, transparent pricing with no surprises",
-        "Flexible scheduling to fit your busy life",
-        "Quality workmanship backed by strong warranties",
-        "Local team that cares about its reputation"
+        "Measuring your garage opening",
+        "Reviewing material and design options",
+        "Removing the old garage door",
+        "Installing tracks, panels, springs, and hardware",
+        "Connecting or adjusting the garage door opener",
+        "Testing safety features and door balance",
+        "Cleaning the work area after installation"
       ]
     },
     bullets: [
@@ -260,24 +267,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "How do I know which insulation level is right for my Rainbow Drive home?",
-        a: "If your garage is attached and you use it as a workshop or gym, we recommend an insulated door with an R-value of 12 or higher. For detached garages, a standard insulated door still offers better durability and noise reduction."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, homeowners in the Rainbow Drive Area invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Do you install custom-sized garage doors?",
-        a: "Yes. If your Rainbow Drive home has a non-standard opening, we can order a custom-sized door that fits perfectly without the need for extensive framing modifications."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "What is the lead time for ordering a new garage door?",
-        a: "Standard doors are typically available within a few days to two weeks. Custom orders may take 2 to 4 weeks depending on the manufacturer and specifications."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "Can I see samples before making a decision?",
-        a: "Yes! During your free consultation, we bring color swatches, material samples, and photo galleries so you can visualize how different doors will look on your home."
+        q: "Do I need a new garage door opener with my new door?",
+        a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both."
       },
       {
-        q: "Do you offer smart home compatible openers?",
-        a: "Absolutely. We install openers compatible with Amazon Key, Google Assistant, Apple HomeKit, and other smart home platforms."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -287,63 +294,62 @@ export const locations = [
     fullName: "Gresham Park, Atlanta",
     title: "New Garage Door Installation Gresham Park | Access Edge",
     description: "New garage door installation in Gresham Park, Atlanta. Professional service, top brands, free estimates. Family-owned. Call 470-666-4097.",
-    hero: "Gresham Park is a community where neighbors take pride in their homes and their quality of life. At Access Edge Garage Door, we help Gresham Park homeowners enhance both with professional new garage door installations.",
-    intro: "Gresham Park, located in southeast DeKalb County near I-285 and the South River, is a residential area known for its quiet streets and family-friendly atmosphere. Many of the homes here feature attached garages that are central to daily life — storing cars, tools, sports equipment, and more. A new garage door can dramatically improve both the appearance and functionality of your home. Access Edge Garage Door works with Gresham Park residents to select doors that match the area's varied architectural styles, from split-levels to ranches. We provide expert installation that includes proper track alignment, spring tensioning, weatherstripping, and safety sensor setup.",
+    hero: "Professional New Garage Door Installation in Gresham Park",
+    intro: "A new garage door can completely transform the look, safety, and functionality of your home. If you're planning a New Garage Door Installation in Gresham Park, choosing the right team makes all the difference. From selecting the ideal door style to ensuring smooth, reliable operation, professional installation from Accessedge Garage helps protect your investment and gives you long-lasting performance. Whether your current garage door is outdated, damaged, noisy, or no longer secure, replacing it with a modern system can improve curb appeal, energy efficiency, and everyday convenience. Homeowners in Gresham Park can choose from a wide range of materials, colors, insulation options, and opener systems to match their property and budget. Our New Garage Door Installation service is designed to make the process simple from start to finish. We help you compare options, measure accurately, remove the old door, and install your new garage door with precision and care.",
     expertInstallation: {
-      title: "Professional Garage Door Installation You Can Trust",
-      subtitle: "Quality Service for Gresham Park Homes",
+      title: "Expert Garage Door Installation for Every Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
       cta: "CALL NOW FOR IMMEDIATE SERVICE",
-      content: "Your garage door is one of the most important mechanical systems in your home. Proper installation ensures safe, reliable operation for years to come. Our team brings years of experience and a commitment to quality that Gresham Park homeowners have come to trust.",
+      content: "Every home has different needs, and your garage door should fit your property perfectly. Professional New Garage Door Installation ensures your door is properly balanced, securely mounted, and built to operate safely for years. A poorly installed garage door can lead to noisy movement, uneven closing, premature wear, and safety risks. To keep your system in top shape, understanding the basics of how garage doors work can help you recognize when a professional adjustment is needed. Our installation process focuses on accuracy, durability, and clean workmanship. We inspect the opening, confirm measurements, and install tracks, springs, panels, rollers, and hardware according to manufacturer standards.",
       benefits: [
-        "Thorough inspection and accurate measurements",
-        "Professional removal and disposal of old door",
-        "Precision installation with premium hardware",
-        "Complete safety system testing",
-        "Detailed walkthrough of operation and maintenance"
+        "Smooth and quiet operation",
+        "Improved home security",
+        "Better energy efficiency",
+        "Enhanced curb appeal",
+        "Longer system lifespan"
       ]
     },
     designOptions: {
-      title: "Garage Door Styles for Gresham Park Homes",
-      content: "Gresham Park features a diverse range of home styles, and we offer garage doors to match every architectural preference. From classic to contemporary, our selection ensures you'll find the perfect door for your home.",
+      title: "Choose the Right Garage Door Style and Material",
+      content: "Selecting a new garage door is about more than appearance. The right material and design can affect durability, maintenance, insulation, and long-term value. For homes in Gresham Park, popular New Garage Door Installation options include steel, wood, aluminum, fiberglass, and insulated composite doors. Steel garage doors are a practical choice for strength and low maintenance. Wood doors offer a classic, upscale look but may require more upkeep. Insulated garage doors are ideal if your garage is attached to your home or used as a workspace. Whatever your preference, the team at Accessedge Garage ensures your selection is installed with precision for lasting performance.",
       items: [
-        "Classic raised-panel steel doors",
-        "Carriage-house style with decorative hardware",
-        "Contemporary flush-panel designs",
-        "Insulated and energy-efficient models",
-        "Custom color and window options"
+        "Traditional raised-panel doors",
+        "Carriage house garage doors",
+        "Contemporary glass and aluminum doors",
+        "Custom color and window designs"
       ]
     },
     whyReplace: {
-      title: "Is It Time to Replace Your Garage Door?",
-      content: "An aging or damaged garage door can compromise your home's security, energy efficiency, and curb appeal. If your door is more than 15 years old, requires frequent repairs, or no longer operates smoothly, replacement is often the most cost-effective solution.",
+      title: "Insulated Garage Doors for Comfort and Efficiency",
+      content: "Insulated garage doors are a smart upgrade for many homeowners in Gresham Park. They help regulate temperature, reduce outside noise, and improve the overall comfort of your garage. If your garage is attached to your home, insulation can also help reduce heat transfer into nearby living spaces. A quality insulated garage door can be especially helpful if you use your garage for storage, hobbies, workouts, or a workshop. It also adds strength to the door panels, making them more resistant to dents and daily wear.",
       reasons: [
-        "Door is over 15 years old",
-        "Frequent and costly repairs",
-        "Visible damage or deterioration",
-        "Poor insulation and energy loss",
-        "Outdated safety mechanisms"
+        "Better temperature control",
+        "Quieter garage door operation",
+        "Increased panel durability",
+        "Potential energy savings",
+        "Improved home value"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We follow a proven process to ensure every installation meets our exacting standards. From the first phone call to the final inspection, we prioritize communication, quality, and customer satisfaction.",
+      title: "Safe Removal and Professional Installation Process",
+      content: "Replacing a garage door involves heavy parts, high-tension springs, and precise alignment. That is why professional installation is strongly recommended. Our team safely removes your old garage door, disposes of outdated materials, and installs the new system with attention to every detail. The process typically includes removing existing panels and hardware, preparing the opening, installing new tracks, attaching the door sections, setting spring tension, and testing the full system. If you are adding a new opener, we can also install and program it for reliable operation.",
       steps: [
-        "Free consultation and accurate measurements",
-        "Expert guidance on door selection",
-        "Safe removal of existing door and hardware",
-        "Professional installation and calibration",
-        "Final inspection and customer walkthrough"
+        "Door balance and alignment",
+        "Spring and cable function",
+        "Safety sensor operation",
+        "Opener performance",
+        "Weather seal placement"
       ]
     },
     localBenefits: {
-      title: "Why Gresham Park Residents Choose Access Edge",
-      content: "As a local company serving the Atlanta area, we understand the unique needs of Gresham Park homeowners. Our reputation is built on quality workmanship, honest pricing, and exceptional customer service.",
+      title: "Improve Curb Appeal, Security, and Home Value",
+      content: "A new garage door is one of the most noticeable upgrades you can make to your home's exterior. Since the garage door often takes up a large portion of the front of the house, a fresh design can instantly improve curb appeal and create a cleaner, more modern look. New Garage Door Installation also improves home security. Modern garage doors include stronger materials, better locking options, and compatibility with smart garage door openers. This gives homeowners in Gresham Park greater peace of mind and easier access control. A new door can also increase resale appeal. Buyers often appreciate updated exterior features that look attractive and require less immediate maintenance. Whether you plan to stay in your home or prepare it for sale, a professionally installed garage door is a practical investment.",
       benefits: [
-        "Local company with a strong reputation",
-        "Honest, upfront pricing with no hidden fees",
-        "Experienced, respectful installation team",
-        "Comprehensive warranties for peace of mind",
-        "Responsive customer support"
+        "Enhanced curb appeal",
+        "Increased property value",
+        "Better home security",
+        "Improved energy efficiency",
+        "Modern design options"
       ]
     },
     bullets: [
@@ -354,24 +360,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "How much value does a new garage door add to a Gresham Park home?",
-        a: "A new garage door consistently ranks among the top home improvement projects for return on investment. Atlanta-area homeowners typically recoup 90% or more of the cost at resale."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Gresham Park homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "What if my Gresham Park home has a one-car garage opening?",
-        a: "We install doors for all standard sizes, including single-car (8x7 or 9x7), double-car (16x7), and custom dimensions. Single-car installations are typically more affordable and faster to complete."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "Can I change the style of my garage door opening?",
-        a: "Yes. You can choose from doors with decorative windows, different panel configurations, and multiple color options to completely transform the look of your garage."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does installation take?",
-        a: "Most standard installations are completed within 4 to 6 hours. We'll provide a specific timeline during your free consultation."
+        q: "Do I need an insulated garage door?",
+        a: "Yes, especially if your garage is attached to your home. Insulated doors help regulate temperature, reduce noise, and are more dent-resistant. They're also more energy-efficient and can lower your utility bills."
       },
       {
-        q: "Do you offer warranties?",
-        a: "Yes. All our installations come with manufacturer warranties on parts and our workmanship guarantee for labor."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -381,63 +387,65 @@ export const locations = [
     fullName: "Panthersville, Georgia",
     title: "New Garage Door Installation Panthersville GA | Access Edge",
     description: "New garage door installation in Panthersville, GA. Local experts serving Panthersville area homes. Free quotes, quality brands. Call 470-666-4097.",
-    hero: "Panthersville is a welcoming community with a strong sense of local pride, and its homes reflect that character. Access Edge Garage Door is proud to serve Panthersville homeowners with professional new garage door installations that combine quality craftsmanship with honest pricing.",
-    intro: "Located near the intersection of I-285 and Candler Road in DeKalb County, Panthersville is a residential area that has grown steadily over the decades. The neighborhood features a diverse mix of home styles, from ranch homes to two-story traditional designs. For Panthersville homeowners considering a garage door upgrade, Access Edge Garage Door simplifies the process. We visit your home, measure your opening, discuss your style preferences and budget, and recommend the best options. Our installations are thorough — we replace all worn hardware, ensure proper weather sealing, and test every safety feature before we leave.",
+    hero: "New Garage Door Installation in Panthersville",
+    intro: "A new garage door can transform the look, safety, and functionality of your home. If your current door is outdated, damaged, noisy, or no longer matches your property's style, professional New Garage Door Installation in Panthersville from Accessedge Garage is a smart investment that delivers long-term value. The right garage door improves curb appeal, supports better energy efficiency, and provides reliable protection for your vehicles, tools, and stored belongings. Our garage door installation service is designed to make the process simple from start to finish. We help homeowners choose the right door style, material, insulation level, color, and opener compatibility based on their needs and budget. Whether you want a modern steel garage door, a classic carriage-style design, or a durable insulated option, expert installation ensures smooth operation and lasting performance. With local knowledge of homes in Panthersville, we provide dependable recommendations and professional results you can feel confident about.",
     expertInstallation: {
-      title: "Expert Garage Door Installation for Panthersville",
-      subtitle: "Professional Service from Start to Finish",
-      cta: "CALL NOW FOR A FREE ESTIMATE",
-      content: "A professionally installed garage door provides years of reliable service. Our team takes pride in delivering installations that are not only visually appealing but also mechanically sound. We pay attention to every detail, from track alignment to spring tension, ensuring your new door operates smoothly and safely.",
+      title: "Expert Garage Door Installation for Your Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Choosing professional New Garage Door Installation means your door is measured, fitted, balanced, and tested correctly. A garage door is one of the largest moving systems in your home, so proper installation is essential for safety and performance. The experienced installers at Accessedge Garage handle every step with attention to detail, from removing the old door to setting tracks, springs, panels, rollers, and hardware. We install garage doors for single-car garages, double-car garages, attached and detached garages, residential remodels and new construction, and custom garage door upgrades. A professionally installed garage door reduces strain on the opener, prevents uneven movement, and helps avoid premature repairs. Homeowners in Panthersville can count on a clean, efficient installation process and a finished result that looks great and works reliably.",
       benefits: [
-        "Detailed on-site consultation and measurement",
-        "Professional removal and disposal",
-        "Precision installation of all components",
-        "Thorough testing and adjustments",
-        "Complete cleanup and customer walkthrough"
+        "Single-car garages",
+        "Double-car garages",
+        "Attached and detached garages",
+        "Residential remodels and new construction",
+        "Custom garage door upgrades"
       ]
     },
     designOptions: {
-      title: "Garage Door Design Options for Panthersville",
-      content: "We offer a wide range of garage door styles, materials, and colors to complement any Panthersville home. Whether you prefer the classic look of raised-panel steel or the modern appeal of flush-panel designs, we have options to suit your taste and budget.",
+      title: "Garage Door Styles and Materials to Match Your Property",
+      content: "Your new garage door should complement your home's architecture while meeting your daily needs. We offer a range of styles and materials suitable for traditional, modern, and custom homes in Panthersville. From sleek contemporary panels to timeless raised-panel designs, the right door can dramatically improve your home's exterior appearance. Popular garage door options include steel garage doors for strength and low maintenance, insulated doors for energy efficiency and quieter operation, wood-look doors for classic charm without heavy upkeep, aluminum and glass doors for a modern design, and carriage-style doors for a warm, custom appearance. We help you compare durability, maintenance, cost, and design before you make a decision. Our goal is to install a garage door that looks beautiful, performs well, and fits your budget.",
       items: [
-        "Steel raised-panel and carriage-house doors",
-        "Wood and composite material options",
-        "Insulated models for energy efficiency",
-        "Decorative window inserts and hardware",
-        "Custom color matching available"
+        "Steel garage doors for strength and low maintenance",
+        "Insulated doors for energy efficiency and quieter operation",
+        "Wood-look doors for classic charm without heavy upkeep",
+        "Aluminum and glass doors for a modern design",
+        "Carriage-style doors for a warm, custom appearance"
       ]
     },
     whyReplace: {
-      title: "Signs You Need a New Garage Door",
-      content: "If your garage door is showing signs of wear or doesn't operate as smoothly as it once did, it may be time for a replacement. New garage doors offer improved safety, better insulation, and enhanced curb appeal.",
+      title: "Benefits of Installing a New Garage Door",
+      content: "A new garage door offers more than a fresh appearance. It can improve security, increase home value, and make daily access more convenient. If your current door has dents, rust, worn springs, cracked panels, or frequent operating issues, replacement may be more cost-effective than repeated repairs. To ensure you make the best choice for your home's layout and your family's needs, it's helpful to consider the pros and cons of single vs double garage doors before beginning your installation. This ensures your new setup from Accessedge Garage provides the perfect balance of style and accessibility.",
       reasons: [
-        "Visible rust, dents, or corrosion",
-        "Door is difficult to open or close",
-        "Excessive noise during operation",
-        "Drafts or poor weather sealing",
-        "Outdated appearance affecting curb appeal"
+        "Enhanced curb appeal",
+        "Better home security",
+        "Improved insulation and energy efficiency",
+        "Quieter and smoother operation",
+        "Increased property value",
+        "Reduced maintenance needs"
       ]
     },
     installationProcess: {
       title: "Our Installation Process",
-      content: "We follow a streamlined installation process designed to minimize disruption to your daily routine while ensuring the highest quality results.",
+      content: "We make the garage door installation process straightforward and stress-free. It begins with a consultation to understand your preferences, measure your garage opening, and recommend suitable options. Once you select your new door, we schedule installation at a convenient time and arrive prepared with the right tools and equipment.",
       steps: [
-        "Free on-site consultation and measurements",
-        "Expert door selection guidance",
-        "Safe removal of old door and hardware",
-        "Professional installation and calibration",
-        "Final testing and customer satisfaction walkthrough"
+        "Removing and disposing of the old garage door",
+        "Installing new tracks, panels, rollers, and hardware",
+        "Setting springs and balancing the door",
+        "Connecting and testing the garage door opener if needed",
+        "Performing a complete safety and operation check"
       ]
     },
     localBenefits: {
-      title: "Why Choose Access Edge in Panthersville",
-      content: "As a locally owned and operated business, we value our reputation in communities like Panthersville. Every installation is an opportunity to demonstrate our commitment to quality, honesty, and customer satisfaction.",
+      title: "Why Choose Us for New Garage Door Installation in Panthersville",
+      content: "When you choose a local garage door installation team, you get service that is responsive, knowledgeable, and focused on your community's needs. We understand the common home styles, weather conditions, and garage door preferences in Panthersville, allowing us to recommend products that provide lasting value.",
       benefits: [
-        "Local Atlanta company serving Panthersville",
-        "Honest advice and transparent pricing",
-        "Full-service installation from start to finish",
-        "Comprehensive warranties on parts and labor",
-        "Responsive customer support"
+        "Professional installation by trained technicians",
+        "High-quality garage door products",
+        "Honest recommendations and clear pricing",
+        "Timely scheduling and reliable communication",
+        "Careful cleanup after installation",
+        "Friendly service from start to finish"
       ]
     },
     bullets: [
@@ -448,24 +456,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "What is the most durable garage door material for Panthersville's climate?",
-        a: "Steel doors with a multilayer construction offer excellent durability against humidity, heat, and occasional storms. We recommend doors with a 24- or 25-gauge steel skin and polyurethane insulation."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Panthersville homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "How much notice do you need to schedule an installation in Panthersville?",
-        a: "We can typically schedule installations within a few days to a week. For select standard door models, we offer same-week installation."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "Do you offer garage doors with hurricane-rated windload reinforcement?",
-        a: "Yes. We can order doors with windload reinforcement that meets local building codes for high-wind events."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "Can I finance a new garage door?",
-        a: "Yes, we offer flexible payment options. Ask about our financing plans during your free consultation."
+        q: "Do I need to replace my garage door opener, too?",
+        a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both."
       },
       {
-        q: "What brands do you carry?",
-        a: "We offer doors from Clopay, Amarr, Wayne Dalton, and CHI — all leading manufacturers with strong warranty programs."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -475,63 +483,67 @@ export const locations = [
     fullName: "Glenwood Hills, Atlanta",
     title: "New Garage Door Installation Glenwood Hills Atlanta | Access Edge",
     description: "New garage door installation in Glenwood Hills, Atlanta. Quality doors, expert installation, fair prices. Serving DeKalb County. Call 470-666-4097.",
-    hero: "Glenwood Hills is one of those Atlanta neighborhoods where classic charm meets modern living — and your garage door should reflect that balance. Access Edge Garage Door offers professional installation services to Glenwood Hills homeowners, combining premium products with personalized service.",
-    intro: "Glenwood Hills, located on Atlanta's east side near Glenwood Avenue and the South River, is a neighborhood known for its spacious lots, mature trees, and mix of mid-century and contemporary homes. Many homeowners here are invested in maintaining and improving their properties, and a new garage door is one of the most effective upgrades available. Access Edge Garage Door has served numerous families in the Glenwood Hills area, helping them select doors that enhance their home's architectural character while improving energy efficiency and security.",
+    hero: "New Garage Door Installation in Glenwood Hills",
+    intro: "A new garage door does more than improve curb appeal — it adds security, convenience, energy efficiency, and long-term value to your home. If your current door is outdated, damaged, noisy, or no longer fits the look of your property, a professional New Garage Door Installation in Glenwood Hills from Accessedge Garage is a smart investment. Our garage door installation services at Accessedge Garage are designed to help homeowners choose the right door for their style, budget, and daily needs. Whether you want a modern insulated garage door, a traditional raised-panel design, a carriage-style door, or a custom option, expert installation ensures smooth performance and lasting durability. From helping you compare materials and finishes to removing the old door and installing the new system safely, every step is handled with precision. Homeowners in Glenwood Hills can count on reliable workmanship from Accessedge Garage, quality products, and a clean installation process that delivers a garage door built to look great and operate beautifully for years.",
     expertInstallation: {
-      title: "Premium Garage Door Installation for Glenwood Hills",
-      subtitle: "Expert Service for Atlanta's Finest Neighborhoods",
-      cta: "CALL NOW FOR EXPERT SERVICE",
-      content: "Glenwood Hills homes deserve garage doors that match their quality and character. Our installation team brings decades of combined experience and a commitment to excellence that sets us apart. We handle every aspect of the installation with precision and care, ensuring your new door performs flawlessly for years to come.",
+      title: "Expert Garage Door Installation for Every Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Choosing the right garage door can transform the appearance and function of your home. A professionally installed door should complement your exterior, operate safely, and withstand daily use. With expert New Garage Door Installation from Accessedge Garage, you get more than a new door – you get a complete system installed for dependable performance. We install a wide range of garage door styles, including traditional raised-panel garage doors, modern flush-panel designs, carriage house garage doors, insulated garage doors, and custom garage door options. Every installation is completed with attention to balance, alignment, hardware, tracks, and opener compatibility. Proper installation helps reduce noise, prevent premature wear, and improve overall safety.",
       benefits: [
-        "Experienced installation professionals",
-        "Premium hardware and materials",
-        "Meticulous attention to detail",
-        "Comprehensive safety testing",
-        "Satisfaction guaranteed on every installation"
+        "Traditional raised-panel garage doors",
+        "Modern flush-panel designs",
+        "Carriage house garage doors",
+        "Insulated garage doors",
+        "Custom garage door options"
       ]
     },
     designOptions: {
-      title: "Garage Door Styles for Glenwood Hills Homes",
-      content: "Glenwood Hills features a beautiful mix of architectural styles, and we offer garage doors to complement each one. From classic mid-century designs to contemporary aesthetics, our selection ensures you'll find the perfect match.",
+      title: "Benefits of Installing a New Garage Door",
+      content: "A new garage door offers immediate and long-term benefits for your home. If your existing door is dented, outdated, difficult to open, or frequently needs repairs, replacement may be the most cost-effective solution. New garage doors are built with better materials, improved insulation, and enhanced safety features. For homeowners in Glenwood Hills, a new garage door installation is especially valuable when preparing to sell a home or upgrading an exterior renovation. A new door creates a strong first impression while improving everyday convenience.",
       items: [
-        "Classic raised-panel and carriage-house styles",
-        "Contemporary flush-panel designs",
-        "Insulated steel and wood composite options",
-        "Decorative hardware and window inserts",
-        "Custom colors and premium finishes"
+        "Improved home curb appeal",
+        "Better security for your garage and home",
+        "Increased energy efficiency with insulated options",
+        "Quieter and smoother operation",
+        "Higher property value",
+        "Reduced repair costs over time"
       ]
     },
     whyReplace: {
-      title: "Why Upgrade Your Glenwood Hills Garage Door?",
-      content: "An outdated garage door can detract from your home's beauty and functionality. Modern garage doors offer improved insulation, quieter operation, better security features, and enhanced curb appeal that can transform the look of your home.",
+      title: "Garage Door Styles, Materials, and Options",
+      content: "Garage doors are available in many materials and designs, making it easy to find an option that fits your home's architecture. Steel garage doors are popular for durability and low maintenance, while wood doors provide a warm, classic appearance. Aluminum and glass doors offer a sleek, modern look for contemporary homes. You can also choose windows, decorative hardware, custom colors, panel designs, and smart opener compatibility. During the selection process, the goal is to match your door to your home's design while meeting your practical needs for security, insulation, and daily use.",
       reasons: [
-        "Improved energy efficiency and comfort",
-        "Enhanced home security and safety",
-        "Quieter operation with modern technology",
-        "Increased property value and curb appeal",
-        "Reduced maintenance with durable materials"
+        "Steel for strength and affordability",
+        "Wood for natural beauty and character",
+        "Aluminum for lightweight performance",
+        "Composite materials for durability and style",
+        "Insulated doors for temperature control"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We take a methodical approach to every installation, ensuring consistent, high-quality results. Our process is designed to be efficient, clean, and minimally disruptive to your daily routine.",
+      title: "What to Expect During Installation",
+      content: "Professional garage door installation is a detailed process that requires the right tools, training, and safety knowledge. Garage doors are heavy, and components such as springs and cables are under high tension. That is why installation should always be handled by experienced technicians. Most standard installations can be completed in one day, depending on the door style and project requirements. After installation, the system is tested to ensure smooth operation, proper alignment, and reliable safety features.",
       steps: [
-        "Thorough consultation and precise measurements",
-        "Expert guidance on door selection",
-        "Safe removal and proper disposal of old door",
-        "Professional installation with premium materials",
-        "Detailed walkthrough and maintenance instructions"
+        "Removal of the existing garage door",
+        "Inspection of the opening and framing",
+        "Installation of new tracks and hardware",
+        "Placement and balancing of door panels",
+        "Spring, cable, and roller setup",
+        "Garage door opener connection if needed",
+        "Final safety and performance testing"
       ]
     },
     localBenefits: {
-      title: "Why Glenwood Hills Homeowners Trust Us",
-      content: "Our reputation in Glenwood Hills is built on years of satisfied customers and quality installations. We understand the unique characteristics of homes in this neighborhood and provide tailored recommendations that enhance your property.",
+      title: "Why Homeowners in Glenwood Hills Choose Professional Installation",
+      content: "Professional installation from Accessedge Garage helps protect your investment and ensures your new garage door performs the way it should. Even a high-quality garage door can develop problems if it is not installed correctly. Poor alignment, incorrect spring tension, or improper track placement can lead to noisy operation, safety concerns, and premature damage. Whether you are deciding between single vs double garage doors for your home, Accessedge Garage ensures every component is precisely fitted. Our expert team focuses on accurate measurements and rigorous testing so that your new system operates safely and smoothly from the very first day.",
       benefits: [
-        "Deep knowledge of Glenwood Hills homes",
-        "Personalized recommendations for your property",
-        "Clean, professional installation team",
-        "Strong warranties and follow-up support",
-        "Competitive pricing with transparent quotes"
+        "Safe handling of heavy door components",
+        "Correct installation of springs, tracks, and hardware",
+        "Better long-term performance",
+        "Warranty protection on eligible products",
+        "Expert guidance on door selection",
+        "Clean removal of old materials"
       ]
     },
     bullets: [
@@ -542,24 +554,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "I have an older Glenwood Hills home with a low-clearance garage ceiling. Can you still install a new door?",
-        a: "Yes. We specialize in low-clearance installations using vertical-lift and low-headroom track configurations that work with tight ceiling spaces common in older Atlanta homes."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Glenwood Hills homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Should I replace my garage door opener at the same time as my door?",
-        a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "What maintenance will my new garage door need?",
-        a: "Minimal. Lubricate moving parts twice a year, keep the tracks clean, and test the auto-reverse safety feature monthly. We provide a maintenance guide with every installation."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long will my new garage door last?",
-        a: "With proper maintenance, a quality steel or composite garage door can last 20 to 30 years. Springs and openers may need service during that time."
+        q: "Do I need an insulated garage door?",
+        a: "Yes, especially if your garage is attached to your home. Insulated doors help regulate temperature, reduce noise, and are more dent-resistant. They're also more energy-efficient and can lower your utility bills."
       },
       {
-        q: "Do you offer design consultations?",
-        a: "Yes, our free on-site consultations include design guidance to help you choose colors, styles, and features that complement your home."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -569,63 +581,64 @@ export const locations = [
     fullName: "the Bouldercrest Area, Atlanta",
     title: "New Garage Door Installation Bouldercrest Atlanta | Access Edge",
     description: "New garage door installation in the Bouldercrest area of Atlanta. Local service, premium brands, same-day options. Call 470-666-4097.",
-    hero: "Bouldercrest is a dynamic Atlanta community where homeowners value quality and reliability. Access Edge Garage Door delivers both with professional new garage door installations tailored to your home's style and your family's needs.",
-    intro: "The Bouldercrest area, running along Bouldercrest Road in southeast DeKalb County, is home to a diverse range of properties — from established family homes to newer developments. For residents here, a garage door is more than just a functional entry point; it is a defining element of the home's exterior. Access Edge Garage Door brings years of experience serving Bouldercrest-area homeowners. We know the local architecture, the common garage configurations, and the styles that resonate with this community.",
+    hero: "New Garage Door Installation in Bouldercrest Area",
+    intro: "A new garage door can instantly improve your home's curb appeal, security, energy efficiency, and everyday convenience. If your current door is outdated, damaged, noisy, or no longer operating safely, professional New Garage Door Installation in the Bouldercrest Area is a smart investment that adds both function and value to your property. Our installation process is designed to be simple, efficient, and tailored to your home. From helping you choose the right style and material to ensuring a precise, secure fit, we make sure your new garage door performs smoothly from day one. Whether you want a modern steel door, a classic carriage-style design, an insulated garage door, or a custom option that matches your home's architecture, we provide expert guidance every step of the way. Homeowners in Bouldercrest Area trust professional installation because it ensures proper balance, safe operation, and long-lasting performance. With the right garage door, your home can look better, feel safer, and operate more efficiently all year round.",
     expertInstallation: {
-      title: "Expert Garage Door Installation in Bouldercrest",
-      subtitle: "Quality and Reliability You Can Count On",
-      cta: "CALL NOW FOR A FREE QUOTE",
-      content: "A garage door installation is an investment in your home's comfort, security, and value. Our team ensures every installation is performed to the highest standards, using premium materials and proven techniques. We take the time to get every detail right, from the initial measurements to the final adjustments.",
+      title: "Choose the Right Garage Door for Your Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Selecting the right garage door is about more than appearance. Your new door should complement your home's exterior, fit your lifestyle, and provide dependable performance for years to come. We help homeowners in the Bouldercrest Area compare options based on durability, insulation, maintenance needs, and budget. Popular garage door options include steel garage doors for strength and low maintenance, insulated doors for improved energy efficiency, carriage-style doors for classic curb appeal, modern glass or aluminum doors for a sleek look, and custom designs to match unique home styles.",
       benefits: [
-        "Thorough pre-installation inspection",
-        "Professional removal of existing door",
-        "Precision installation with quality hardware",
-        "Complete safety system verification",
-        "Post-installation support and guidance"
+        "Steel garage doors for strength and low maintenance",
+        "Insulated doors for improved energy efficiency",
+        "Carriage-style doors for classic curb appeal",
+        "Modern glass or aluminum doors for a sleek look",
+        "Custom designs to match unique home styles"
       ]
     },
     designOptions: {
-      title: "Garage Door Design Options for Bouldercrest",
-      content: "Your garage door should enhance your home's architectural style while providing reliable performance. We offer a comprehensive selection of designs, materials, and colors to suit every Bouldercrest home.",
+      title: "Professional Installation for Safe, Reliable Operation",
+      content: "Garage door installation requires experience, proper tools, and attention to detail. Because garage doors are heavy and rely on tightly balanced springs, tracks, rollers, and opener systems, professional installation is essential for safe and reliable operation. Our New Garage Door Installation service includes careful measurements, removal of the old door when needed, precise track alignment, panel installation, spring setup, hardware inspection, and opener compatibility checks. Every part must work together smoothly to prevent premature wear, noise, or safety issues.",
       items: [
-        "Steel raised-panel and flush-panel doors",
-        "Carriage-house and traditional styles",
-        "Insulated and non-insulated options",
-        "Decorative glass and window inserts",
-        "Custom colors and premium finishes"
+        "Proper door balance and alignment",
+        "Smooth opening and closing",
+        "Reduced strain on your garage door opener",
+        "Safer long-term performance",
+        "Manufacturer-compliant installation"
       ]
     },
     whyReplace: {
-      title: "Is Your Garage Door Ready for an Upgrade?",
-      content: "If your garage door is outdated, damaged, or no longer functioning properly, replacement is a smart investment. Newer doors offer superior insulation, enhanced security features, and modern designs that can transform your home's appearance.",
+      title: "Benefits of Installing a New Garage Door",
+      content: "A new garage door offers immediate and long-term benefits for your home. It can dramatically update your exterior, improve security, and make your garage more comfortable and efficient. If your current door is dented, warped, noisy, or difficult to open, replacement may be more cost-effective than ongoing repairs. Many homeowners choose New Garage Door Installation to improve home value and curb appeal, garage security and protection, energy efficiency with insulated materials, daily convenience and quieter operation, and safety for family members and vehicles. Modern garage doors are built with better materials, stronger hardware, and improved design options. Whether you use your garage for parking, storage, hobbies, or as an entry point to your home, a new door can make a noticeable difference.",
       reasons: [
-        "Door is difficult to operate or unbalanced",
-        "Visible rust, dents, or panel damage",
-        "High energy costs due to poor insulation",
-        "Outdated safety features",
-        "Desire to improve curb appeal"
+        "Home value and curb appeal",
+        "Garage security and protection",
+        "Energy efficiency with insulated materials",
+        "Daily convenience and quieter operation",
+        "Safety for family members and vehicles"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We've refined our installation process to deliver consistent, high-quality results efficiently. From consultation to completion, we keep you informed and involved every step of the way.",
+      title: "Materials, Styles, and Custom Options",
+      content: "Every home in the Bouldercrest Area has its own style, and your garage door should feel like a natural part of your exterior design. We offer a range of materials, finishes, colors, window layouts, and decorative hardware options to help you create the perfect look. Steel remains one of the most popular choices because it is durable, affordable, and available in many designs. Wood doors offer timeless beauty, while aluminum and glass doors provide a modern appearance. Insulated doors are ideal for attached garages or homeowners who want better temperature control.",
       steps: [
-        "Complimentary on-site consultation",
-        "Accurate measurements and product recommendations",
-        "Safe removal and eco-friendly disposal",
-        "Professional installation with attention to detail",
-        "Final testing and customer satisfaction check"
+        "Panel designs",
+        "Window inserts",
+        "Decorative handles and hinges",
+        "Custom colors and finishes",
+        "High-lift or specialty track systems"
       ]
     },
     localBenefits: {
-      title: "Why Bouldercrest Chooses Access Edge",
-      content: "We have earned the trust of the Bouldercrest community through years of reliable service and quality installations. Our commitment to customer satisfaction and transparent business practices sets us apart.",
+      title: "What to Expect During Your Garage Door Installation",
+      content: "We make the installation process straightforward from start to finish. First, we review your goals, take accurate measurements, and recommend garage door options that fit your home and budget. Once you select your door, we schedule a convenient installation appointment. On installation day, the old garage door is removed if necessary, the new door system is assembled, and all tracks, rollers, springs, cables, and hardware are installed and tested. If you have an automatic opener, we check compatibility and ensure the door operates properly with the system. Before the job is complete, we test balance, safety features, and overall performance. We also review basic maintenance tips so you know how to keep your new garage door in excellent condition.",
       benefits: [
-        "Trusted local provider in Bouldercrest",
-        "Free, no-obligation consultations",
-        "Experienced and professional installation team",
-        "Comprehensive warranties on all work",
-        "Competitive pricing with clear quotes"
+        "Review your goals and take accurate measurements",
+        "Recommend garage door options for your home and budget",
+        "Remove old garage door and assemble new system",
+        "Install and test all tracks, rollers, springs, cables, and hardware",
+        "Check opener compatibility and operation",
+        "Test balance, safety features, and overall performance"
       ]
     },
     bullets: [
@@ -636,24 +649,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "What brands do you carry for new garage doors in the Bouldercrest area?",
-        a: "We offer doors from Clopay, Amarr, Wayne Dalton, and CHI — all leading manufacturers with strong warranty programs and wide style selections."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Bouldercrest Area homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Can I see samples of door materials and colors before making a decision?",
-        a: "Yes. During your free consultation, we bring color swatches, material samples, and photo galleries so you can visualize how different doors will look on your home."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "How do I know if I need a double-car or single-car door?",
-        a: "We measure your existing opening during the consultation. Most Bouldercrest homes have either a single 9x7 opening or a double 16x7 opening."
+        q: "What is the best material for a new garage door?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does installation typically take?",
-        a: "Most installations are completed in 4 to 6 hours. We'll provide a specific timeline during your free consultation."
+        q: "Do I need an insulated garage door?",
+        a: "Yes, especially if your garage is attached to your home. Insulated doors help regulate temperature, reduce noise, and are more dent-resistant. They're also more energy-efficient and can lower your utility bills."
       },
       {
-        q: "Do you offer smart openers?",
-        a: "Yes, we install belt-drive and chain-drive openers with smart home compatibility, including WiFi connectivity and app control."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -663,63 +676,64 @@ export const locations = [
     fullName: "Candler-McAfee, Atlanta",
     title: "New Garage Door Installation Candler-McAfee | Access Edge",
     description: "New garage door installation in Candler-McAfee. Trusted local team, quality products, same-day service. Free estimates. Call 470-666-4097.",
-    hero: "Candler-McAfee is a community built on neighborly values, where homeowners care about their properties and the people they share them with. Access Edge Garage Door shares those values, offering professional new door installations that combine quality, affordability, and personal service.",
-    intro: "Situated in southeast DeKalb County near the intersection of Candler Road and McAfee Road, the Candler-McAfee area features a mix of established neighborhoods with tree-lined streets and well-maintained homes. Many of these homes were built with attached garages that have become essential to daily life — but the original garage doors are often outdated, inefficient, or showing their age. Access Edge Garage Door has helped numerous Candler-McAfee homeowners replace old doors with new, energy-efficient models that enhance curb appeal and property value.",
+    hero: "New Garage Door Installation in Candler-McAfee",
+    intro: "A new garage door can completely transform the look, comfort, and security of your home. If your current door is outdated, damaged, noisy, or no longer operating safely, professional new garage door installation in Candler-McAfee from Accessedge Garage is a smart investment that adds both function and curb appeal. Today's garage doors come in a wide range of styles, materials, colors, and insulation options, making it easier than ever to choose a door that fits your home and your budget. Whether you are replacing an old garage door or installing one for a newly built garage, working with experienced installers ensures the job is completed safely and correctly. Proper installation helps prevent future issues with balance, alignment, opener performance, and weather protection. From traditional raised-panel doors to modern glass and steel designs, a professionally installed garage door can improve daily convenience while enhancing your home's value in Candler-McAfee.",
     expertInstallation: {
-      title: "Professional Garage Door Installation in Candler-McAfee",
-      subtitle: "Quality Craftsmanship for Your Home",
-      cta: "CALL NOW FOR EXPERT INSTALLATION",
-      content: "A properly installed garage door provides safety, security, and peace of mind. Our experienced technicians take pride in their work, ensuring every installation meets our exacting standards. From precise track alignment to proper spring tension, we handle every detail with care.",
+      title: "Upgrade Your Home with a New Garage Door",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Your garage door is one of the largest and most visible features of your home's exterior. A worn, faded, or damaged door can make the entire property look older, while a new garage door creates an immediate improvement in curb appeal. With professional New Garage Door Installation, homeowners in Candler-McAfee can choose an Accessedge Garage design that complements their home's architecture and personal style. A new garage door can help improve exterior appearance and home value, daily convenience and ease of access, safety and security, energy efficiency and insulation, and noise reduction during operation. Whether you prefer a classic carriage-house look or a sleek contemporary design, the right garage door can make your home stand out for all the right reasons.",
       benefits: [
-        "Skilled technicians with years of experience",
-        "Premium materials and hardware",
-        "Thorough safety testing and calibration",
-        "Clean, respectful work environment",
-        "Satisfaction guaranteed on every job"
+        "Exterior appearance and home value",
+        "Daily convenience and ease of access",
+        "Safety and security",
+        "Energy efficiency and insulation",
+        "Noise reduction during operation"
       ]
     },
     designOptions: {
-      title: "Garage Door Design Options for Candler-McAfee",
-      content: "We offer a wide selection of garage door styles to complement the diverse architecture found in Candler-McAfee. Whether your home is traditional, contemporary, or somewhere in between, we have the perfect door for you.",
+      title: "Garage Door Styles, Materials, and Options",
+      content: "Choosing the right garage door starts with understanding your options. Homeowners can select from durable steel, low-maintenance aluminum, natural wood, composite materials, or modern glass-panel designs. Each material offers different benefits depending on your goals for appearance, durability, maintenance, and budget. You can also customize your new garage door with decorative hardware, window inserts, color finishes, and smart opener compatibility. A professional installer can help you compare options and recommend the best door for your home's structure, climate needs, and design preferences in Candler-McAfee.",
       items: [
-        "Traditional raised-panel steel doors",
-        "Carriage-house and barn-style designs",
-        "Contemporary flush-panel options",
-        "Insulated and energy-efficient models",
-        "Custom colors and window configurations"
+        "Traditional raised-panel doors",
+        "Carriage-house garage doors",
+        "Contemporary flush-panel doors",
+        "Full-view glass garage doors",
+        "Insulated garage doors for added comfort"
       ]
     },
     whyReplace: {
-      title: "When to Consider a New Garage Door",
-      content: "If your garage door is showing signs of age or wear, replacement can improve your home's appearance, energy efficiency, and security. Modern garage doors offer significant advantages over older models.",
+      title: "Professional Installation for Safe, Reliable Performance",
+      content: "Garage door installation is not a simple DIY project. Garage doors are heavy, and the spring systems are under high tension, making proper installation essential for safety. Professional installers have the tools, training, and experience needed to install your new door correctly and ensure every component works as intended. Before starting, it is also helpful to evaluate whether a full installation is necessary by reviewing a repair vs replace garage door guide to understand your door's current lifespan and condition.",
       reasons: [
-        "Door is over 15-20 years old",
-        "Frequent repairs needed",
-        "Poor insulation and energy loss",
-        "Outdated appearance",
-        "Safety concerns with older mechanisms"
+        "Removal of the old garage door, if needed",
+        "Installation of tracks, panels, rollers, and hardware",
+        "Spring system setup and balancing",
+        "Opener connection and testing",
+        "Final safety inspection and operation check"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We follow a proven, step-by-step process to ensure every installation is completed to the highest standards. Our team works efficiently while maintaining quality and attention to detail.",
+      title: "Energy Efficiency, Security, and Long-Term Value",
+      content: "A new garage door does more than improve appearance; it can also help protect your home and improve comfort. Insulated garage doors from Accessedge Garage are especially beneficial for attached garages, workshops, storage spaces, or homes where rooms are located above or near the garage. Better insulation can help reduce heat transfer and make the garage more comfortable throughout the year. Modern garage doors also offer stronger security features, including durable materials, reinforced panels, upgraded locking systems, and compatibility with smart garage door openers. These features provide added peace of mind and convenience for busy households. Investing in a quality garage door can also increase home resale appeal. Buyers often notice exterior upgrades first, and a new, well-installed door from Accessedge Garage is a practical improvement that adds lasting value in Candler-McAfee.",
       steps: [
-        "Free consultation and accurate measurements",
-        "Expert guidance on door selection",
-        "Safe removal of existing door and hardware",
-        "Precision installation with quality materials",
-        "Final testing and customer walkthrough"
+        "Improved comfort with better insulation",
+        "Stronger security features",
+        "Durable materials and reinforced panels",
+        "Upgraded locking systems",
+        "Smart garage door opener compatibility"
       ]
     },
     localBenefits: {
-      title: "Why Candler-McAfee Homeowners Choose Us",
-      content: "As a local company with deep roots in the Atlanta community, we understand the importance of quality workmanship and honest service. Our reputation in Candler-McAfee is built on satisfied customers and lasting relationships.",
+      title: "What to Expect During Your Garage Door Installation",
+      content: "When you schedule a new garage door installation in Candler-McAfee, the process typically begins with a consultation and measurement. Accurate measurements help ensure your new door fits properly and operates smoothly. You can then choose your preferred style, material, insulation level, color, and optional features. On installation day, technicians will prepare the work area, remove the existing door if necessary, and install the new door system. After installation, they will test the door balance, opener function, safety sensors, and overall performance. Most standard installations can be completed in a single day, depending on the door type and project requirements. Before leaving, your installer should explain basic operation and maintenance tips so you feel confident using your new garage door.",
       benefits: [
-        "Locally owned and community-focused",
-        "Transparent pricing and clear communication",
-        "Efficient, minimally disruptive installations",
-        "Quality materials and workmanship",
-        "Comprehensive warranties for peace of mind"
+        "Consultation and accurate measurements",
+        "Choose preferred style, material, insulation level, color",
+        "Prepare work area and remove existing door",
+        "Install new door system",
+        "Test door balance, opener function, safety sensors",
+        "Explain basic operation and maintenance tips"
       ]
     },
     bullets: [
@@ -730,24 +744,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "How do I choose between a steel, wood, or composite garage door?",
-        a: "Steel is the most durable and low-maintenance. Wood offers a high-end look but requires regular maintenance. Composite (wood grain on steel) gives you the best of both worlds."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Candler-McAfee homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Do you offer garage doors with windows or decorative glass?",
-        a: "Yes. Many of our door models offer optional window inserts in various shapes and patterns, including square, rectangular, and arched designs with frosted or clear glass."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "What is the warranty on a new garage door installation in Candler-McAfee?",
-        a: "Warranties vary by manufacturer but typically range from 10 years to lifetime on panels and hardware. Our workmanship is guaranteed for the duration of the parts warranty."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does installation take?",
-        a: "Most standard installations are completed in 4 to 6 hours. We provide a specific timeline during your free consultation."
+        q: "Do I need to replace my garage door opener, too?",
+        a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both."
       },
       {
-        q: "Do you offer financing options?",
-        a: "Yes, we offer flexible payment options. Ask about our financing plans during your free consultation."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -757,63 +771,63 @@ export const locations = [
     fullName: "Belvedere Park, Georgia",
     title: "New Garage Door Installation Belvedere Park GA | Access Edge",
     description: "New garage door installation in Belvedere Park, GA. Expert service, top brands, fair prices. Free on-site estimates. Call 470-666-4097.",
-    hero: "Belvedere Park is a community where home improvement matters, and a new garage door is one of the smartest investments you can make. Access Edge Garage Door serves Belvedere Park homeowners with professional installations that add value, comfort, and style to your home.",
-    intro: "Located just east of Atlanta in DeKalb County, Belvedere Park is a residential area with a convenient location near I-285 and I-20. The neighborhood features a variety of home styles, from post-war ranches to more contemporary designs. For Belvedere Park residents, a garage door is a significant part of the home's exterior — it is often the largest moving object on the property and one of the first things people notice. Access Edge Garage Door helps homeowners in this area select doors that complement their home's architecture while delivering modern benefits like improved insulation, quieter operation, and enhanced security.",
+    hero: "Professional New Garage Door Installation in Belvedere Park",
+    intro: "A new garage door can transform the look, security, and daily convenience of your home. If your current door is outdated, damaged, noisy, or no longer operating smoothly, professional New Garage Door Installation in Belvedere Park from Accessedge Garage is a smart investment that delivers both curb appeal and long-term performance. Our installation services at Accessedge Garage are designed to help homeowners choose the right garage door for their property, lifestyle, and budget. From modern steel doors to classic carriage-style designs, we install high-quality doors that improve energy efficiency, enhance safety, and complement your home's exterior. Whether you are replacing an old garage door or completing a new construction project, our team provides reliable guidance from start to finish. We handle measurements, product recommendations, removal of the old door, precise installation, and final testing. With expert workmanship and attention to detail, your new garage door will look great and operate smoothly for years to come.",
     expertInstallation: {
-      title: "Expert Garage Door Installation for Belvedere Park",
-      subtitle: "Professional Service, Quality Results",
-      cta: "CALL NOW FOR A FREE ESTIMATE",
-      content: "Our installation team brings years of experience and a dedication to quality that Belvedere Park homeowners appreciate. We take pride in our work and ensure every installation is completed to the highest standards, with attention to every detail.",
+      title: "Choose the Right Garage Door for Your Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Selecting a new garage door is about more than appearance. The right door should match your home's style, withstand local weather conditions in Belvedere Park, and provide dependable daily operation. To help you navigate these choices, we offer a guide on how to choose the right garage door, where you can compare materials, colors, insulation options, window designs, and hardware so you can make a confident choice for your home. Our team makes the selection process simple by explaining the benefits of each option and recommending products that fit your needs.",
       benefits: [
-        "Experienced and certified technicians",
-        "Premium quality materials and hardware",
-        "Thorough safety system testing",
-        "Clean and respectful work practices",
-        "Complete customer satisfaction guaranteed"
+        "Steel garage doors for durability and low maintenance",
+        "Insulated doors for improved comfort and energy savings",
+        "Wood-look doors for classic curb appeal",
+        "Modern glass and aluminum doors for contemporary homes",
+        "Carriage-style doors for a timeless appearance"
       ]
     },
     designOptions: {
-      title: "Garage Door Design Options for Belvedere Park",
-      content: "We offer an extensive selection of garage door styles, materials, and colors to complement any Belvedere Park home. Our team provides expert guidance to help you choose the perfect door for your property.",
+      title: "Expert Garage Door Installation From Start to Finish",
+      content: "Proper installation is essential for safety, performance, and the lifespan of your garage door. Even the best door can develop problems if it is not installed correctly. The experienced technicians at Accessedge Garage follow a detailed installation process to ensure every component is aligned, balanced, and securely fitted. We take the time to complete the job carefully and cleanly. Before we leave, we make sure your new door opens and closes smoothly and that you understand how to operate and maintain it.",
       items: [
-        "Classic raised-panel steel doors",
-        "Carriage-house and traditional styles",
-        "Modern flush-panel designs",
-        "Insulated and energy-efficient models",
-        "Custom colors and decorative options"
+        "Accurate measurements before ordering",
+        "Safe removal of the existing garage door",
+        "Installation of tracks, panels, springs, and hardware",
+        "Garage door opener connection when needed",
+        "Final balance, safety, and operation testing"
       ]
     },
     whyReplace: {
-      title: "Benefits of a New Garage Door",
-      content: "A new garage door offers numerous benefits beyond improved appearance. Modern doors provide better insulation, enhanced security, quieter operation, and increased home value.",
+      title: "Benefits of Installing a New Garage Door",
+      content: "A new garage door offers immediate and long-term value for your home. It is one of the most noticeable exterior upgrades and can significantly improve curb appeal. Beyond looks, a professionally installed door can also improve security, reduce noise, and help regulate temperatures inside your garage. For homeowners in Belvedere Park, replacing an old garage door can be especially beneficial if the existing door is dented, warped, rusted, or unreliable. A new installation gives you peace of mind and dependable access every day.",
       reasons: [
-        "Enhanced curb appeal and home value",
-        "Improved energy efficiency",
-        "Better security features",
-        "Quieter, smoother operation",
-        "Reduced maintenance requirements"
+        "Better home security with stronger materials and hardware",
+        "Quieter operation with modern rollers and tracks",
+        "Improved energy efficiency with insulated options",
+        "Increased property value and visual appeal",
+        "Fewer repair issues compared to an aging door"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We follow a comprehensive installation process that ensures quality results and customer satisfaction. From initial consultation to final walkthrough, we prioritize communication and attention to detail.",
+      title: "Garage Door Materials and Style Options",
+      content: "Every home has a unique look, and your garage door should complement it. Accessedge Garage offers a wide range of materials and styles to suit traditional, modern, farmhouse, and custom home designs. Steel remains one of the most popular choices because it is strong, affordable, and available in many finishes. Insulated steel doors are ideal for homeowners who use their garage as a workspace or attached entry point, which is why we specialize in professional new garage door installation to help you find the perfect fit. Our team can help you find a door that fits your taste while also meeting practical needs for durability and performance in Belvedere Park.",
       steps: [
-        "Free on-site consultation and measurements",
-        "Expert door selection assistance",
-        "Professional removal of old door",
-        "Precision installation and calibration",
-        "Final inspection and customer approval"
+        "Wood doors for natural beauty and character",
+        "Faux wood finishes for style with less upkeep",
+        "Aluminum doors for a sleek, lightweight design",
+        "Glass panel doors for modern architecture",
+        "Custom colors, windows, and decorative hardware"
       ]
     },
     localBenefits: {
-      title: "Why Belvedere Park Homeowners Trust Us",
-      content: "Our reputation in Belvedere Park is built on consistently delivering quality installations and exceptional customer service. We are committed to earning your trust through honest, reliable service.",
+      title: "Why Hire Professionals for New Garage Door Installation?",
+      content: "Garage doors are heavy, complex systems that rely on springs, cables, tracks, rollers, and openers working together safely. Attempting to install a garage door without proper tools or experience can be dangerous and may lead to costly mistakes. Professional installation protects your investment and ensures the door operates correctly from day one. Our goal is to provide a smooth, stress-free installation experience. From the first consultation to the final inspection, we focus on quality workmanship and reliable service.",
       benefits: [
-        "Proven track record of satisfied customers",
-        "No-pressure, educational approach",
-        "Professional and punctual installation team",
-        "Strong warranties on parts and labor",
-        "Competitive pricing with transparent quotes"
+        "Safe handling of heavy door panels and tensioned springs",
+        "Correct alignment for smooth operation",
+        "Proper opener setup and safety sensor testing",
+        "Reduced risk of premature wear or damage",
+        "Warranty protection on qualifying products and labor"
       ]
     },
     bullets: [
@@ -824,24 +838,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "Are insulated garage doors worth the extra cost in Belvedere Park?",
-        a: "Yes, especially if your garage is attached to your home. Insulated doors help regulate temperature, reduce noise, and make the door itself stronger and more dent-resistant."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Belvedere Park homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Can I install a new garage door myself to save money?",
-        a: "We strongly recommend professional installation. Garage doors are heavy and under high spring tension. Improper installation can lead to injury and voided warranties."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "Do you offer commercial-grade doors for residential properties?",
-        a: "We offer heavy-duty residential doors with reinforced construction that provide commercial-grade durability while maintaining a residential aesthetic."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does installation typically take?",
-        a: "Most installations are completed in 4 to 6 hours. We'll provide a specific timeline during your free consultation."
+        q: "Do I need to replace my garage door opener, too?",
+        a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both."
       },
       {
-        q: "What is your service area?",
-        a: "We serve Belvedere Park and all surrounding Atlanta communities. Call us to check if we serve your specific area."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -851,93 +865,15 @@ export const locations = [
     fullName: "Flat Shoals, Atlanta",
     title: "New Garage Door Installation Flat Shoals Atlanta | Access Edge",
     description: "New garage door installation on Flat Shoals in Atlanta. Professional service, quality brands, same-day availability. Call 470-666-4097.",
-    hero: "The Flat Shoals corridor is home to a vibrant community of Atlanta homeowners who appreciate quality and value. Access Edge Garage Door brings both to every installation, helping you find and install the perfect garage door for your home.",
-    intro: "Flat Shoals Road runs through the heart of southeast Atlanta and DeKalb County, connecting residential neighborhoods with local businesses and community spaces. Homes along the Flat Shoals corridor range from classic Atlanta ranches to updated modern designs, each with its own character. For homeowners here, upgrading to a new garage door is an opportunity to improve daily convenience, energy efficiency, and home value in one project. Access Edge Garage Door has extensive experience serving the Flat Shoals area.",
-    expertInstallation: {
-      title: "Professional Garage Door Installation on Flat Shoals",
-      subtitle: "Quality Service for Your Home",
-      cta: "CALL NOW FOR IMMEDIATE SERVICE",
-      content: "Your garage door is a complex mechanical system that requires expert installation for safe and reliable operation. Our team brings the knowledge, experience, and tools needed to ensure your new door performs perfectly from day one.",
-      benefits: [
-        "Expert installation by trained professionals",
-        "Quality materials and premium hardware",
-        "Comprehensive safety testing",
-        "Clean and efficient work process",
-        "Post-installation support and guidance"
-      ]
-    },
-    designOptions: {
-      title: "Garage Door Styles for Flat Shoals Homes",
-      content: "We offer a diverse selection of garage door styles to complement the varied architecture along the Flat Shoals corridor. From traditional to contemporary, our options ensure you'll find the perfect door for your home.",
-      items: [
-        "Classic raised-panel and carriage-house doors",
-        "Modern flush-panel designs",
-        "Insulated steel and composite options",
-        "Decorative window and hardware choices",
-        "Custom color and finish possibilities"
-      ]
-    },
-    whyReplace: {
-      title: "Is It Time for a New Garage Door?",
-      content: "An aging or malfunctioning garage door can compromise your home's security, energy efficiency, and appearance. If your door shows signs of wear or doesn't operate smoothly, replacement is often the best solution.",
-      reasons: [
-        "Door operates unevenly or noisily",
-        "Visible damage or deterioration",
-        "Poor insulation and energy performance",
-        "Outdated safety features",
-        "Desire to enhance curb appeal"
-      ]
-    },
-    installationProcess: {
-      title: "Our Installation Process",
-      content: "We've developed a streamlined installation process that delivers consistent, high-quality results. Our team works efficiently to minimize disruption while maintaining the highest standards of workmanship.",
-      steps: [
-        "Complimentary consultation and measurements",
-        "Expert recommendations for your home",
-        "Safe removal of existing door and hardware",
-        "Precision installation with premium materials",
-        "Final testing and customer walkthrough"
-      ]
-    },
-    localBenefits: {
-      title: "Why Flat Shoals Homeowners Choose Us",
-      content: "We have built a strong reputation for honesty and quality throughout the Flat Shoals area. Our commitment to customer satisfaction and transparent business practices has made us a trusted choice for homeowners.",
-      benefits: [
-        "Strong reputation in the Flat Shoals community",
-        "Honest, transparent consultations",
-        "Efficient, quality-focused installations",
-        "Thorough cleanup after every job",
-        "Comprehensive warranties for peace of mind"
-      ]
-    },
-    bullets: [
-      "We have built a strong reputation for honesty and quality throughout the Flat Shoals area.",
-      "Our consultations cover everything from door materials to insulation ratings to hardware options.",
-      "We complete installations efficiently without sacrificing quality or safety.",
-      "Our team cleans up completely — you will not find a single screw or piece of packaging left behind."
-    ],
-    faqs: [
-      {
-        q: "How much does a new garage door cost for a typical Flat Shoals home?",
-        a: "Prices vary based on size, material, and features, but most homeowners invest between $900 and $3,500. We provide free, detailed quotes with no obligation."
-      },
-      {
-        q: "What is the most popular garage door style in Atlanta neighborhoods?",
-        a: "Carriage-house style doors remain extremely popular for their classic look. Modern flush-panel doors are also trending, especially for contemporary homes."
-      },
-      {
-        q: "Do you need to see my garage opening before giving a quote?",
-        a: "Yes, an on-site visit is essential for accurate measurements and recommendations. We assess the opening, ceiling height, side clearance, and existing electrical for the opener."
-      },
-      {
-        q: "How long does installation take?",
-        a: "Most installations are completed in 4 to 6 hours. We work efficiently to minimize disruption to your day."
-      },
-      {
-        q: "Do you offer warranties?",
-        a: "Yes. All our installations come with manufacturer warranties on parts and our workmanship guarantee."
-      }
-    ]
+    hero: "New Garage Door Installation in Flat Shoals",
+    intro: "A new garage door can dramatically improve your home's curb appeal, security, energy efficiency, and everyday convenience. If your current door is outdated, noisy, damaged, or no longer operating safely, a professional New Garage Door Installation in Flat Shoals from Accessedge Garage is a smart investment that adds both function and value to your property. Our garage door installation services at Accessedge Garage are designed to make the process simple from start to finish. Whether you are replacing an old door or installing one for a newly built garage, we help you choose the right style, material, insulation level, and opener compatibility for your home. Every installation is completed with careful measurements, proper hardware setup, and attention to long-term performance. Homeowners in Flat Shoals trust professional installation because it helps prevent future repair issues, improves safety, and ensures the door operates smoothly from day one. From traditional raised-panel doors to modern glass, steel, wood-look, and insulated options, we provide solutions that fit your home's appearance, budget, and daily needs.",
+    expertInstallation: { title: "Expert Garage Door Installation for Your Home", subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse", cta: "CALL NOW FOR IMMEDIATE SERVICE", content: "Choosing professional New Garage Door Installation from Accessedge Garage means your door is installed correctly, safely, and efficiently. A garage door is one of the largest moving systems in your home, and proper installation is essential for smooth operation and long-term reliability. Our installation process at Accessedge Garage begins with accurate measurements and a review of your garage layout. We check track alignment, spring requirements, opener compatibility, and clearance to ensure your new door fits perfectly.", benefits: ["Improved home security", "Better curb appeal", "Quieter operation", "Enhanced energy efficiency", "Reduced risk of future breakdowns"] },
+    designOptions: { title: "Garage Door Styles and Materials Available", content: "Your garage door should match your home's design while meeting your performance needs. We offer a wide range of garage door styles and materials to suit both classic and modern properties in Flat Shoals. Popular garage door options include steel, aluminum, wood, fiberglass, and composite materials. Steel doors are durable and low-maintenance, while wood doors offer a timeless, upscale appearance. Aluminum and glass garage doors are ideal for modern homes, and insulated doors are a great choice for attached garages or spaces used for storage, hobbies, or workshops. We help you compare appearance, durability, maintenance needs, and cost so you can make a confident decision.", items: ["Traditional raised-panel doors", "Carriage house garage doors", "Contemporary flush-panel designs", "Wood-look insulated doors", "Full-view glass garage doors"] },
+    whyReplace: { title: "Why Replace Your Old Garage Door?", content: "An old or damaged garage door can affect more than just your home's appearance. Worn springs, bent tracks, cracked panels, and poor insulation can create safety risks, increase energy loss, and make daily use frustrating. If your door shakes, makes loud grinding noises, sticks while opening, or has visible damage, replacement may be more cost-effective than repeated repairs. New Garage Door Installation can give your home a fresh look while improving reliability and security. You may benefit from a new garage door if your current door is over 15-20 years old, panels are dented, cracked, or warped, the door no longer opens smoothly, repairs are becoming frequent, or you want better insulation or security. A modern garage door can also increase property value and create a strong first impression for visitors or potential buyers.", reasons: ["Your current door is over 15-20 years old", "Panels are dented, cracked, or warped", "The door no longer opens smoothly", "Repairs are becoming frequent", "You want better insulation or security"] },
+    installationProcess: { title: "Our Garage Door Installation Process", content: "We make the garage door installation process straightforward and stress-free. From the first consultation to final testing, Accessedge Garage handles every step with care to ensure your new door looks great and works properly. The process typically begins with an on-site assessment. We measure your garage opening, inspect the framing, and evaluate opener compatibility. To help you select the best design for your property, Accessedge Garage also provides a guide on how to choose the right garage door. Once you select your door, we schedule installation at a convenient time.", steps: ["Removing the old garage door, if needed", "Installing new tracks, rollers, hinges, and hardware", "Setting up springs and balancing the door", "Connecting or preparing the garage door opener", "Testing safety features and smooth operation"] },
+    localBenefits: { title: "Insulated Garage Doors for Comfort and Efficiency", content: "Insulated garage doors are an excellent option for homeowners in Flat Shoals who want better temperature control, quieter operation, and improved energy efficiency. This is especially helpful if your garage is attached to your home or used as a workspace, gym, laundry area, or storage room. An insulated door helps reduce heat transfer, keeping your garage more comfortable throughout the year. It can also help protect stored items from extreme temperatures and reduce noise from outside. We can help you compare insulation ratings, materials, and design options to find the right balance of performance and budget for your home.", benefits: ["Better energy performance", "Quieter door movement", "Added panel strength", "Improved comfort in attached garages", "Enhanced overall home value"] },
+    bullets: ["We have built a strong reputation for honesty and quality throughout the Flat Shoals area.", "Our consultations cover everything from door materials to insulation ratings to hardware options.", "We complete installations efficiently without sacrificing quality or safety.", "Our team cleans up completely — you will not find a single screw or piece of packaging left behind."],
+    faqs: [{ q: "How much does a new garage door installation cost?", a: "Costs vary based on door size, material, insulation level, and customization. On average, Flat Shoals homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation." }, { q: "How long does it take to install a new garage door?", a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation." }, { q: "What type of garage door material is best?", a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities." }, { q: "Do I need a new garage door opener, too?", a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both." }, { q: "How do I maintain my new garage door?", a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation." }]
   },
   {
     id: "columbia-drive",
@@ -945,63 +881,63 @@ export const locations = [
     fullName: "the Columbia Drive Area, Decatur",
     title: "New Garage Door Installation Columbia Drive Decatur | Access Edge",
     description: "New garage door installation serving the Columbia Drive area of Decatur and Atlanta. Expert service, premium doors. Call 470-666-4097.",
-    hero: "Homes along the Columbia Drive corridor — spanning Decatur and into Atlanta — are known for their character and community feel. Access Edge Garage Door helps homeowners in this area enhance their properties with professional new garage door installations.",
-    intro: "Columbia Drive runs through some of the most desirable residential areas in DeKalb County, connecting Decatur with surrounding Atlanta neighborhoods. The area is known for its established homes, mature landscaping, and strong sense of community. For residents here, a garage door upgrade is an opportunity to make a meaningful improvement to their home's appearance and functionality. Access Edge Garage Door has helped numerous families in the Columbia Drive corridor select and install new doors that match their home's architectural style.",
+    hero: "Professional New Garage Door Installation in the Columbia Drive Area",
+    intro: "A new garage door can completely transform the look, security, and functionality of your home. If your current door is outdated, damaged, noisy, or no longer operating safely, our New Garage Door Installation services in the Columbia Drive Area provide a reliable solution tailored to your property and budget. We help homeowners choose the right garage door style, material, insulation level, and opener compatibility for long-term performance. Whether you want a modern steel door, a classic carriage-style design, or an energy-efficient insulated option, our team ensures a smooth installation from start to finish. With professional workmanship, quality products, and careful attention to detail, we make the process simple and stress-free. From removing your old door to installing and testing the new system, we focus on safety, durability, and curb appeal. If you are ready to upgrade your home, a professionally installed garage door is one of the best investments you can make in the Columbia Drive Area.",
     expertInstallation: {
-      title: "Expert Garage Door Installation for Columbia Drive",
-      subtitle: "Premium Service for Decatur Area Homes",
-      cta: "CALL NOW FOR A FREE QUOTE",
-      content: "Our installation team brings years of experience and a commitment to excellence that Columbia Drive homeowners expect. We use only the highest quality materials and proven installation techniques to ensure your new door performs flawlessly.",
+      title: "Custom Garage Door Options for Every Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Choosing the right garage door is about more than appearance. Your new door should match your home's architecture, provide dependable protection, and support daily convenience. We offer a wide selection of garage door styles and materials to fit homes throughout the Columbia Drive Area. Our team can help you compare colors, window layouts, hardware, and insulation ratings so you feel confident in your choice. We consider your home's exterior, climate needs, and usage habits before recommending the best option.",
       benefits: [
-        "Experienced, professional installation team",
-        "Premium quality doors and hardware",
-        "Thorough safety testing and calibration",
-        "Respectful, clean work practices",
-        "Complete satisfaction guaranteed"
+        "Traditional raised-panel garage doors",
+        "Modern flush-panel designs",
+        "Carriage house garage doors",
+        "Insulated steel garage doors",
+        "Wood-look and custom finish options"
       ]
     },
     designOptions: {
-      title: "Garage Door Design Options for Columbia Drive",
-      content: "Columbia Drive homes feature a range of architectural styles, and we offer garage doors to complement each one. From classic carriage-house designs to contemporary flush-panel doors, our selection is designed to enhance your home's character.",
+      title: "Professional Installation for Safety and Performance",
+      content: "Garage door installation requires precision, proper tools, and knowledge of heavy-duty components. Springs, tracks, panels, rollers, cables, and openers all need to be installed and balanced correctly to ensure safe operation. A poorly installed garage door can create noise, premature wear, and serious safety risks. Our New Garage Door Installation process in the Columbia Drive Area includes careful measurement, secure mounting, hardware alignment, and complete system testing. We make sure your door opens smoothly, closes securely, and works properly with your opener if one is included. Professional installation helps protect your investment by reducing the chance of future repairs. It also ensures your garage door operates efficiently from day one.",
       items: [
-        "Traditional carriage-house and raised-panel",
-        "Contemporary flush-panel designs",
-        "Insulated steel and composite materials",
-        "Custom colors and premium finishes",
-        "Decorative windows and hardware"
+        "Careful measurement and secure mounting",
+        "Hardware alignment and complete system testing",
+        "Smooth opening and secure closing",
+        "Proper opener integration",
+        "Reduced chance of future repairs"
       ]
     },
     whyReplace: {
-      title: "Benefits of a New Garage Door",
-      content: "A new garage door offers numerous advantages over an older, outdated model. From improved energy efficiency to enhanced security, modern garage doors provide significant benefits for your home.",
+      title: "Benefits of Replacing Your Old Garage Door",
+      content: "An old garage door can affect your home's security, energy efficiency, and overall appearance. If your door is dented, warped, difficult to open, or frequently in need of repairs, replacement may be the smarter long-term choice. For homeowners in the Columbia Drive Area, upgrading to a new garage door is a practical way to refresh the exterior of the home while improving everyday convenience. With the right door and professional installation, you can enjoy years of reliable performance.",
       reasons: [
-        "Improved energy efficiency and comfort",
-        "Enhanced home security and safety",
+        "Improved curb appeal and home value",
+        "Better insulation and energy efficiency",
         "Quieter, smoother operation",
-        "Increased home value and curb appeal",
-        "Modern design and customization options"
+        "Stronger security for your garage and home",
+        "Fewer repair issues and maintenance concerns"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We follow a comprehensive process designed to deliver exceptional results. From the initial consultation to the final walkthrough, we prioritize quality, communication, and customer satisfaction.",
+      title: "Insulated Garage Doors for Comfort and Efficiency",
+      content: "Insulated garage doors are an excellent option for homeowners who use their garage for storage, hobbies, laundry, workspace, or as an attached entry point to the home. These doors help reduce heat transfer, making your garage more comfortable throughout the year. In the Columbia Drive Area, an insulated garage door can also help reduce outside noise and improve the overall strength of the door. Insulation is especially helpful if your garage is attached to your home or if there is living space above or beside it. We can explain insulation ratings, panel construction, and material options so you can decide whether an insulated garage door is right for your property. The result is a door that looks great while supporting comfort, durability, and energy savings.",
       steps: [
-        "Free consultation and precise measurements",
-        "Expert door selection and design guidance",
-        "Safe removal and disposal of old door",
-        "Professional installation with attention to detail",
-        "Final testing and customer walkthrough"
+        "Reduce heat transfer",
+        "Improve overall strength of the door",
+        "Reduce outside noise",
+        "Support comfort and durability",
+        "Energy savings"
       ]
     },
     localBenefits: {
-      title: "Why Columbia Drive Homeowners Trust Us",
-      content: "We have a track record of satisfied customers throughout the Columbia Drive corridor. Our commitment to quality, transparency, and customer service makes us the preferred choice for garage door installation.",
+      title: "Our New Garage Door Installation Process",
+      content: "We make New Garage Door Installation in the Columbia Drive Area simple and efficient. From the first consultation to the final safety check, our goal is to provide a smooth experience with clear communication at every step. Before we leave, we make sure you understand how to operate and maintain your new garage door. We also check that everything works properly, safely, and quietly. Our installation process is designed to give you confidence and long-lasting value.",
       benefits: [
-        "Proven satisfaction in the Columbia Drive area",
-        "Transparent pricing with no surprises",
-        "Knowledgeable team familiar with local homes",
-        "Comprehensive warranties and support",
-        "Flexible scheduling options"
+        "Measuring your garage opening",
+        "Helping you select the right door style and material",
+        "Removing and disposing of the old garage door",
+        "Installing new tracks, panels, springs, and hardware",
+        "Testing balance, alignment, opener function, and safety features"
       ]
     },
     bullets: [
@@ -1012,24 +948,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "I live in a historic Decatur home near Columbia Drive — can I install a modern garage door?",
-        a: "Yes. Many of our door styles complement historic homes beautifully. We offer carriage-house designs with decorative hardware that maintain a classic look while providing modern insulation and durability."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Columbia Drive Area homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Do I need a permit for a garage door replacement in Decatur?",
-        a: "Generally, a like-for-like replacement does not require a permit, but structural changes may. We handle any necessary permitting as part of our service."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "What is the best opener for a quiet garage in a family home?",
-        a: "Belt-drive openers with DC motors are the quietest option, making them ideal for homes with living spaces above or adjacent to the garage."
+        q: "What garage door material is best for my home?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does installation take?",
-        a: "Most installations are completed in 4 to 6 hours. We work efficiently to minimize disruption to your daily routine."
+        q: "Do I need a new garage door opener with my new door?",
+        a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both."
       },
       {
-        q: "Do you offer color matching?",
-        a: "Yes. Our door manufacturers offer hundreds of color options and custom color-matching services to ensure your new door complements your home perfectly."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -1039,63 +975,64 @@ export const locations = [
     fullName: "Midway Park, Atlanta",
     title: "New Garage Door Installation Midway Park Atlanta | Access Edge",
     description: "New garage door installation in Midway Park, Atlanta. Trusted local team, quality installations, free estimates. Call 470-666-4097.",
-    hero: "Midway Park is a welcoming Atlanta neighborhood where community matters. Access Edge Garage Door is proud to serve Midway Park homeowners with professional garage door installations that combine quality products with personal service.",
-    intro: "Midway Park, located in southeast Atlanta near the DeKalb County line, is a neighborhood defined by its quiet residential streets and family-friendly atmosphere. The homes here range from classic ranches to updated traditional styles, many with garages that are central to daily life. For Midway Park residents considering a new garage door, Access Edge Garage Door guides you through the process with expertise and transparency.",
+    hero: "Professional New Garage Door Installation in Midway Park",
+    intro: "A new garage door can completely transform the look, security, and functionality of your home. If your current door is outdated, damaged, noisy, or no longer operating reliably, a professional New Garage Door Installation in Midway Park from Accessedge Garage is a smart investment that adds curb appeal and everyday convenience. Our garage door installation services at Accessedge Garage are designed to help homeowners choose the right door for their property, budget, and lifestyle. From traditional raised-panel doors to modern steel, wood-look, insulated, and custom designs, we provide expert guidance from selection to final installation. A properly installed garage door does more than improve appearance. It can enhance home security, increase energy efficiency, reduce maintenance needs, and raise property value. Whether you are replacing an old garage door or installing one for a new construction project, our experienced team delivers precise workmanship, dependable products, and a smooth installation experience from start to finish.",
     expertInstallation: {
-      title: "Professional Garage Door Installation in Midway Park",
-      subtitle: "Quality Craftsmanship for Your Home",
-      cta: "CALL NOW FOR EXPERT SERVICE",
-      content: "A properly installed garage door provides years of reliable service and peace of mind. Our experienced technicians take pride in their work, ensuring every installation meets the highest standards of quality and safety.",
+      title: "Expert Garage Door Installation for Your Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Choosing professional New Garage Door Installation from Accessedge Garage ensures your door is installed safely, correctly, and built to perform for years. Garage doors are heavy, complex systems that rely on precise alignment, balanced springs, quality tracks, and dependable openers. A poor installation can lead to noisy operation, uneven movement, safety risks, and costly repairs. The team at Accessedge Garage handles every step with care, from removing your old door to installing and testing the new system. We make sure all components work together properly before the job is complete.",
       benefits: [
-        "Skilled technicians with years of experience",
-        "Premium materials and hardware",
-        "Thorough safety testing and calibration",
-        "Clean, respectful work practices",
-        "Satisfaction guaranteed on every job"
+        "Measuring your garage opening accurately",
+        "Helping you select the right style and material",
+        "Removing and disposing of the old door",
+        "Installing tracks, panels, springs, and hardware",
+        "Testing safety features and door balance"
       ]
     },
     designOptions: {
-      title: "Garage Door Styles for Midway Park Homes",
-      content: "We offer a comprehensive selection of garage door styles to complement the diverse architecture found in Midway Park. From classic to contemporary, our options ensure you'll find the perfect door for your home.",
+      title: "Choose from Durable Garage Door Styles and Materials",
+      content: "Every home is different, which is why Accessedge Garage offers a variety of garage door styles and materials to match your property's design. Whether you prefer a classic, modern, rustic, or carriage-house look, the right garage door can significantly improve your home's exterior. Popular garage door options include steel, aluminum, wood, fiberglass, and insulated composite doors. Steel doors are durable and low-maintenance, while wood doors offer timeless beauty. Insulated doors are ideal for homeowners who use their garage as a workspace, storage area, or attached entry point. Beyond style, it is also important to consider environmental factors, as understanding how weather affects garage doors can help you choose the most resilient material for your climate. Whatever your needs, Accessedge Garage can help you find a solution that balances durability with curb appeal.",
       items: [
-        "Classic raised-panel and carriage-house doors",
-        "Modern flush-panel designs",
-        "Insulated and energy-efficient models",
-        "Custom colors and premium finishes",
-        "Decorative window and hardware options"
+        "Traditional raised-panel garage doors",
+        "Carriage-house garage doors",
+        "Contemporary glass and aluminum doors",
+        "Insulated garage doors",
+        "Custom color and window designs"
       ]
     },
     whyReplace: {
-      title: "Is It Time for a New Garage Door?",
-      content: "If your garage door is showing signs of age or wear, replacement can improve your home's appearance, comfort, and value. Modern garage doors offer significant advantages over older models.",
+      title: "Improve Curb Appeal, Security, and Home Value",
+      content: "A new garage door is one of the most noticeable upgrades you can make to your home's exterior. Because the garage door often takes up a large portion of the front-facing view, replacing an old or worn door can instantly refresh your property's appearance. Beyond looks, a new garage door installation can also improve security. Modern garage doors are built with stronger materials, better locking systems, and improved opener compatibility. This helps protect your vehicles, tools, storage items, and home entry points. Many homeowners also choose a new garage door because it offers a strong return on investment. A stylish, properly installed garage door can increase resale appeal and make your home stand out in the neighborhood.",
       reasons: [
-        "Door is difficult to operate or noisy",
-        "Visible rust, dents, or panel damage",
-        "Poor insulation and energy loss",
-        "Outdated safety features",
-        "Desire to enhance curb appeal"
+        "Improved curb appeal",
+        "Better security with stronger materials",
+        "Stronger materials and better locking systems",
+        "Improved opener compatibility",
+        "Strong return on investment"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We follow a proven installation process that ensures quality results and customer satisfaction. Our team works efficiently while maintaining the highest standards of workmanship.",
+      title: "Energy-Efficient and Insulated Garage Door Options",
+      content: "If your garage is attached to your home, insulation matters. An insulated garage door from Accessedge Garage can help reduce heat transfer, keeping your garage more comfortable throughout the year. This can be especially helpful if you use your garage for laundry, hobbies, storage, a home gym, or a workshop. Insulated doors may also help reduce outside noise and improve overall door strength. They are built with layers of steel or composite material and a foam insulation core, offering both durability and comfort. To explore these options for your home, Accessedge Garage provides expert new garage door installation services tailored to your specific needs.",
       steps: [
-        "Free consultation and accurate measurements",
-        "Expert guidance on door selection",
-        "Safe removal of existing door and hardware",
-        "Precision installation with quality materials",
-        "Final testing and customer walkthrough"
+        "Better temperature control",
+        "Reduced outside noise",
+        "Improved door durability",
+        "Greater energy efficiency",
+        "More comfortable garage space"
       ]
     },
     localBenefits: {
-      title: "Why Midway Park Homeowners Choose Us",
-      content: "Our reputation in Midway Park is built on treating every customer like a neighbor — with respect, honesty, and care. We are committed to providing quality installations and exceptional service.",
+      title: "Professional Service from Selection to Installation",
+      content: "We make the garage door installation process simple and stress-free. From your first consultation to the final safety check, our goal is to provide clear communication, honest recommendations, and dependable workmanship. We begin by discussing your goals, preferred style, budget, and any special requirements. Then we provide options that fit your home and help you make an informed decision. Once your new door is selected, we schedule installation at a convenient time and complete the job efficiently. Before leaving, we test the door's movement, balance, safety sensors, opener operation, and hardware. We also explain basic maintenance tips so you know how to keep your new garage door working smoothly.",
       benefits: [
-        "Neighborly service with respect and care",
-        "Punctual and reliable installation team",
-        "High-quality components and materials",
-        "Thorough post-installation follow-up",
-        "Competitive pricing with transparent quotes"
+        "Clear communication and honest recommendations",
+        "Discuss goals, style, budget, and special requirements",
+        "Provide options that fit your home",
+        "Schedule installation at a convenient time",
+        "Test movement, balance, safety sensors, opener, and hardware",
+        "Explain basic maintenance tips"
       ]
     },
     bullets: [
@@ -1106,24 +1043,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "Can I add insulation to my existing garage door instead of replacing it?",
-        a: "Retrofit insulation kits are available, but they are less effective than a factory-insulated door. For significant energy savings, a new insulated door is a better long-term investment."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Midway Park homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "How do I clean and maintain my new garage door?",
-        a: "Steel doors can be cleaned with mild soap and water. Avoid power washing. We provide a complete care guide with your installation."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "What happens if my new door gets damaged after installation?",
-        a: "We handle warranty claims promptly. If damaged due to a manufacturing defect or workmanship issue, we coordinate repair or replacement at no cost to you."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does installation take?",
-        a: "Most installations are completed in 4 to 6 hours. We provide a specific timeline during your free consultation."
+        q: "Do I need to replace my garage door opener, too?",
+        a: "We recommend it. A new door paired with a new opener ensures compatibility, optimal performance, and modern safety features. We offer package pricing when you bundle both."
       },
       {
-        q: "Do you offer weekend appointments?",
-        a: "Yes! We offer flexible scheduling, including weekend appointments, to accommodate your busy schedule."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -1133,63 +1070,65 @@ export const locations = [
     fullName: "the Wesley Chapel Area, Atlanta",
     title: "New Garage Door Installation Wesley Chapel Atlanta | Access Edge",
     description: "New garage door installation in the Wesley Chapel area of Atlanta. Quality doors, expert installation, fair prices. Call 470-666-4097.",
-    hero: "The Wesley Chapel area is home to a diverse community of homeowners who value quality and reliability. Access Edge Garage Door delivers both with professional new garage door installations tailored to your home and lifestyle.",
-    intro: "The Wesley Chapel area, stretching along Wesley Chapel Road in southeast DeKalb County, is one of Atlanta's most established residential corridors. The neighborhood features a wide variety of home styles, from mid-century ranches to modern two-story designs, reflecting the area's growth and evolution over decades. For homeowners here, a new garage door is an investment in comfort, security, and curb appeal. Access Edge Garage Door has served numerous families in the Wesley Chapel area, helping them select and install doors that enhance their homes.",
+    hero: "Professional New Garage Door Installation in Wesley Chapel Area",
+    intro: "A new garage door can transform the look, security, and everyday convenience of your home. If your current door is outdated, noisy, damaged, or no longer matches your property's style, a professional New Garage Door Installation in Wesley Chapel Area from Accessedge Garage is a smart investment that adds curb appeal and long-term value. Our garage door installation services at Accessedge Garage are designed to make the process simple from start to finish. Whether you are replacing an old door or installing one for a new construction project, we help you choose the right style, material, insulation level, and opener compatibility for your needs. Homeowners in the Wesley Chapel Area rely on quality garage doors that can handle daily use while improving safety and energy efficiency. With expert installation, your new garage door will operate smoothly, seal properly, and enhance the overall appearance of your home. From classic raised-panel doors to modern designs, we provide dependable solutions built around your budget and preferences.",
     expertInstallation: {
-      title: "Expert Garage Door Installation in Wesley Chapel",
-      subtitle: "Quality and Reliability You Can Trust",
-      cta: "CALL NOW FOR A FREE QUOTE",
-      content: "Your garage door installation deserves the attention of experienced professionals. Our team brings years of expertise and a commitment to quality that ensures your new door is installed safely, correctly, and built to last.",
+      title: "Choose the Right Garage Door for Your Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Selecting the right garage door is about more than appearance. The best door should complement your home's architecture, provide reliable performance, and meet your practical needs. During your New Garage Door Installation in the Wesley Chapel Area, we help you compare styles, colors, finishes, and materials so you can make a confident choice. We also consider factors such as maintenance requirements, durability, noise reduction, and weather resistance. A properly selected garage door can improve comfort, protect belongings, and create a polished exterior look.",
       benefits: [
-        "Experienced, factory-trained technicians",
-        "Premium quality doors and hardware",
-        "Comprehensive safety testing",
-        "Clean, professional workmanship",
-        "Post-installation support and guidance"
+        "Traditional raised-panel garage doors",
+        "Carriage house garage doors",
+        "Modern glass and aluminum designs",
+        "Insulated steel garage doors",
+        "Custom-style garage doors"
       ]
     },
     designOptions: {
-      title: "Garage Door Design Options for Wesley Chapel",
-      content: "Wesley Chapel homes feature diverse architectural styles, and we offer garage doors to complement each one. From classic to contemporary, our selection ensures you'll find the perfect door for your home.",
+      title: "Professional Installation for Safe, Smooth Operation",
+      content: "Garage door installation requires precision, experience, and the right tools. A garage door is one of the largest moving systems in your home, and incorrect installation can lead to safety issues, premature wear, or poor operation. This is why professional installation from Accessedge Garage is essential. Proper setup from the start also helps prevent common issues, such as when a garage door won't close properly due to alignment or sensor errors. Our installation process at Accessedge Garage focuses on accurate measurements, proper track alignment, secure hardware placement, and balanced spring tension. Every component must work together for the door to open and close smoothly.",
       items: [
-        "Traditional raised-panel and carriage-house",
-        "Modern flush-panel and contemporary",
-        "Insulated steel and composite materials",
-        "Custom colors and premium finishes",
-        "Decorative windows and hardware"
+        "Safe and reliable performance",
+        "Proper door balance",
+        "Reduced strain on the opener",
+        "Longer system lifespan",
+        "Better sealing and insulation"
       ]
     },
     whyReplace: {
-      title: "Benefits of a New Garage Door",
-      content: "A new garage door offers numerous benefits that go beyond improved appearance. Modern doors provide better insulation, enhanced security, quieter operation, and increased home value.",
+      title: "Garage Door Materials and Design Options",
+      content: "The material you choose plays a major role in your garage door's appearance, durability, and maintenance needs. Homeowners in the Wesley Chapel Area can choose from several high-quality garage door materials depending on their style preferences and budget through our professional new garage door installation services. Steel doors are popular because they are strong, low-maintenance, and available in many designs. Wood garage doors offer classic beauty and warmth, while aluminum and glass doors provide a sleek, modern appearance. Insulated garage doors are ideal for attached garages or homeowners looking to improve energy efficiency. Choosing the right material ensures your new garage door looks great and performs well for years.",
       reasons: [
-        "Improved energy efficiency and comfort",
-        "Enhanced home security and safety features",
-        "Quieter, smoother daily operation",
-        "Increased property value and curb appeal",
-        "Reduced maintenance with modern materials"
+        "Steel for strength and affordability",
+        "Wood for timeless character",
+        "Aluminum for lightweight modern style",
+        "Composite for durability and low maintenance",
+        "Insulated doors for comfort and efficiency"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We follow a comprehensive process designed to deliver exceptional results. From initial consultation to final walkthrough, we prioritize quality, communication, and customer satisfaction.",
+      title: "Benefits of a New Garage Door Installation",
+      content: "A new garage door offers immediate and lasting benefits for your home. In many cases, it is one of the most noticeable exterior upgrades you can make. Beyond improving curb appeal, a professionally installed garage door can enhance security, energy efficiency, and everyday convenience. If your current door is dented, difficult to operate, or frequently needs repairs, replacement may be the more cost-effective option. Modern garage doors are designed with better materials, improved insulation, quieter operation, and enhanced safety features. With expert New Garage Door Installation in the Wesley Chapel Area, your home gains both visual appeal and dependable performance.",
       steps: [
-        "Free consultation and precise measurements",
-        "Expert door selection and design guidance",
-        "Safe removal and disposal of old door",
-        "Professional installation with attention to detail",
-        "Final testing and customer walkthrough"
+        "Improved home value",
+        "Better exterior appearance",
+        "Enhanced safety and security",
+        "Quieter operation",
+        "Improved energy efficiency",
+        "Fewer repair issues"
       ]
     },
     localBenefits: {
-      title: "Why Wesley Chapel Homeowners Choose Us",
-      content: "We have built a strong reputation in the Wesley Chapel area through consistent quality, honest pricing, and exceptional customer service. Our local knowledge and experience ensure your installation is handled professionally.",
+      title: "Our New Garage Door Installation Process",
+      content: "We make the garage door installation process simple, organized, and stress-free. It starts with understanding your goals, taking accurate measurements, and helping you select the best door for your home. Once your door is ready, our installation team removes the old system if needed and installs the new door with careful attention to safety and detail. Before we leave, we test the door for smooth operation and explain basic care tips. Our goal is to provide a clean, professional installation that leaves you with a garage door you can rely on every day.",
       benefits: [
-        "Proven track record in Wesley Chapel",
-        "Curated selection of quality doors",
-        "Experienced technicians and installers",
-        "Clear communication and timelines",
-        "Comprehensive warranties on parts and labor"
+        "Consultation and door selection",
+        "Precise measuring",
+        "Removal of the existing garage door",
+        "Installation of panels, tracks, springs, and hardware",
+        "Opener connection and testing",
+        "Final safety inspection"
       ]
     },
     bullets: [
@@ -1200,24 +1139,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "How long will my new garage door last?",
-        a: "With proper maintenance, a quality steel or composite garage door can last 20 to 30 years. The springs, opener, and hardware may need service during that time."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Wesley Chapel Area homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Can I automate an existing manual garage door?",
-        a: "If you are replacing an old manual door with a new one, we always recommend installing a new opener at the same time for modern safety features."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "Do you offer warranties on the paint or finish of new doors?",
-        a: "Yes. Most manufacturers offer finish warranties ranging from 10 years to lifetime, depending on the product line. We provide specific warranty details for any door you choose."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does installation take?",
-        a: "Most installations are completed in 4 to 6 hours. We'll provide a specific timeline during your free consultation."
+        q: "Do I need an insulated garage door?",
+        a: "Yes, especially if your garage is attached to your home. Insulated doors help regulate temperature, reduce noise, and are more dent-resistant. They're also more energy-efficient and can lower your utility bills."
       },
       {
-        q: "Do you offer smart home compatible openers?",
-        a: "Yes. We install openers compatible with Amazon Key, Google Assistant, Apple HomeKit, and other smart home platforms."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   },
@@ -1227,63 +1166,63 @@ export const locations = [
     fullName: "Snapfinger, Atlanta",
     title: "New Garage Door Installation Snapfinger Atlanta | Access Edge",
     description: "New garage door installation in Snapfinger, Atlanta. Professional service, top brands, same-day options. Free quotes. Call 470-666-4097.",
-    hero: "Snapfinger is a community where homeowners appreciate quality craftsmanship and honest service. Access Edge Garage Door delivers both, helping Snapfinger residents choose and install the perfect new garage door for their homes.",
-    intro: "Located in southeast DeKalb County near the intersection of I-285 and Snapfinger Road, this area is home to a mix of established neighborhoods and newer subdivisions. Snapfinger residents enjoy convenient access to Atlanta while living in a quieter, more residential setting. Many homes here have garages that are central to daily routines, and a worn or outdated door can detract from both function and appearance. Access Edge Garage Door has served numerous Snapfinger-area homeowners, helping them navigate the process of selecting a new door.",
+    hero: "New Garage Door Installation in Snapfinger",
+    intro: "A new garage door can completely transform the look, security, and functionality of your home. If your current door is outdated, damaged, noisy, or no longer operating safely, professional New Garage Door Installation in Snapfinger from Accessedge Garage is a smart investment that adds curb appeal and everyday convenience. Whether you are replacing an old garage door or choosing one for a newly built property, the right installation makes all the difference. Homeowners in Snapfinger need garage doors that are built to handle daily use, changing weather, and long-term performance. From modern steel doors to classic carriage-style designs, a professionally installed garage door from Accessedge Garage can improve energy efficiency, increase property value, and enhance home security. Our installation process is designed to be simple, reliable, and tailored to your needs. Accessedge Garage helps you choose the right size, style, material, insulation level, and opener compatibility so your new garage door looks great and works smoothly from day one.",
     expertInstallation: {
-      title: "Professional Garage Door Installation in Snapfinger",
-      subtitle: "Quality Craftsmanship, Honest Service",
-      cta: "CALL NOW FOR EXPERT INSTALLATION",
-      content: "A professionally installed garage door provides years of reliable service and peace of mind. Our team brings years of experience and a commitment to quality that Snapfinger homeowners can count on. We take pride in every installation, ensuring your new door operates smoothly, safely, and looks great.",
+      title: "Expert Garage Door Installation for Your Home",
+      subtitle: "Garage Door Problem? Let's Fix It Before It Gets Worse",
+      cta: "CALL NOW FOR IMMEDIATE SERVICE",
+      content: "Choosing professional New Garage Door Installation from Accessedge Garage ensures your door is installed safely, correctly, and built to last. Garage doors are heavy systems with springs, tracks, panels, cables, and openers that must work together precisely. A poor installation can lead to noisy operation, uneven movement, safety risks, and costly repairs. Our experienced installers handle every detail with care, from accurate measurements to final safety testing. We make sure your new garage door fits your home's opening properly and operates smoothly.",
       benefits: [
-        "Experienced, skilled installation team",
-        "Premium quality materials and hardware",
-        "Thorough safety testing and adjustments",
-        "Clean, respectful work environment",
-        "Complete satisfaction guaranteed"
+        "Correct door alignment and balance",
+        "Safe spring and track installation",
+        "Smooth, quiet performance",
+        "Better security and durability",
+        "Manufacturer warranty protection"
       ]
     },
     designOptions: {
-      title: "Garage Door Design Options for Snapfinger",
-      content: "We offer a wide selection of garage door styles to complement the diverse architecture found in Snapfinger. From traditional to contemporary, our options ensure you'll find the perfect door for your home.",
+      title: "Garage Door Styles and Materials Available",
+      content: "Every home has a unique look, and your garage door should complement it. We offer a wide selection of garage door styles and materials to match traditional, modern, farmhouse, and contemporary homes throughout Snapfinger. Whether you want a clean minimalist design or a decorative carriage-house style, there are options to fit your taste and budget. Popular garage door materials include steel, aluminum, wood, composite, and insulated doors. Steel is durable and low-maintenance, while wood offers a warm, premium appearance. Insulated doors are a great choice for attached garages or homeowners who want improved temperature control.",
       items: [
-        "Classic raised-panel and carriage-house doors",
-        "Modern flush-panel and contemporary designs",
-        "Insulated and energy-efficient models",
-        "Custom colors and premium finishes",
-        "Decorative windows and hardware options"
+        "Raised-panel garage doors",
+        "Carriage-house designs",
+        "Full-view glass and aluminum doors",
+        "Modern flush-panel doors",
+        "Insulated garage doors"
       ]
     },
     whyReplace: {
-      title: "Signs You Need a New Garage Door",
-      content: "If your garage door is showing signs of wear or doesn't operate as smoothly as it once did, it may be time for a replacement. New garage doors offer improved safety, better insulation, and enhanced curb appeal.",
+      title: "Why Install a New Garage Door?",
+      content: "A new garage door does more than improve appearance. It can make your home safer, quieter, and more energy efficient. Many older garage doors lack proper insulation, modern safety features, and reliable hardware. If your door is dented, rusted, difficult to open, or constantly needing repairs, replacement from Accessedge Garage may be the most cost-effective solution. New Garage Door Installation in Snapfinger is especially valuable for homeowners looking to boost curb appeal before selling or upgrading their property. To ensure you make the best investment, Accessedge Garage offers expert guidance on how to choose the right garage door for your specific needs. Since the garage door is one of the largest visible features on a home's exterior, a new door can create an immediate visual impact.",
       reasons: [
-        "Door operates unevenly or makes excessive noise",
-        "Visible damage, rust, or deterioration",
-        "Poor insulation and energy efficiency",
-        "Outdated or non-functional safety features",
-        "Desire to update your home's appearance"
+        "Improved home security",
+        "Better insulation and energy savings",
+        "Reduced noise during operation",
+        "Increased property value",
+        "Fewer repair costs over time"
       ]
     },
     installationProcess: {
-      title: "Our Installation Process",
-      content: "We follow a streamlined installation process designed to minimize disruption while ensuring the highest quality results. From consultation to completion, we keep you informed every step of the way.",
+      title: "Our New Garage Door Installation Process",
+      content: "We make the installation process straightforward from start to finish. It begins with a consultation to understand your needs, style preferences, and budget. We take accurate measurements of your garage opening and help you select a door that fits your home and performance goals. Once your door is ready, our installation team removes the old garage door, installs the new tracks, panels, springs, and hardware, and tests the entire system for safe operation. If you are adding or replacing a garage door opener, we can make sure it is properly connected and adjusted.",
       steps: [
-        "Free on-site consultation and measurements",
-        "Expert door selection recommendations",
-        "Safe removal of existing door and hardware",
-        "Professional installation and calibration",
-        "Final testing and customer walkthrough"
+        "On-site measurements and recommendations",
+        "Safe removal of the old door",
+        "Professional installation of all components",
+        "Balance and safety testing",
+        "Cleanup after the job is complete"
       ]
     },
     localBenefits: {
-      title: "Why Snapfinger Homeowners Choose Us",
-      content: "We have earned the trust of the Snapfinger community through consistent, high-quality work and exceptional customer service. Our commitment to transparency and quality sets us apart.",
+      title: "Insulated Garage Doors for Comfort and Efficiency",
+      content: "Insulated garage doors are a popular choice for homeowners in Snapfinger, especially for attached garages, workshops, and homes with rooms above or beside the garage. Insulation helps reduce heat transfer, making your garage more comfortable throughout the year. It can also help reduce outside noise and improve the overall strength of the door. If you use your garage for more than parking, an insulated garage door is often worth considering. It can help protect stored belongings, improve comfort, and support better energy efficiency in nearby living spaces.",
       benefits: [
-        "Trusted reputation in the Snapfinger community",
-        "Educational, pressure-free consultations",
-        "Wide inventory for quick turnaround",
-        "Satisfaction guarantee on every installation",
-        "Responsive customer support"
+        "Better temperature control",
+        "Quieter operation",
+        "Stronger door construction",
+        "Improved energy efficiency",
+        "Enhanced comfort for attached garages"
       ]
     },
     bullets: [
@@ -1294,24 +1233,24 @@ export const locations = [
     ],
     faqs: [
       {
-        q: "What is the difference between a chain-drive and belt-drive opener?",
-        a: "Chain-drive openers use a metal chain and are more affordable but noisier. Belt-drive openers use a rubber belt and operate much more quietly. We recommend belt-drive for attached garages."
+        q: "How much does a new garage door installation cost?",
+        a: "Costs vary based on door size, material, insulation level, and customization. On average, Snapfinger homeowners invest between $800 and $3,500. We provide free, detailed quotes with no obligation."
       },
       {
-        q: "Do you offer garage doors with smart home integration?",
-        a: "Yes. We install openers compatible with Amazon Key, Google Assistant, Apple HomeKit, and other smart home platforms."
+        q: "How long does it take to install a new garage door?",
+        a: "Most standard installations are completed in 4 to 6 hours. Custom or complex installations may take a full day. We'll provide a clear timeline during your free consultation."
       },
       {
-        q: "Will a new garage door increase my home's energy efficiency?",
-        a: "A properly insulated garage door with good weatherstripping can significantly reduce heat transfer, especially if your garage is attached to your home. This can help lower your energy bills."
+        q: "What type of garage door material is best?",
+        a: "Steel is the most popular choice for its durability and low maintenance. Wood offers a classic look but requires more upkeep. Composite materials provide the best of both worlds. We'll help you choose based on your priorities."
       },
       {
-        q: "How long does installation take?",
-        a: "Most installations are completed in 4 to 6 hours. We'll provide a specific timeline during your free consultation."
+        q: "Do I need an insulated garage door?",
+        a: "Yes, especially if your garage is attached to your home. Insulated doors help regulate temperature, reduce noise, and are more dent-resistant. They're also more energy-efficient and can lower your utility bills."
       },
       {
-        q: "Do you offer warranties?",
-        a: "Yes. All our installations come with manufacturer warranties on parts and our workmanship guarantee for labor."
+        q: "How do I maintain my new garage door?",
+        a: "Minimal maintenance is required. Lubricate moving parts twice a year, keep tracks clean, and test the auto-reverse safety feature monthly. We provide a complete maintenance guide with every installation."
       }
     ]
   }

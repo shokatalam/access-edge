@@ -7,23 +7,23 @@ import repairsImg from "../assets/images/service/repair.jpg";
 const benefits = [
   {
     icon: <IconLightning size={24} />,
-    title: "Same-Day Service Across Atlanta",
-    text: "We understand emergencies do not wait. Most repairs are completed the same day you call, with no extra charge for rush scheduling.",
+    title: "Professional Installation",
+    text: "Professional Installation",
   },
   {
     icon: <IconWrench size={24} />,
-    title: "Experienced, Certified Technicians",
-    text: "Every repair is performed by skilled professionals who know every make and model inside and out.",
+    title: "Secure & Durable",
+    text: "Secure & Durable",
   },
   {
     icon: <IconClipboard size={24} />,
-    title: "Transparent, Upfront Pricing",
-    text: "We diagnose the issue, explain your options, and give you the price before any work begins. No surprises, ever.",
+    title: "Residential & Commercial Projects",
+    text: "Residential & Commercial Projects",
   },
   {
     icon: <IconShield size={24} />,
-    title: "Licensed & Insured for Your Protection",
-    text: "Your property and safety matter. We carry full liability insurance and workers' compensation coverage.",
+    title: "Complete Door Solutions",
+    text: "Complete Door Solutions",
   },
 ];
 
@@ -64,7 +64,7 @@ export default function ServiceRepairs() {
         <div className="container">
           <div className="sv-hero-badge">
             <span className="sv-hero-badge-dot" />
-            Atlanta's Trusted Repair Experts
+            Garage Door Repairs
           </div>
           <h1>Garage Door Repair Atlanta GA for Fast & Reliable Service</h1>
           <p className="page-hero-sub">
@@ -103,6 +103,7 @@ export default function ServiceRepairs() {
               </div>
               <div className="sv-services-content">
                 <p className="sv-services-intro">We offer comprehensive services for garage door repair in Atlanta, handling all types of issues with precision and care. From minor fixes to major repairs, our team ensures smooth and long-lasting results.</p>
+                <p style={{ fontWeight: 600, marginTop: 16, marginBottom: 8 }}>Our repair services include:</p>
                 <ul className="sv-services-list">
                   {repairServices.map((s, i) => (
                     <li key={i}>
@@ -112,6 +113,7 @@ export default function ServiceRepairs() {
                   ))}
                 </ul>
                 <p className="sv-services-footnote">All repairs are completed using high-quality parts to ensure durability, safety, and reliable performance.</p>
+                <p className="sv-services-footnote" style={{ marginTop: 16 }}>In addition to installation, we offer repair, replacement, and customization services. Whether you need a modern entrance door, a heavy-duty industrial gate, or a stylish interior door, we deliver solutions that combine functionality with design — all backed by dependable after-sales support and maintenance.</p>
               </div>
             </div>
           </div>
@@ -138,12 +140,33 @@ export default function ServiceRepairs() {
         </div>
       </section>
 
+      {/* ════════ ALL SERVICES LINKS ════════ */}
+      <section className="section sv-all-services" data-reveal="fade-up" style={{ background: "var(--light)" }}>
+        <div className="container">
+          <div className="section-title">
+            <span className="eyebrow">All Services</span>
+            <h2>Our Complete Range of Services</h2>
+          </div>
+          <div className="sv-all-services-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem", maxWidth: "800px", margin: "0 auto" }}>
+            <Link to="/new-garage-door-installation" className="btn btn--primary" style={{ textAlign: "center" }}>New Garage Door Installation</Link>
+            <Link to="/spring-replacement" className="btn btn--primary" style={{ textAlign: "center" }}>Spring Replacement</Link>
+            <Link to="/opener-repair-and-installation" className="btn btn--primary" style={{ textAlign: "center" }}>Opener Repair and Installation</Link>
+            <Link to="/emergency-service" className="btn btn--primary" style={{ textAlign: "center" }}>Emergency Service</Link>
+          </div>
+          <p style={{ textAlign: "center", marginTop: "1.5rem", color: "var(--orange)", fontWeight: 600, fontSize: "0.8rem", letterSpacing: "1px", textTransform: "uppercase" }}>Reliable garage door opener installation</p>
+          <div style={{ textAlign: "center", marginTop: "1rem" }}>
+            <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Call us Now:</p>
+            <a href="tel:4706664097" style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--orange)", textDecoration: "none" }}>4706664097</a>
+          </div>
+        </div>
+      </section>
+
       {/* ════════ WHY CHOOSE ACCESS EDGE GARAGE DOOR ════════ */}
       <section className="section overview-section sv-overview" data-reveal="fade-up">
         <div className="container">
           <div className="section-title">
             <span className="eyebrow">Why Choose Access Edge Garage Door</span>
-            <h2>Your Trusted Repair Partner</h2>
+            <h2>Reliable Garage Door Repair Solutions in Atlanta</h2>
           </div>
           <div className="overview-content">
             <p>At Access Edge Garage Door, we specialize in repairing garage doors in Atlanta, providing fast and dependable solutions for all types of issues. From broken springs and opener problems to off-track doors, our skilled technicians ensure your garage door operates safely and efficiently.</p>

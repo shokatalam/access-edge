@@ -31,22 +31,22 @@ const features = [
   {
     icon: <IconWrench size={28} />,
     title: "Professional Installation",
-    text: "Our experienced team ensures every installation is completed with precision, safety, and attention to detail for long-lasting performance.",
+    text: "Professional Installation",
   },
   {
     icon: <IconShield size={28} />,
     title: "Secure & Durable",
-    text: "We use high-quality materials and proven techniques to deliver garage doors that are built to last and provide reliable security.",
+    text: "Secure & Durable",
   },
   {
     icon: <IconGarage size={28} />,
     title: "Residential & Commercial Projects",
-    text: "From single-family homes to commercial properties, we handle installations of all sizes with the same commitment to quality.",
+    text: "Residential & Commercial Projects",
   },
   {
     icon: <IconStar size={28} />,
     title: "Complete Door Solutions",
-    text: "Beyond installation, we offer repair, replacement, and customization services backed by dependable after-sales support and maintenance.",
+    text: "Complete Door Solutions",
   },
 ];
 
@@ -79,11 +79,11 @@ export default function ServiceInstallation() {
         <div className="container">
           <div className="sv-hero-badge">
             <span className="sv-hero-badge-dot" />
-            Atlanta's Trusted Installers
+            New Garage Door Installation
           </div>
           <h1>Professional Garage Door Installation in Atlanta, GA</h1>
           <p className="page-hero-sub">
-            Upgrade your property with reliable garage door installation services in Atlanta, GA. At Access Edge Garage Door, we provide durable, secure, and high-quality door solutions for both residential and commercial needs. Whether you need a new installation or full replacement, our experienced installers deliver precise, safe, and long-lasting results tailored to your property.
+            Upgrade your property with reliable garage door installation services in Atlanta, GA. At Access Edge Garage Door, we provide durable, secure, and high-quality solutions for both residential and commercial needs. Whether you need a new installation or full replacement, our experienced installers deliver precise, safe, and long-lasting results tailored to your property.
           </p>
           <div className="sv-hero-stats">
             <div className="sv-hero-stat">
@@ -118,6 +118,7 @@ export default function ServiceInstallation() {
               </div>
               <div className="sv-services-content">
                 <p className="sv-services-intro">We specialize in garage door installation across Atlanta, offering complete solutions from consultation to final setup. Every project is completed with accuracy, safety, and long-term performance in mind.</p>
+                <p style={{ fontWeight: 600, marginTop: 16, marginBottom: 8 }}>We provide:</p>
                 <ul className="sv-services-list">
                   <li><span className="sv-svc-icon">01</span>Residential garage door installations</li>
                   <li><span className="sv-svc-icon">02</span>Commercial garage door installations</li>
@@ -153,49 +154,41 @@ export default function ServiceInstallation() {
         </div>
       </section>
 
+      {/* ════════ ALL SERVICES LINKS ════════ */}
+      <section className="section sv-all-services" data-reveal="fade-up" style={{ background: "var(--light)" }}>
+        <div className="container">
+          <div className="section-title">
+            <span className="eyebrow">All Services</span>
+            <h2>Our Complete Range of Services</h2>
+          </div>
+          <div className="sv-all-services-grid" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "1rem", maxWidth: "800px", margin: "0 auto" }}>
+            <Link to="/garage-door-repairs" className="btn btn--primary" style={{ textAlign: "center" }}>Garage Door Repairs</Link>
+            <Link to="/spring-replacement" className="btn btn--primary" style={{ textAlign: "center" }}>Spring Replacement</Link>
+            <Link to="/opener-repair-and-installation" className="btn btn--primary" style={{ textAlign: "center" }}>Opener Repair and Installation</Link>
+            <Link to="/emergency-service" className="btn btn--primary" style={{ textAlign: "center" }}>Emergency Service</Link>
+          </div>
+          <p style={{ textAlign: "center", marginTop: "1.5rem", color: "var(--orange)", fontWeight: 600, fontSize: "0.8rem", letterSpacing: "1px", textTransform: "uppercase" }}>Reliable garage door opener installation</p>
+          <div style={{ textAlign: "center", marginTop: "1rem" }}>
+            <p style={{ fontWeight: 700, fontSize: "1.1rem" }}>Call us Now:</p>
+            <a href="tel:4706664097" style={{ fontSize: "1.5rem", fontWeight: 800, color: "var(--orange)", textDecoration: "none" }}>4706664097</a>
+          </div>
+        </div>
+      </section>
+
       {/* ════════ WHY CHOOSE ACCESS EDGE GARAGE DOOR ════════ */}
-      <section className="section sv-why-bottom" data-reveal="fade-up" style={{ background: "var(--light)", position: "relative", overflow: "hidden" }}>
+      <section className="section sv-why-bottom" data-reveal="fade-up" style={{ position: "relative", overflow: "hidden" }}>
         <div className="container" style={{ position: "relative", zIndex: 1 }}>
           <div className="section-title">
-            <span className="eyebrow">Why Choose Access Edge Garage Door</span>
+            <span className="eyebrow">Why Choose Access Edge Garage Door?</span>
             <h2>Your Trusted Garage Door Partner</h2>
           </div>
           <div style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
-            gap: "2rem",
-            maxWidth: "960px",
+            maxWidth: "800px",
             margin: "0 auto"
           }}>
-            <div style={{
-              background: "#fff",
-              borderRadius: "16px",
-              padding: "2rem",
-              boxShadow: "0 4px 20px rgba(10,26,60,0.08)",
-              border: "1px solid var(--border)"
-            }}>
-              <div className="sv-benefit-icon-circle" style={{ background: "var(--orange)", marginBottom: "1.25rem" }}>
-                <div className="benefit-icon"><IconAward size={24} /></div>
-              </div>
-              <h3 style={{ color: "var(--navy)", marginBottom: "0.75rem", fontSize: "1.2rem" }}>Reliable & Affordable Services</h3>
-              <p style={{ color: "var(--gray)", lineHeight: 1.7 }}>
-                Access Edge Garage Door is a trusted garage door company in Atlanta, known for delivering reliable and affordable services for both residential and commercial properties. Our team of professional garage door installers is committed to providing high-quality workmanship using durable materials to ensure long-lasting performance.
-              </p>
-            </div>
-            <div style={{
-              background: "#fff",
-              borderRadius: "16px",
-              padding: "2rem",
-              boxShadow: "0 4px 20px rgba(10,26,60,0.08)",
-              border: "1px solid var(--border)"
-            }}>
-              <div className="sv-benefit-icon-circle" style={{ background: "var(--orange)", marginBottom: "1.25rem" }}>
-                <div className="benefit-icon"><IconLightning size={24} /></div>
-              </div>
-              <h3 style={{ color: "var(--navy)", marginBottom: "0.75rem", fontSize: "1.2rem" }}>Flexible Scheduling & Free Estimates</h3>
-              <p style={{ color: "var(--gray)", lineHeight: 1.7 }}>
-                We offer flexible scheduling, including same-day service options, to meet your needs quickly and efficiently. With free estimates and transparent pricing, you can expect a smooth, hassle-free experience from start to finish.
-              </p>
+            <div className="overview-content">
+              <p>Access Edge Garage Door is a trusted garage door company in Atlanta, known for delivering reliable and affordable services for both residential and commercial properties. Our team of professional garage door installers is committed to providing high-quality workmanship using durable materials to ensure long-lasting performance.</p>
+              <p>We offer flexible scheduling, including same-day service options, to meet your needs quickly and efficiently. With free estimates and transparent pricing, you can expect a smooth, hassle-free experience from start to finish.</p>
             </div>
           </div>
         </div>

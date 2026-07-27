@@ -26,7 +26,12 @@ export default function About() {
         </div>
 
         <div className="about-content">
-          <span className="eyebrow">ABOUT US</span>
+          <span className="eyebrow">Garage door repair and installation experts</span>
+          <div className="about-tags">
+            <span className="about-tag">Trusted</span>
+            <span className="about-tag">Local Garage Door Service</span>
+          </div>
+          <span className="eyebrow" style={{ marginTop: 16, display: 'inline-block' }}>ABOUT US</span>
           <h2>Built on Trust. Driven by Reliable Garage Door Solutions</h2>
           <p>
             Access Edge Garage Door Technologies serves homeowners across Atlanta with safe,
@@ -61,7 +66,7 @@ export default function About() {
             </span>
           </div>
           <a href="#" className="btn btn--primary">
-            LEARN MORE ABOUT OUR SERVICES
+            Learn More About Our Services
             <IconArrowRight size={16} />
           </a>
         </div>
