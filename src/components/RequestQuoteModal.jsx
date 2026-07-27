@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { IconPhone, IconMail, IconCheck, IconArrowRight, IconCheckCircle } from "../data/icons";
 import emailjs from "@emailjs/browser";
+import EMAILJS_CONFIG from "../config";
 import "./RequestQuoteModal.css";
 
 /* ── Inline Close (X) icon ── */
@@ -24,10 +25,8 @@ const validEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
 const validPhone = (v) => /^[\d\s\-\(\)\+]{7,15}$/.test(v.trim());
 
 export default function RequestQuoteModal({ isOpen, onClose }) {
-  /* ── EmailJS config from environment variables ── */
-  const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-  const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-  const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+  /* ── EmailJS config ── */
+  const { SERVICE_ID, TEMPLATE_ID, PUBLIC_KEY } = EMAILJS_CONFIG;
 
   /* ── State ── */
   const [step, setStep] = useState(1);
@@ -140,10 +139,10 @@ export default function RequestQuoteModal({ isOpen, onClose }) {
 
     try {
       const result = await emailjs.sendForm(
-        EMAILJS_SERVICE_ID,
-        EMAILJS_TEMPLATE_ID,
+        SERVICE_ID,
+        TEMPLATE_ID,
         formRef.current,
-        EMAILJS_PUBLIC_KEY
+        PUBLIC_KEY
       );
 
       if (result.text === "OK") {

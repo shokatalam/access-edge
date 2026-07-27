@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
 import emailjs from "@emailjs/browser";
+import EMAILJS_CONFIG from "../config";
 import "./ContactPage.css";
 
 const cities = [
@@ -18,10 +19,8 @@ const processSteps = [
 ];
 
 export default function ContactPage() {
-  // ── EmailJS config from environment variables ──
-  const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-  const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-  const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+  // ── EmailJS config ──
+  const { SERVICE_ID, TEMPLATE_ID, PUBLIC_KEY } = EMAILJS_CONFIG;
 
   // ── Form state ──
   const [formData, setFormData] = useState({
@@ -98,10 +97,10 @@ export default function ContactPage() {
     try {
       // Send form data via EmailJS
       const result = await emailjs.sendForm(
-        EMAILJS_SERVICE_ID,
-        EMAILJS_TEMPLATE_ID,
+        SERVICE_ID,
+        TEMPLATE_ID,
         formRef.current,
-        EMAILJS_PUBLIC_KEY
+        PUBLIC_KEY
       );
 
       if (result.text === "OK") {
